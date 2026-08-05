@@ -1,72 +1,46 @@
-/// Vysera Theme Configuration (Material 3) - Design System v1.0 LOCKED
-
-library;
 import 'package:flutter/material.dart';
 
-import 'package:vysera/core/theme/tokens/colors.dart';
-import 'package:vysera/core/theme/tokens/typography.dart';
-
 class VyseraTheme {
-  static const Color primary = ColorsFromAudit.primary;
-  static const Color primaryContainer = ColorsFromAudit.primaryContainer;
-  static const Color background = ColorsFromAudit.background;
-  static const Color surface = ColorsFromAudit.surface;
-  static const Color onSurface = ColorsFromAudit.onSurface;
-  static const Color onBackground = ColorsFromAudit.onBackground;
-  static const Color mutedText = ColorsFromAudit.mutedText;
-  static const Color border = ColorsFromAudit.border;
+  static ThemeData get darkTheme {
+    final colorScheme = ColorScheme.fromSeed(
+      seedColor: const Color(0xFF6366F1), // Indigo Primary
+      brightness: Brightness.dark,
+      surface: const Color(0xFF0F172A), // Dark Slate Background
+      surfaceContainerHighest: const Color(0xFF1E293B),
+    );
 
-  /// Light theme configuration
-  static ThemeData get lightTheme {
     return ThemeData(
       useMaterial3: true,
-
-      // Material 3 Color Scheme
-      colorScheme: ColorScheme.light(
-        primary: primary,
-        primaryContainer: primaryContainer,
-        surface: surface,
-        onPrimary: Colors.white,
-        onSurface: onSurface,
-        onError: Colors.white,
-      ),
-
-      // Typography (from Design System v1.0)
-      textTheme: TextTheme(
-        displayLarge: TypographySpecs.displayLarge,
-        displayMedium: TypographySpecs.displayMedium,
-        headlineLarge: TypographySpecs.headlineLarge,
-        bodyLarge: TypographySpecs.bodyLarge,
-        labelSmall: TypographySpecs.labelSmall,
-      ),
-
-      // Component defaults
-      appBarTheme: const AppBarTheme(
-        backgroundColor: surface,
+      colorScheme: colorScheme,
+      scaffoldBackgroundColor: colorScheme.surface,
+      cardTheme: CardThemeData(
+        color: colorScheme.surfaceContainerHighest.withValues(alpha: 0.5),
         elevation: 0,
-        centerTitle: false,
-      ),
-      elevatedButtonTheme: ElevatedButtonThemeData(
-        style: ElevatedButton.styleFrom(
-          backgroundColor: primary,
-          foregroundColor: Colors.white,
-          elevation: 0,
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(9999),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: BorderSide(
+            color: colorScheme.outlineVariant.withValues(alpha: 0.2),
           ),
-          padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 12),
         ),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
-        fillColor: surface,
+        fillColor: colorScheme.surfaceContainerHighest.withValues(alpha: 0.3),
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: border),
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(
+            color: colorScheme.outlineVariant.withValues(alpha: 0.3),
+          ),
+        ),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(
+            color: colorScheme.outlineVariant.withValues(alpha: 0.3),
+          ),
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16),
-          borderSide: const BorderSide(color: primary, width: 2),
+          borderRadius: BorderRadius.circular(12),
+          borderSide: BorderSide(color: colorScheme.primary, width: 1.5),
         ),
       ),
     );
