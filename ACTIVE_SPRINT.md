@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 15 |
-| **Phase** | Phase 40 — Sandboxed Plugin Loader Engine |
+| **Sprint** | Sprint 16 |
+| **Phase** | Phase 41–50 — Flutter Native Foundation & M3 Tokens (Wave 3) |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/40-plugin-runtime` |
+| **Current Branch** | `phase/41-flutter-foundation` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Medium — Plugin encapsulation & sandbox isolate validation |
+| **Risk** | Heavy — 25+ shared UI primitives harus zero feature dependency |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Plugin internal terisolasi (100% lokal) yang dapat di-load/unload tanpa merusak runtime utama.
+App Shell responsif (Desktop & Mobile), GoRouter setup, M3 Design System Tokens, dan 25+ Atomic UI Components.
 
 ---
 
@@ -32,11 +32,12 @@ Plugin internal terisolasi (100% lokal) yang dapat di-load/unload tanpa merusak 
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP40-A** | `PluginLoader`, `PluginLifecycleManager`, sandbox isolate wrapper | Core Platform Engineer | `[ ] Planned` | Phase 39 `🔒 Locked` |
-| **WP40-B** | Plugin Management UI tile, enable/disable toggle di Settings | Flutter Feature Engineer | `[ ] Planned` | WP40-A Done |
-| **WP40-C** | Plugin encapsulation audit, `PLUGIN_RUNTIME.md`, `PHASE40_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP40-A & WP40-B Done |
+| **WP41-B** | Core Domain contracts, GoRouter configuration, App bootstrap | Core Platform Engineer | `[ ] Planned` | Wave 2 (Phase 40) `🔒 Locked` |
+| **WP41-A** | Responsive App Shell, Navigation Rail, Top App Bar, M3 Color Scheme & Typography tokens | Flutter Feature Engineer | `[ ] Planned` | WP41-B Done |
+| **WP46-A** | 25+ Atomic UI Components (Button, Card, Input, Modal, Badge, Toast, Skeleton, Chip) | Shared Component Engineer | `[ ] Planned` | WP41-A Done |
+| **WP50-C** | Component catalog audit, `FLUTTER_FOUNDATION_AUDIT.md`, `PHASE41_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP46-A Done |
 
-> **Merge Sequence**: WP40-A ➔ WP40-B ➔ WP40-C
+> **Merge Sequence**: WP41-B ➔ WP41-A ➔ WP46-A ➔ WP50-C
 
 ---
 
@@ -44,13 +45,14 @@ Plugin internal terisolasi (100% lokal) yang dapat di-load/unload tanpa merusak 
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE40_REPORT.md`) created
-- [ ] WP40-A merged to `phase/40-plugin-runtime`
-- [ ] WP40-B merged to `phase/40-plugin-runtime`
-- [ ] WP40-C merged to `phase/40-plugin-runtime`
-- [ ] `phase/40-plugin-runtime` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 40 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 16 (Phase 41–50 Flutter Foundation)
+- [ ] Implementation Report (`docs/PHASE41_REPORT.md`) created
+- [ ] WP41-B merged to `phase/41-flutter-foundation`
+- [ ] WP41-A merged to `phase/41-flutter-foundation`
+- [ ] WP46-A merged to `phase/41-flutter-foundation`
+- [ ] WP50-C merged to `phase/41-flutter-foundation`
+- [ ] `phase/41-flutter-foundation` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 41–50 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 17 (Phase 51 Feature Migration)
 
 ---
 
@@ -58,10 +60,11 @@ Plugin internal terisolasi (100% lokal) yang dapat di-load/unload tanpa merusak 
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP40-B selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP40-A selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP40-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 40 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP41-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP41-B selesai |
+| **Shared Component Engineer** | `⏳ Pending` | Menunggu WP46-A selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP50-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 41–50 di-lock |
 
 ---
 
@@ -75,8 +78,8 @@ Plugin internal terisolasi (100% lokal) yang dapat di-load/unload tanpa merusak 
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 39 (Multi-Agent Coordinator Engine & IPC Bus) Resmi `🔒 Locked` — Sprint 14 Selesai |
-| 2026-08-05 | Sprint 15 (Phase 40 Sandboxed Plugin Loader Engine) Resmi Dimulai |
+| 2026-08-05 | Wave 2 (Phase 31–40 Core AI & Runtime) Resmi `🔒 Locked` — Sprint 15 Selesai |
+| 2026-08-05 | Sprint 16 (Wave 3: Phase 41–50 Flutter Native Foundation & M3 Design Tokens) Resmi Dimulai |
 
 ---
 
@@ -84,23 +87,24 @@ Plugin internal terisolasi (100% lokal) yang dapat di-load/unload tanpa merusak 
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 39 Merged & `🔒 Locked` | `[x]` |
-| WP40-A merged to `phase/40-plugin-runtime` | `[ ]` |
-| WP40-B merged to `phase/40-plugin-runtime` | `[ ]` |
-| WP40-C merged to `phase/40-plugin-runtime` | `[ ]` |
-| `phase/40-plugin-runtime` merged to `main` | `[ ]` |
-| Phase 40 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Wave 2 (Phase 31–40) Merged & `🔒 Locked` | `[x]` |
+| WP41-B merged to `phase/41-flutter-foundation` | `[ ]` |
+| WP41-A merged to `phase/41-flutter-foundation` | `[ ]` |
+| WP46-A merged to `phase/41-flutter-foundation` | `[ ]` |
+| WP50-C merged to `phase/41-flutter-foundation` | `[ ]` |
+| `phase/41-flutter-foundation` merged to `main` | `[ ]` |
+| Phase 41–50 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 16 — Phase 41–50: Flutter Native Foundation & M3 Design Tokens**
+**Sprint 17 — Phase 51–55: Today Dashboard & Spaces Migration**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 41–50 |
-| **Focus** | App Shell responsif (Desktop & Mobile), GoRouter, M3 Tokens, 25+ Atomic UI Components |
-| **Primary Roles** | Flutter Feature Engineer & Shared Component Engineer |
-| **Branch** | `phase/41-flutter-foundation` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 40 `🔒 Locked` |
+| **Phase** | Phase 51–55 |
+| **Focus** | Today Dashboard screen, Space List screen, Space Detail screen tabs |
+| **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
+| **Branch** | `phase/51-today-spaces` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 41–50 `🔒 Locked` |
