@@ -92,7 +92,7 @@ void main() {
 
       final tasksState = TasksState(
         tasks: [task1, task2],
-        filterStatus: 'completed',
+        selectedStatusFilter: 'completed',
       );
 
       expect(tasksState.filteredTasks.length, equals(1));
