@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 08 |
-| **Phase** | Phase 23 — Space & Workspace State Management |
+| **Sprint** | Sprint 09 |
+| **Phase** | Phase 24–25 — Notes & Tasks Core Integration |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/23-spaces` |
+| **Current Branch** | `phase/24-notes-tasks` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Medium — Space state design harus selesai sebelum WP23-A dapat dimulai |
+| **Risk** | Medium — Schema Notes & Tasks harus future-proof untuk Phase 76 |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Mengimplementasikan manajemen ruang kerja (Space Management) termasuk state navigasi aktif, persistensi context, dan repositori data lokal — tanpa menyentuh modul lain yang sudah di-lock.
+Integrasi penuh modul Catatan (Notes) dan Tugas (Tasks) ke dalam storage engine lokal dengan filter, query engine, dan komponen antarmuka pendukung.
 
 ---
 
@@ -32,11 +32,11 @@ Mengimplementasikan manajemen ruang kerja (Space Management) termasuk state navi
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP23-B** | `SpaceRepository` contract, `ActiveSpaceNotifier` (Riverpod), Local Storage Adapter | Core Platform Engineer | `[ ] Planned` | Contract Interface di `lib/core/contracts/` |
-| **WP23-A** | Space Switcher Dropdown, Active Space Indicator Card, Space List Tile | Flutter Feature Engineer | `[ ] Planned` | WP23-B Done |
-| **WP23-C** | Unit test WP23-B, Widget test WP23-A, `flutter analyze` clean, `SPACES_ARCHITECTURE.md` | Independent Feature Engineer | `[ ] Waiting` | WP23-A & WP23-B Done |
+| **WP24-B** | `NoteRepository`, `TaskRepository`, Local Filter Query Engine | Core Platform Engineer | `[ ] Planned` | Phase 23 `🔒 Locked` |
+| **WP24-A** | Markdown Note Editor view, Task Checklist Item widget, Category Badge | Flutter Feature Engineer | `[ ] Planned` | WP24-B Done |
+| **WP24-C** | Unit test repositories, feature test editor & checklist, `PHASE24_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP24-A & WP24-B Done |
 
-> **Merge Sequence**: WP23-B ➔ WP23-A ➔ WP23-C
+> **Merge Sequence**: WP24-B ➔ WP24-A ➔ WP24-C
 
 ---
 
@@ -44,14 +44,13 @@ Mengimplementasikan manajemen ruang kerja (Space Management) termasuk state navi
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] `SPACES_ARCHITECTURE.md` documented
-- [ ] Implementation Report (`docs/PHASE23_REPORT.md`) created
-- [ ] WP23-B merged to `phase/23-spaces`
-- [ ] WP23-A merged to `phase/23-spaces`
-- [ ] WP23-C merged to `phase/23-spaces`
-- [ ] `phase/23-spaces` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 23 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 09
+- [ ] Implementation Report (`docs/PHASE24_REPORT.md`) created
+- [ ] WP24-B merged to `phase/24-notes-tasks`
+- [ ] WP24-A merged to `phase/24-notes-tasks`
+- [ ] WP24-C merged to `phase/24-notes-tasks`
+- [ ] `phase/24-notes-tasks` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 24–25 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 10
 
 ---
 
@@ -59,10 +58,10 @@ Mengimplementasikan manajemen ruang kerja (Space Management) termasuk state navi
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP23-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP23-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP23-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 23 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP24-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP24-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP24-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 24 di-lock |
 
 ---
 
@@ -76,9 +75,8 @@ Mengimplementasikan manajemen ruang kerja (Space Management) termasuk state navi
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 22 `🔒 Locked` — Sprint 08 dimulai |
-| 2026-08-05 | Merge sequence ditetapkan: WP23-B ➔ WP23-A ➔ WP23-C |
-| 2026-08-05 | Contract Interface wajib dikunci di `lib/core/contracts/` sebelum eksekusi paralel |
+| 2026-08-05 | Phase 23 `🔒 Locked` — Sprint 08 Selesai |
+| 2026-08-05 | Sprint 09 (Phase 24–25 Notes & Tasks) Resmi Dimulai |
 
 ---
 
@@ -86,22 +84,23 @@ Mengimplementasikan manajemen ruang kerja (Space Management) termasuk state navi
 
 | Entry | Status |
 | :--- | :---: |
-| WP23-B merged to `phase/23-spaces` | `[ ]` |
-| WP23-A merged to `phase/23-spaces` | `[ ]` |
-| WP23-C merged to `phase/23-spaces` | `[ ]` |
-| `phase/23-spaces` merged to `main` | `[ ]` |
-| Phase 23 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 23 Merged & `🔒 Locked` | `[x]` |
+| WP24-B merged to `phase/24-notes-tasks` | `[ ]` |
+| WP24-A merged to `phase/24-notes-tasks` | `[ ]` |
+| WP24-C merged to `phase/24-notes-tasks` | `[ ]` |
+| `phase/24-notes-tasks` merged to `main` | `[ ]` |
+| Phase 24–25 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 09 — Phase 24–25: Notes & Tasks Core Integration**
+**Sprint 10 — Phase 26–28: Calendar, Files & Storage Foundation**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 24–25 |
-| **Focus** | Markdown Note Editor, Task Checklist UI, NoteRepository & TaskRepository |
+| **Phase** | Phase 26–28 |
+| **Focus** | Calendar Day/Week/Month View Scaffold, File Explorer List Tile, Storage Provider Adapter |
 | **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
-| **Branch** | `phase/24-notes-tasks` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 23 `🔒 Locked` |
+| **Branch** | `phase/26-calendar-files` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 24–25 `🔒 Locked` |
