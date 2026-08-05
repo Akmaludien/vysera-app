@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 21 |
-| **Phase** | Phase 76–85 — Personal Local Database & Security Engine (Wave 4 Start) |
+| **Sprint** | Sprint 22 |
+| **Phase** | Phase 86–100 — AI Runtime Deep Integration & LLM Tool Calling Engine |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/76-local-database` |
+| **Current Branch** | `phase/86-ai-tool-calling` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Heavy — Enkripsi data lokal AES-256 & migration safety |
+| **Risk** | Heavy — Autonomous Tool Calling & Plugin execution validation |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Isar Local Database schema (Spaces, Notes, Tasks, Files, Calendar), AES-256 local database encryption, dan Secure Key Storage service.
+Engine Tool Calling LLM (AI dapat memanggil fungsi internal secara otomatis), Plugin Invocation via LLM, dan Memory/Context Manager.
 
 ---
 
@@ -32,11 +32,11 @@ Isar Local Database schema (Spaces, Notes, Tasks, Files, Calendar), AES-256 loca
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP76-B** | `LocalDatabaseService`, Isar schemas, AES-256 encryption manager | Core Platform Engineer | `[ ] Planned` | Wave 3 (Phase 75) `🔒 Locked` |
-| **WP76-A** | Database encryption settings UI, Key Backup & Reset wizard | Flutter Feature Engineer | `[ ] Planned` | WP76-B Done |
-| **WP85-C** | Database benchmark suite, `LOCAL_DATABASE_ARCHITECTURE.md`, `PHASE76_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP76-A Done |
+| **WP86-B** | `LLMToolCallingEngine`, Tool Registry, `PluginToolAdapter` | Core Platform Engineer | `[ ] Planned` | Phase 76–85 `🔒 Locked` |
+| **WP86-A** | AI Assistant Tool Execution Indicator & User Confirmation Modal | Flutter Feature Engineer | `[ ] Planned` | WP86-B Done |
+| **WP100-C** | Tool calling test suite, `AI_TOOL_CALLING_ARCHITECTURE.md`, `PHASE86_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP86-A Done |
 
-> **Merge Sequence**: WP76-B ➔ WP76-A ➔ WP85-C
+> **Merge Sequence**: WP86-B ➔ WP86-A ➔ WP100-C
 
 ---
 
@@ -44,13 +44,13 @@ Isar Local Database schema (Spaces, Notes, Tasks, Files, Calendar), AES-256 loca
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE76_REPORT.md`) created
-- [ ] WP76-B merged to `phase/76-local-database`
-- [ ] WP76-A merged to `phase/76-local-database`
-- [ ] WP85-C merged to `phase/76-local-database`
-- [ ] `phase/76-local-database` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 76–85 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 22 (Phase 86–100 AI Integration)
+- [ ] Implementation Report (`docs/PHASE86_REPORT.md`) created
+- [ ] WP86-B merged to `phase/86-ai-tool-calling`
+- [ ] WP86-A merged to `phase/86-ai-tool-calling`
+- [ ] WP100-C merged to `phase/86-ai-tool-calling`
+- [ ] `phase/86-ai-tool-calling` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 86–100 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 23 (Phase 101–115 Workspace Intelligence)
 
 ---
 
@@ -58,10 +58,10 @@ Isar Local Database schema (Spaces, Notes, Tasks, Files, Calendar), AES-256 loca
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP76-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP76-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP85-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 76–85 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP86-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP86-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP100-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 86–100 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Isar Local Database schema (Spaces, Notes, Tasks, Files, Calendar), AES-256 loca
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Wave 3 (Phase 41–75 Flutter Feature Migration & Parity Lock) Resmi `🔒 Locked` — Sprint 20 Selesai |
-| 2026-08-05 | Sprint 21 (Wave 4: Phase 76–85 Personal Local Database & Security Engine) Resmi Dimulai |
+| 2026-08-05 | Phase 76–85 (Personal Local Database & Security Engine) Resmi `🔒 Locked` — 🎉 50% Milestone Achieved! |
+| 2026-08-05 | Sprint 22 (Phase 86–100 AI Runtime Deep Integration & Tool Calling) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Isar Local Database schema (Spaces, Notes, Tasks, Files, Calendar), AES-256 loca
 
 | Entry | Status |
 | :--- | :---: |
-| Wave 3 (Phase 41–75) Merged & `🔒 Locked` | `[x]` |
-| WP76-B merged to `phase/76-local-database` | `[ ]` |
-| WP76-A merged to `phase/76-local-database` | `[ ]` |
-| WP85-C merged to `phase/76-local-database` | `[ ]` |
-| `phase/76-local-database` merged to `main` | `[ ]` |
-| Phase 76–85 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 76–85 Merged & `🔒 Locked` (50% Milestone) | `[x]` |
+| WP86-B merged to `phase/86-ai-tool-calling` | `[ ]` |
+| WP86-A merged to `phase/86-ai-tool-calling` | `[ ]` |
+| WP100-C merged to `phase/86-ai-tool-calling` | `[ ]` |
+| `phase/86-ai-tool-calling` merged to `main` | `[ ]` |
+| Phase 86–100 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 22 — Phase 86–100: AI Runtime Deep Integration & Tool Calling**
+**Sprint 23 — Phase 101–115: Workspace Intelligence & Local Semantic Search Engine**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 86–100 |
-| **Focus** | LLM Tool Calling Engine, Plugin Invocation via LLM, Memory/Context Manager |
+| **Phase** | Phase 101–115 |
+| **Focus** | Auto-indexer, Auto-tagger, Vector Embedding, Local Semantic Search |
 | **Primary Roles** | Core Platform Engineer & Technical Lead |
-| **Branch** | `phase/86-ai-tool-calling` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 76–85 `🔒 Locked` |
+| **Branch** | `phase/101-semantic-search` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 86–100 `🔒 Locked` |
