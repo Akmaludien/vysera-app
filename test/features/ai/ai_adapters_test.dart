@@ -16,10 +16,10 @@ void main() {
       expect(openai.providerType, equals(AIProviderType.openai));
       expect(openai.providerName, equals('OpenAI'));
 
-      final anthropic = factory.getAdapter(AIProviderType.anthropic);
+      final anthropic = factory.getAdapter(AIProviderType.anthropic) as AnthropicAdapter;
       expect(anthropic.providerType, equals(AIProviderType.anthropic));
 
-      final gemini = factory.getAdapter(AIProviderType.gemini);
+      final gemini = factory.getAdapter(AIProviderType.gemini) as GeminiAdapter;
       expect(gemini.providerType, equals(AIProviderType.gemini));
 
       final ollama = factory.getAdapter(AIProviderType.ollama);

@@ -9,7 +9,7 @@ class FocusModeDialog extends StatefulWidget {
 
 class _FocusModeDialogState extends State<FocusModeDialog> {
   bool _isRunning = false;
-  int _seconds = 1500; // 25:00
+  final int _seconds = 1500; // 25:00
 
   String _formatTime(int sec) {
     final m = (sec ~/ 60).toString().padLeft(2, '0');

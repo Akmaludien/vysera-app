@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../core/domain/entities/space_entity.dart';
-import '../providers/spaces_providers.dart';
+import '../../../core/state/providers/app_providers.dart';
 
 class ActiveSpaceCard extends ConsumerWidget {
   final VoidCallback? onManageTap;
@@ -12,7 +11,7 @@ class ActiveSpaceCard extends ConsumerWidget {
   });
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final activeSpace = ref.watch(activeSpaceProvider);
     final theme = Theme.of(context);
 

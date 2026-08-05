@@ -93,7 +93,6 @@ class TaskItemCard extends StatelessWidget {
         label = 'MED';
         break;
       case TaskPriority.low:
-      default:
         color = Colors.green;
         label = 'LOW';
         break;

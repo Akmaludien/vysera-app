@@ -1,16 +1,44 @@
 import '../contracts/plugin_contract.dart';
 import 'plugin_lifecycle_manager.dart';
 import 'isolate_plugin_sandbox.dart';
+import 'plugin_factory.dart';
+import 'plugin.dart';
+import 'models/plugin_manifest.dart';
 
 class PluginLoader {
   final PluginLifecycleManager lifecycleManager;
   final IsolatePluginSandbox sandbox;
   final Map<String, IPlugin> _loadedPlugins = {};
+  final List<PluginFactory> _factories = [];
 
   PluginLoader({
-    required this.lifecycleManager,
-    required this.sandbox,
-  });
+    PluginLifecycleManager? lifecycleManager,
+    IsolatePluginSandbox? sandbox,
+  })  : lifecycleManager = lifecycleManager ?? PluginLifecycleManager(),
+        sandbox = sandbox ?? IsolatePluginSandbox();
+
+  void registerFactory(PluginFactory factory) {
+    if (!_factories.contains(factory)) {
+      _factories.add(factory);
+    }
+  }
+
+  bool unregisterFactory(PluginFactory factory) {
+    return _factories.remove(factory);
+  }
+
+  bool canLoad(String pluginId, {String? entryPoint}) {
+    return _factories.any((f) => f.supports(pluginId, entryPoint: entryPoint));
+  }
+
+  Plugin load(PluginManifest manifest) {
+    for (final factory in _factories) {
+      if (factory.supports(manifest.id, entryPoint: manifest.entryPoint)) {
+        return factory.create(manifest);
+      }
+    }
+    throw Exception('No supported factory for plugin: ${manifest.id}');
+  }
 
   Future<void> registerAndEnable(IPlugin plugin) async {
     final metadata = PluginMetadata(

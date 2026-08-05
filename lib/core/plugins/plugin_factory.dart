@@ -16,6 +16,20 @@ abstract class PluginFactory {
   /// null when bound to a specific [pluginId].
   String? get entryPoint;
 
+  /// Whether this factory can build a plugin for [pluginId] / [entryPoint].
+  ///
+  /// A factory bound to a specific [pluginId] matches that id exactly. A
+  /// generic factory (null [pluginId]) matches when [entryPoint] is null or
+  /// equals this factory's [entryPoint].
+  bool supports(String pluginId, {String? entryPoint}) {
+    final boundId = this.pluginId;
+    if (boundId != null) {
+      return boundId == pluginId;
+    }
+    if (entryPoint == null) return true;
+    return this.entryPoint == entryPoint;
+  }
+
   /// Builds a plugin instance from [manifest].
   Plugin create(PluginManifest manifest);
 }

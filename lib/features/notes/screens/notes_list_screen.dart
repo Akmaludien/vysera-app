@@ -68,13 +68,18 @@ class NotesListScreen extends ConsumerWidget {
             final notifier = ref.read(notesNotifierProvider.notifier);
 
             if (noteToEdit == null) {
-              final ok = await notifier.createNote(
-                title: title,
-                content: content,
-                tags: tagsRaw,
-                isPinned: isPinned,
+              await notifier.createNote(
+                NoteEntity(
+                  id: 'note_${DateTime.now().millisecondsSinceEpoch}',
+                  title: title,
+                  content: content,
+                  tags: tagsRaw,
+                  isPinned: isPinned,
+                  createdAt: DateTime.now(),
+                  updatedAt: DateTime.now(),
+                ),
               );
-              if (context.mounted && ok) {
+              if (context.mounted) {
                 VyseraToastService.show(context, message: 'Note created successfully!', type: VyseraToastType.success);
               }
             } else {
@@ -88,8 +93,8 @@ class NotesListScreen extends ConsumerWidget {
                 createdAt: noteToEdit.createdAt,
                 updatedAt: DateTime.now(),
               );
-              final ok = await notifier.updateNote(updated);
-              if (context.mounted && ok) {
+              await notifier.updateNote(updated);
+              if (context.mounted) {
                 VyseraToastService.show(context, message: 'Note updated!', type: VyseraToastType.success);
               }
             }
@@ -249,7 +254,7 @@ class NotesListScreen extends ConsumerWidget {
                               ),
                               tooltip: note.isPinned ? 'Unpin Note' : 'Pin Note',
                               onPressed: () async {
-                                await ref.read(notesNotifierProvider.notifier).togglePinNote(note);
+                                await ref.read(notesNotifierProvider.notifier).togglePinNote(note.id);
                                 if (context.mounted) {
                                   VyseraToastService.show(
                                     context,

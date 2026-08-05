@@ -16,6 +16,7 @@ void main() {
         eventBus: eventBus,
         lifecycleManager: lifecycleManager,
       );
+      expect(coordinator, isNotNull);
     });
 
     tearDown(() async {

@@ -60,13 +60,13 @@ class CalendarScreen extends ConsumerWidget {
             const SizedBox(height: 16.0),
 
             // --- ACTIVE VIEW ---
-            if (state.viewMode == 'agenda')
+            if (state.viewMode == CalendarViewMode.agenda)
               const AgendaView()
-            else if (state.viewMode == 'today')
+            else if (state.viewMode == CalendarViewMode.today)
               const TodayView()
-            else if (state.viewMode == 'day')
+            else if (state.viewMode == CalendarViewMode.day)
               const DayView()
-            else if (state.viewMode == 'week')
+            else if (state.viewMode == CalendarViewMode.week)
               const WeekView()
             else
               const MonthView(),
@@ -140,7 +140,7 @@ class CalendarScreen extends ConsumerWidget {
             );
             final sortDropdown = VyseraDropdown<String>(
               label: 'Sort',
-              value: state.sortBy,
+              value: ref.read(calendarNotifierProvider.notifier).sortByLabel,
               items: const [
                 DropdownMenuItem(value: 'date_asc', child: Text('Date ↑')),
                 DropdownMenuItem(value: 'date_desc', child: Text('Date ↓')),
@@ -200,7 +200,7 @@ class CalendarScreen extends ConsumerWidget {
   Widget _viewChip(BuildContext context, WidgetRef ref, CalendarState state, String mode, String label) {
     return VyseraChip(
       label: label,
-      isSelected: state.viewMode == mode,
+      isSelected: state.viewMode.name == mode,
       onTap: () => ref.read(calendarNotifierProvider.notifier).setViewMode(mode),
     );
   }
@@ -213,17 +213,17 @@ class CalendarScreen extends ConsumerWidget {
 
     final String title;
     switch (state.viewMode) {
-      case 'today':
-      case 'day':
+      case CalendarViewMode.today:
+      case CalendarViewMode.day:
         title = '${weekdays[date.weekday - 1]}, ${date.day} ${months[date.month - 1]} ${date.year}';
         break;
-      case 'week':
+      case CalendarViewMode.week:
         title = 'Week of ${date.day} ${months[date.month - 1]} ${date.year}';
         break;
-      case 'month':
+      case CalendarViewMode.month:
         title = '${months[date.month - 1]} ${date.year}';
         break;
-      default:
+      case CalendarViewMode.agenda:
         title = 'Unified Timeline';
     }
 

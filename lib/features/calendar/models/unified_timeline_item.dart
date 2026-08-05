@@ -52,6 +52,8 @@ class UnifiedTimelineItem {
     this.rawEntity,
   });
 
+  String get itemType => sourceType.name;
+
   UnifiedTimelineItem copyWith({
     String? id,
     UnifiedTimelineSourceType? sourceType,

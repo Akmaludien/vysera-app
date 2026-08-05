@@ -18,6 +18,26 @@ class NoteEntity extends BaseEntity {
     required super.updatedAt,
   });
 
+  NoteEntity copyWith({
+    String? title,
+    String? content,
+    String? spaceId,
+    List<String>? tags,
+    bool? isPinned,
+    DateTime? updatedAt,
+  }) {
+    return NoteEntity(
+      id: id,
+      title: title ?? this.title,
+      content: content ?? this.content,
+      spaceId: spaceId ?? this.spaceId,
+      tags: tags ?? this.tags,
+      isPinned: isPinned ?? this.isPinned,
+      createdAt: createdAt,
+      updatedAt: updatedAt ?? this.updatedAt,
+    );
+  }
+
   Map<String, dynamic> toJson() => {
     'id': id,
     'title': title,

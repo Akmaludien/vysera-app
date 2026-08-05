@@ -15,6 +15,13 @@ class GlobalSearchDialog extends StatefulWidget {
     this.onResultTap,
   });
 
+  static Future<void> show(BuildContext context) {
+    return showDialog(
+      context: context,
+      builder: (context) => const GlobalSearchDialog(),
+    );
+  }
+
   @override
   State<GlobalSearchDialog> createState() => _GlobalSearchDialogState();
 }

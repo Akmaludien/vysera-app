@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/domain/entities/space_entity.dart';
+import '../../../core/state/providers/app_providers.dart';
 import '../providers/spaces_providers.dart';
 
 class SpaceSwitcherDropdown extends ConsumerWidget {
@@ -12,7 +13,7 @@ class SpaceSwitcherDropdown extends ConsumerWidget {
   });
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final spacesState = ref.watch(spacesNotifierProvider);
     final activeSpace = ref.watch(activeSpaceProvider);
     final theme = Theme.of(context);

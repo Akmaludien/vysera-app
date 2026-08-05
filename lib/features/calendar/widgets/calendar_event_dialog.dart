@@ -186,32 +186,25 @@ Future<void> showCalendarEventDialog(
           final notifier = ref.read(calendarNotifierProvider.notifier);
 
           if (event == null) {
-            final ok = await notifier.createEvent(
+            await notifier.createEvent(
               title: title,
+              date: startTime,
               description: descController.text.trim(),
               startTime: startTime,
               endTime: endTime,
               location: locationController.text.trim(),
               isAllDay: isAllDay,
             );
-            if (context.mounted && ok) {
+            if (context.mounted) {
               VyseraToastService.show(context, message: 'Event "$title" scheduled!', type: VyseraToastType.success);
             }
           } else {
-            final updated = CalendarEventEntity(
-              id: event.id,
+            await notifier.updateEvent(
+              event.id,
               title: title,
-              description: descController.text.trim(),
-              spaceId: event.spaceId,
-              startTime: startTime,
-              endTime: endTime,
-              location: locationController.text.trim(),
-              isAllDay: isAllDay,
-              createdAt: event.createdAt,
-              updatedAt: DateTime.now(),
+              date: startTime,
             );
-            final ok = await notifier.updateEvent(updated);
-            if (context.mounted && ok) {
+            if (context.mounted) {
               VyseraToastService.show(context, message: 'Event updated!', type: VyseraToastType.success);
             }
           }
@@ -297,8 +290,8 @@ class CalendarEventDetailSheet {
               context,
               itemName: event.title,
               onDelete: () async {
-                final ok = await ref.read(calendarNotifierProvider.notifier).deleteEvent(event.id);
-                if (context.mounted && ok) {
+                await ref.read(calendarNotifierProvider.notifier).deleteEvent(event.id);
+                if (context.mounted) {
                   VyseraToastService.show(context, message: 'Event deleted', type: VyseraToastType.info);
                 }
               },
