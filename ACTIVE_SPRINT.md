@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 16 |
-| **Phase** | Phase 41–50 — Flutter Native Foundation & M3 Tokens (Wave 3) |
+| **Sprint** | Sprint 17 |
+| **Phase** | Phase 51–55 — Today Dashboard & Spaces Feature Migration |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/41-flutter-foundation` |
+| **Current Branch** | `phase/51-today-spaces` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Heavy — 25+ shared UI primitives harus zero feature dependency |
+| **Risk** | Medium — Responsive layout & state synchronization |
 
 ---
 
 ## 🎯 Sprint Objective
 
-App Shell responsif (Desktop & Mobile), GoRouter setup, M3 Design System Tokens, dan 25+ Atomic UI Components.
+Today Dashboard screen reaktif (Today overview, recent activity, quick task entry) dan Spaces management screens (Space list, Space detail tabs).
 
 ---
 
@@ -32,12 +32,12 @@ App Shell responsif (Desktop & Mobile), GoRouter setup, M3 Design System Tokens,
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP41-B** | Core Domain contracts, GoRouter configuration, App bootstrap | Core Platform Engineer | `[ ] Planned` | Wave 2 (Phase 40) `🔒 Locked` |
-| **WP41-A** | Responsive App Shell, Navigation Rail, Top App Bar, M3 Color Scheme & Typography tokens | Flutter Feature Engineer | `[ ] Planned` | WP41-B Done |
-| **WP46-A** | 25+ Atomic UI Components (Button, Card, Input, Modal, Badge, Toast, Skeleton, Chip) | Shared Component Engineer | `[ ] Planned` | WP41-A Done |
-| **WP50-C** | Component catalog audit, `FLUTTER_FOUNDATION_AUDIT.md`, `PHASE41_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP46-A Done |
+| **WP51-B** | Space Riverpod providers, Today overview data providers | Core Platform Engineer | `[ ] Planned` | Phase 41–50 `🔒 Locked` |
+| **WP51-A** | `TodayDashboardScreen` dengan greeting, quick task, recent notes card | Flutter Feature Engineer | `[ ] Planned` | WP51-B Done |
+| **WP54-A** | `SpaceListScreen` & `SpaceDetailScreen` dengan grid/list view & category chips | Flutter Feature Engineer | `[ ] Planned` | WP51-A Done |
+| **WP55-C** | Today & Spaces QA test suite, `TODAY_SPACES_ARCHITECTURE.md`, `PHASE51_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP54-A Done |
 
-> **Merge Sequence**: WP41-B ➔ WP41-A ➔ WP46-A ➔ WP50-C
+> **Merge Sequence**: WP51-B ➔ WP51-A ➔ WP54-A ➔ WP55-C
 
 ---
 
@@ -45,14 +45,14 @@ App Shell responsif (Desktop & Mobile), GoRouter setup, M3 Design System Tokens,
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE41_REPORT.md`) created
-- [ ] WP41-B merged to `phase/41-flutter-foundation`
-- [ ] WP41-A merged to `phase/41-flutter-foundation`
-- [ ] WP46-A merged to `phase/41-flutter-foundation`
-- [ ] WP50-C merged to `phase/41-flutter-foundation`
-- [ ] `phase/41-flutter-foundation` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 41–50 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 17 (Phase 51 Feature Migration)
+- [ ] Implementation Report (`docs/PHASE51_REPORT.md`) created
+- [ ] WP51-B merged to `phase/51-today-spaces`
+- [ ] WP51-A merged to `phase/51-today-spaces`
+- [ ] WP54-A merged to `phase/51-today-spaces`
+- [ ] WP55-C merged to `phase/51-today-spaces`
+- [ ] `phase/51-today-spaces` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 51–55 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 18 (Phase 56–60 Notes & Tasks)
 
 ---
 
@@ -60,11 +60,10 @@ App Shell responsif (Desktop & Mobile), GoRouter setup, M3 Design System Tokens,
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP41-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP41-B selesai |
-| **Shared Component Engineer** | `⏳ Pending` | Menunggu WP46-A selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP50-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 41–50 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP51-A & WP54-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP51-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP55-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 51–55 di-lock |
 
 ---
 
@@ -78,8 +77,8 @@ App Shell responsif (Desktop & Mobile), GoRouter setup, M3 Design System Tokens,
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Wave 2 (Phase 31–40 Core AI & Runtime) Resmi `🔒 Locked` — Sprint 15 Selesai |
-| 2026-08-05 | Sprint 16 (Wave 3: Phase 41–50 Flutter Native Foundation & M3 Design Tokens) Resmi Dimulai |
+| 2026-08-05 | Phase 41–50 (Flutter Native Foundation & M3 Tokens) Resmi `🔒 Locked` — Sprint 16 Selesai |
+| 2026-08-05 | Sprint 17 (Phase 51–55 Today Dashboard & Spaces Feature Migration) Resmi Dimulai |
 
 ---
 
@@ -87,24 +86,24 @@ App Shell responsif (Desktop & Mobile), GoRouter setup, M3 Design System Tokens,
 
 | Entry | Status |
 | :--- | :---: |
-| Wave 2 (Phase 31–40) Merged & `🔒 Locked` | `[x]` |
-| WP41-B merged to `phase/41-flutter-foundation` | `[ ]` |
-| WP41-A merged to `phase/41-flutter-foundation` | `[ ]` |
-| WP46-A merged to `phase/41-flutter-foundation` | `[ ]` |
-| WP50-C merged to `phase/41-flutter-foundation` | `[ ]` |
-| `phase/41-flutter-foundation` merged to `main` | `[ ]` |
-| Phase 41–50 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 41–50 Merged & `🔒 Locked` | `[x]` |
+| WP51-B merged to `phase/51-today-spaces` | `[ ]` |
+| WP51-A merged to `phase/51-today-spaces` | `[ ]` |
+| WP54-A merged to `phase/51-today-spaces` | `[ ]` |
+| WP55-C merged to `phase/51-today-spaces` | `[ ]` |
+| `phase/51-today-spaces` merged to `main` | `[ ]` |
+| Phase 51–55 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 17 — Phase 51–55: Today Dashboard & Spaces Migration**
+**Sprint 18 — Phase 56–60: Notes & Tasks Flutter Migration**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 51–55 |
-| **Focus** | Today Dashboard screen, Space List screen, Space Detail screen tabs |
+| **Phase** | Phase 56–60 |
+| **Focus** | Notes List, Markdown Note Editor View, Task Checklist, Priority Filter, Board View |
 | **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
-| **Branch** | `phase/51-today-spaces` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 41–50 `🔒 Locked` |
+| **Branch** | `phase/56-notes-tasks` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 51–55 `🔒 Locked` |
