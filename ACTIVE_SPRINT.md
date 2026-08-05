@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 26 |
-| **Phase** | Phase 136–145 — Automation Engine & Workflow Builder |
+| **Sprint** | Sprint 27 |
+| **Phase** | Phase 146–155 — Personal Knowledge Engine & Knowledge Graph Visualizer |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/136-automation` |
+| **Current Branch** | `phase/146-knowledge-graph` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Low — Rule Trigger Engine & Local Workflow Builder |
+| **Risk** | Low — Obsidian Markdown [[WikiLink]] Parser & Graph Canvas |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Rule Trigger Engine (e.g. On Note Created ➔ Auto Tag ➔ Trigger Subagent), Cron Scheduler, dan Workflow Builder Canvas UI.
+Obsidian Markdown `[[WikiLink]]` Parser, Backlink Indexer, dan Knowledge Graph Visualizer Canvas.
 
 ---
 
@@ -32,11 +32,11 @@ Rule Trigger Engine (e.g. On Note Created ➔ Auto Tag ➔ Trigger Subagent), Cr
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP136-B** | `WorkflowEngine`, `RuleTriggerService`, `CronTaskScheduler` | Core Platform Engineer | `[ ] Planned` | Phase 126–135 `🔒 Locked` |
-| **WP136-A** | `WorkflowBuilderScreen`, `RuleTileCard` | Flutter Feature Engineer | `[ ] Planned` | WP136-B Done |
-| **WP145-C** | Automation test suite, `AUTOMATION_ENGINE_ARCHITECTURE.md`, `PHASE136_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP136-A Done |
+| **WP146-B** | `BacklinkIndexerService`, `ObsidianMarkdownParser`, Graph Node Builder | Core Platform Engineer | `[ ] Planned` | Phase 136–145 `🔒 Locked` |
+| **WP146-A** | `KnowledgeGraphScreen`, `NodeGraphCanvasWidget` | Flutter Feature Engineer | `[ ] Planned` | WP146-B Done |
+| **WP155-C** | Knowledge graph test suite, `KNOWLEDGE_GRAPH_ARCHITECTURE.md`, `PHASE146_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP146-A Done |
 
-> **Merge Sequence**: WP136-B ➔ WP136-A ➔ WP145-C
+> **Merge Sequence**: WP146-B ➔ WP146-A ➔ WP155-C
 
 ---
 
@@ -44,13 +44,13 @@ Rule Trigger Engine (e.g. On Note Created ➔ Auto Tag ➔ Trigger Subagent), Cr
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE136_REPORT.md`) created
-- [ ] WP136-B merged to `phase/136-automation`
-- [ ] WP136-A merged to `phase/136-automation`
-- [ ] WP145-C merged to `phase/136-automation`
-- [ ] `phase/136-automation` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 136–145 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 27 (Phase 146–155 Personal Knowledge Engine)
+- [ ] Implementation Report (`docs/PHASE146_REPORT.md`) created
+- [ ] WP146-B merged to `phase/146-knowledge-graph`
+- [ ] WP146-A merged to `phase/146-knowledge-graph`
+- [ ] WP155-C merged to `phase/146-knowledge-graph`
+- [ ] `phase/146-knowledge-graph` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 146–155 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 28 (Phase 156–165 Quality & Performance Polish)
 
 ---
 
@@ -58,10 +58,10 @@ Rule Trigger Engine (e.g. On Note Created ➔ Auto Tag ➔ Trigger Subagent), Cr
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP136-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP136-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP145-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 136–145 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP146-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP146-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP155-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 146–155 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Rule Trigger Engine (e.g. On Note Created ➔ Auto Tag ➔ Trigger Subagent), Cr
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 126–135 (File Intelligence & Attachment AI Engine) Resmi `🔒 Locked` — Sprint 25 Selesai |
-| 2026-08-05 | Sprint 26 (Phase 136–145 Automation Engine & Workflow Builder) Resmi Dimulai |
+| 2026-08-05 | Phase 136–145 (Automation Engine & Workflow Builder) Resmi `🔒 Locked` — Sprint 26 Selesai (85% Progress!) |
+| 2026-08-05 | Sprint 27 (Phase 146–155 Personal Knowledge Engine & Graph Visualizer) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Rule Trigger Engine (e.g. On Note Created ➔ Auto Tag ➔ Trigger Subagent), Cr
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 126–135 Merged & `🔒 Locked` | `[x]` |
-| WP136-B merged to `phase/136-automation` | `[ ]` |
-| WP136-A merged to `phase/136-automation` | `[ ]` |
-| WP145-C merged to `phase/136-automation` | `[ ]` |
-| `phase/136-automation` merged to `main` | `[ ]` |
-| Phase 136–145 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 136–145 Merged & `🔒 Locked` | `[x]` |
+| WP146-B merged to `phase/146-knowledge-graph` | `[ ]` |
+| WP146-A merged to `phase/146-knowledge-graph` | `[ ]` |
+| WP155-C merged to `phase/146-knowledge-graph` | `[ ]` |
+| `phase/146-knowledge-graph` merged to `main` | `[ ]` |
+| Phase 146–155 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 27 — Phase 146–155: Personal Knowledge Engine & Graph Visualizer**
+**Sprint 28 — Phase 156–165: Quality Audit & Performance Optimization**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 146–155 |
-| **Focus** | Knowledge Graph Visualizer, Backlink Manager, Obsidian Markdown Parser |
+| **Phase** | Phase 156–165 |
+| **Focus** | Integration Test Suite, Memory Profiling, CPU Optimization, UX Polish |
 | **Primary Roles** | Core Platform Engineer & Technical Lead |
-| **Branch** | `phase/146-knowledge-graph` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 136–145 `🔒 Locked` |
+| **Branch** | `phase/156-quality-optimization` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 146–155 `🔒 Locked` |
