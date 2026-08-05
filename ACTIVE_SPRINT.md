@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 18 |
-| **Phase** | Phase 56–60 — Notes & Tasks Flutter Feature Migration |
+| **Sprint** | Sprint 19 |
+| **Phase** | Phase 61–65 — Calendar & Files Flutter Feature Migration |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/56-notes-tasks` |
+| **Current Branch** | `phase/61-calendar-files` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Low — Feature UI reaktif & Markdown preview |
+| **Risk** | Low — Calendar view switcher & File explorer list tiles |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Notes List screen, Markdown Note Editor View, Task Checklist, Priority Filter, dan Board View.
+CalendarViewScaffold (Day/Week/Month view switcher modes) dan File Explorer List dengan tag filter chips.
 
 ---
 
@@ -32,12 +32,12 @@ Notes List screen, Markdown Note Editor View, Task Checklist, Priority Filter, d
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP56-B** | Notes & Tasks Riverpod providers & state notifier | Core Platform Engineer | `[ ] Planned` | Phase 51–55 `🔒 Locked` |
-| **WP56-A** | `NoteListScreen` & `NoteEditorScreen` dengan Toolbar Markdown & Preview toggle | Flutter Feature Engineer | `[ ] Planned` | WP56-B Done |
-| **WP58-A** | `TaskListScreen` dengan interactive TaskItemCard & Priority filter chips | Flutter Feature Engineer | `[ ] Planned` | WP56-A Done |
-| **WP60-C** | Notes & Tasks QA test suite, `NOTES_TASKS_ARCHITECTURE.md`, `PHASE56_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP58-A Done |
+| **WP61-B** | Calendar & File Riverpod providers & state notifiers | Core Platform Engineer | `[ ] Planned` | Phase 56–60 `🔒 Locked` |
+| **WP61-A** | `CalendarViewScaffold` dengan mode view switcher (Agenda, Day, Week, Month) | Flutter Feature Engineer | `[ ] Planned` | WP61-B Done |
+| **WP64-A** | `FileExplorerScreen` dengan `FileExplorerListTile` & `FileTagChip` | Flutter Feature Engineer | `[ ] Planned` | WP61-A Done |
+| **WP65-C** | Calendar & Files QA test suite, `CALENDAR_FILES_MIGRATION_ARCHITECTURE.md`, `PHASE61_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP64-A Done |
 
-> **Merge Sequence**: WP56-B ➔ WP56-A ➔ WP58-A ➔ WP60-C
+> **Merge Sequence**: WP61-B ➔ WP61-A ➔ WP64-A ➔ WP65-C
 
 ---
 
@@ -45,14 +45,14 @@ Notes List screen, Markdown Note Editor View, Task Checklist, Priority Filter, d
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE56_REPORT.md`) created
-- [ ] WP56-B merged to `phase/56-notes-tasks`
-- [ ] WP56-A merged to `phase/56-notes-tasks`
-- [ ] WP58-A merged to `phase/56-notes-tasks`
-- [ ] WP60-C merged to `phase/56-notes-tasks`
-- [ ] `phase/56-notes-tasks` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 56–60 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 19 (Phase 61–65 Calendar & Files)
+- [ ] Implementation Report (`docs/PHASE61_REPORT.md`) created
+- [ ] WP61-B merged to `phase/61-calendar-files`
+- [ ] WP61-A merged to `phase/61-calendar-files`
+- [ ] WP64-A merged to `phase/61-calendar-files`
+- [ ] WP65-C merged to `phase/61-calendar-files`
+- [ ] `phase/61-calendar-files` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 61–65 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 20 (Phase 66–75 AI & Search Migration)
 
 ---
 
@@ -60,10 +60,10 @@ Notes List screen, Markdown Note Editor View, Task Checklist, Priority Filter, d
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP56-A & WP58-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP56-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP60-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 56–60 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP61-A & WP64-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP61-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP65-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 61–65 di-lock |
 
 ---
 
@@ -77,8 +77,8 @@ Notes List screen, Markdown Note Editor View, Task Checklist, Priority Filter, d
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 51–55 (Today Dashboard & Spaces Feature Migration) Resmi `🔒 Locked` — Sprint 17 Selesai |
-| 2026-08-05 | Sprint 18 (Phase 56–60 Notes & Tasks Flutter Migration) Resmi Dimulai |
+| 2026-08-05 | Phase 56–60 (Notes & Tasks Flutter Migration) Resmi `🔒 Locked` — Sprint 18 Selesai |
+| 2026-08-05 | Sprint 19 (Phase 61–65 Calendar & Files Flutter Migration) Resmi Dimulai |
 
 ---
 
@@ -86,24 +86,24 @@ Notes List screen, Markdown Note Editor View, Task Checklist, Priority Filter, d
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 51–55 Merged & `🔒 Locked` | `[x]` |
-| WP56-B merged to `phase/56-notes-tasks` | `[ ]` |
-| WP56-A merged to `phase/56-notes-tasks` | `[ ]` |
-| WP58-A merged to `phase/56-notes-tasks` | `[ ]` |
-| WP60-C merged to `phase/56-notes-tasks` | `[ ]` |
-| `phase/56-notes-tasks` merged to `main` | `[ ]` |
-| Phase 56–60 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 56–60 Merged & `🔒 Locked` | `[x]` |
+| WP61-B merged to `phase/61-calendar-files` | `[ ]` |
+| WP61-A merged to `phase/61-calendar-files` | `[ ]` |
+| WP64-A merged to `phase/61-calendar-files` | `[ ]` |
+| WP65-C merged to `phase/61-calendar-files` | `[ ]` |
+| `phase/61-calendar-files` merged to `main` | `[ ]` |
+| Phase 61–65 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 19 — Phase 61–65: Calendar & Files Flutter Migration**
+**Sprint 20 — Phase 66–75: AI, Settings & Global Search Flutter Migration (Wave 3 Completion)**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 61–65 |
-| **Focus** | CalendarViewScaffold (Day/Week/Month views), File Explorer List, File Tag Chips |
-| **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
-| **Branch** | `phase/61-calendar-files` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 56–60 `🔒 Locked` |
+| **Phase** | Phase 66–75 |
+| **Focus** | AIAssistantView, SettingsScreen, GlobalSearchDialog & Web Parity Lock |
+| **Primary Roles** | Flutter Feature Engineer & Technical Lead |
+| **Branch** | `phase/66-ai-search` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 61–65 `🔒 Locked` |
