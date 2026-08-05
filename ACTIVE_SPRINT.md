@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 23 |
-| **Phase** | Phase 101–115 — Workspace Intelligence & Local Semantic Search Engine |
+| **Sprint** | Sprint 24 |
+| **Phase** | Phase 116–125 — Advanced Productivity Features |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/101-semantic-search` |
+| **Current Branch** | `phase/116-productivity` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Medium — Local TF-IDF / Vector Embedding calculations |
+| **Risk** | Low — Habit Tracker & Focus Mode timer UI |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Smart Auto-indexer, Auto-tagger Engine, Local Semantic Vector Search, dan Content Recommendation engine.
+Habit Tracker, Routine Manager, Focus Mode (Pomodoro Timer & Distraction Blocker), dan Daily/Weekly Review screen.
 
 ---
 
@@ -32,11 +32,11 @@ Smart Auto-indexer, Auto-tagger Engine, Local Semantic Vector Search, dan Conten
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP101-B** | `SemanticSearchEngine`, `AutoTaggingEngine`, Vector Similarity Matcher | Core Platform Engineer | `[ ] Planned` | Phase 86–100 `🔒 Locked` |
-| **WP101-A** | Semantic Search UI & Smart Content Recommendation widget | Flutter Feature Engineer | `[ ] Planned` | WP101-B Done |
-| **WP115-C** | Vector search test suite, `WORKSPACE_INTELLIGENCE_ARCHITECTURE.md`, `PHASE101_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP101-A Done |
+| **WP116-B** | `HabitTrackerNotifier`, `FocusModeState`, Pomodoro timer logic | Core Platform Engineer | `[ ] Planned` | Phase 101–115 `🔒 Locked` |
+| **WP116-A** | `HabitTrackerScreen`, `FocusModeDialog`, Pomodoro Ring Timer | Flutter Feature Engineer | `[ ] Planned` | WP116-B Done |
+| **WP125-C** | Productivity test suite, `ADVANCED_PRODUCTIVITY_ARCHITECTURE.md`, `PHASE116_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP116-A Done |
 
-> **Merge Sequence**: WP101-B ➔ WP101-A ➔ WP115-C
+> **Merge Sequence**: WP116-B ➔ WP116-A ➔ WP125-C
 
 ---
 
@@ -44,13 +44,13 @@ Smart Auto-indexer, Auto-tagger Engine, Local Semantic Vector Search, dan Conten
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE101_REPORT.md`) created
-- [ ] WP101-B merged to `phase/101-semantic-search`
-- [ ] WP101-A merged to `phase/101-semantic-search`
-- [ ] WP115-C merged to `phase/101-semantic-search`
-- [ ] `phase/101-semantic-search` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 101–115 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 24 (Phase 116–125 Advanced Productivity)
+- [ ] Implementation Report (`docs/PHASE116_REPORT.md`) created
+- [ ] WP116-B merged to `phase/116-productivity`
+- [ ] WP116-A merged to `phase/116-productivity`
+- [ ] WP125-C merged to `phase/116-productivity`
+- [ ] `phase/116-productivity` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 116–125 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 25 (Phase 126–135 File Intelligence)
 
 ---
 
@@ -58,10 +58,10 @@ Smart Auto-indexer, Auto-tagger Engine, Local Semantic Vector Search, dan Conten
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP101-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP101-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP115-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 101–115 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP116-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP116-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP125-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 116–125 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Smart Auto-indexer, Auto-tagger Engine, Local Semantic Vector Search, dan Conten
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 86–100 (AI Runtime Deep Integration & Tool Calling Engine) Resmi `🔒 Locked` — 🎉 100 PHASES CENTURY MILESTONE ACHIEVED! |
-| 2026-08-05 | Sprint 23 (Phase 101–115 Workspace Intelligence & Local Semantic Search) Resmi Dimulai |
+| 2026-08-05 | Phase 101–115 (Workspace Intelligence & Local Semantic Search) Resmi `🔒 Locked` — 🎉 TWO-THIRDS (67.65%) MILESTONE ACHIEVED! |
+| 2026-08-05 | Sprint 24 (Phase 116–125 Advanced Productivity Features) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Smart Auto-indexer, Auto-tagger Engine, Local Semantic Vector Search, dan Conten
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 86–100 Merged & `🔒 Locked` (100 Phases Milestone) | `[x]` |
-| WP101-B merged to `phase/101-semantic-search` | `[ ]` |
-| WP101-A merged to `phase/101-semantic-search` | `[ ]` |
-| WP115-C merged to `phase/101-semantic-search` | `[ ]` |
-| `phase/101-semantic-search` merged to `main` | `[ ]` |
-| Phase 101–115 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 101–115 Merged & `🔒 Locked` (67.65% Milestone) | `[x]` |
+| WP116-B merged to `phase/116-productivity` | `[ ]` |
+| WP116-A merged to `phase/116-productivity` | `[ ]` |
+| WP125-C merged to `phase/116-productivity` | `[ ]` |
+| `phase/116-productivity` merged to `main` | `[ ]` |
+| Phase 116–125 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 24 — Phase 116–125: Advanced Productivity Features**
+**Sprint 25 — Phase 126–135: File Intelligence & PDF Viewer**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 116–125 |
-| **Focus** | Habit Tracker, Routine Manager, Focus Mode, Daily/Weekly Review, Pomodoro Timer |
-| **Primary Roles** | Flutter Feature Engineer & Technical Lead |
-| **Branch** | `phase/116-productivity` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 101–115 `🔒 Locked` |
+| **Phase** | Phase 126–135 |
+| **Focus** | Document Parser, PDF Viewer, Attachment AI Summarizer |
+| **Primary Roles** | Core Platform Engineer & Technical Lead |
+| **Branch** | `phase/126-file-intelligence` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 116–125 `🔒 Locked` |
