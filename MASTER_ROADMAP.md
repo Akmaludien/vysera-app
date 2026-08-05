@@ -118,13 +118,13 @@ Ringkasan status kelompok fase proyek Vysera saat ini:
 ## 📊 Current Progress
 
 ```
-Progress Bar: [█████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 35.29%
+Progress Bar: [███████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 38.24%
 ```
 
-- **Current Phase**: Phase 61 – Phase 65 (Calendar & Files Flutter Feature Migration)
-- **Completed Phases**: Phase 1 – Phase 60 (60 Phase Selesai & `🔒 Locked`)
-- **Next Phase**: Phase 61 – Phase 75
-- **Overall Progress**: **35.29%** (60 / 170 Phase Selesai)
+- **Current Phase**: Phase 66 – Phase 75 (AI, Settings & Global Search Feature Migration)
+- **Completed Phases**: Phase 1 – Phase 65 (65 Phase Selesai & `🔒 Locked`)
+- **Next Phase**: Phase 66 – Phase 75 (Wave 3 Completion)
+- **Overall Progress**: **38.24%** (65 / 170 Phase Selesai)
 
 ---
 
@@ -140,7 +140,7 @@ Progress Bar: [█████████████████░░░░�
 | **Phase 39** | Multi-Agent Runtime | `[x]` Completed `🔒` | 1 | Multi-Agent Coordinator & IPC bus Completed & Locked `🔒`. |
 | **Phase 40** | Plugin Runtime | `[x]` Completed `🔒` | 1 | Sandboxed Plugin Loader Engine Completed & Locked `🔒`. |
 | **Phase 41–50** | Flutter Foundation | `[x]` Completed `🔒` | 10 | Core Domain, Riverpod, M3 Tokens, App Shell & Atomic UI Components Completed & Locked `🔒`. |
-| **Phase 51–75** | Flutter Feature Migration | `[/]` In Progress | 25 | Phase 51–60 Completed `🔒`, Phase 61 Active WP. |
+| **Phase 51–75** | Flutter Feature Migration | `[/]` In Progress | 25 | Phase 51–65 Completed `🔒`, Phase 66 Active WP. |
 | **Phase 76–85** | Personal Database | `[ ]` Planned | 10 | Local Storage (SQLite/Isar/Hive), Enkripsi data lokal & Repository Pattern. |
 | **Phase 86–100** | AI Runtime Integration | `[ ]` Planned | 15 | BYO API Key, Provider Abstraction, Streaming UI, Tool Calling, Plugin Calling, Context Injection, Cloud/Local LLM. |
 | **Phase 101–115** | Workspace Intelligence | `[ ]` Planned | 15 | Smart Auto-indexer, Auto-tagger, Local Semantic Search Engine. |
