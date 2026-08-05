@@ -1,0 +1,56 @@
+name: vysera
+description: "Vysera - Your Personal Life Operating System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  google_fonts: ^6.1.0
+  material_symbols_icons: ^4.2715.0
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+
+  # Routing
+  go_router: ^13.0.0
+
+  # Local Database (Local-first strategy)
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+
+  # API Client
+  dio: ^5.4.0
+
+  # Image Handling
+  cached_network_image: ^3.3.1
+  image_picker: ^1.0.7
+
+  # Localization
+  intl: ^0.19.0
+
+  # Utilities
+  uuid: ^4.3.3
+  path_provider: ^2.1.2
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^2.3.9
+  isar_generator: ^3.1.0+1
+  mockito: ^5.4.4
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/

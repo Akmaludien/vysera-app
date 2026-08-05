@@ -1,0 +1,11 @@
+export '../local/isar/repositories/isar_space_repository.dart';
+export '../local/isar/repositories/isar_task_repository.dart';
+export '../local/isar/repositories/isar_note_repository.dart';
+export '../local/isar/repositories/isar_file_repository.dart';
+export '../local/isar/repositories/isar_calendar_repository.dart';
+export '../local/isar/repositories/isar_conversation_repository.dart';
+export '../local/isar/repositories/isar_notification_repository.dart';
+export '../local/isar/repositories/isar_activity_repository.dart';
+export '../local/isar/repositories/isar_profile_repository.dart';
+export '../local/isar/repositories/isar_settings_repository.dart';
+export '../local/isar/repositories/isar_search_repository.dart';
