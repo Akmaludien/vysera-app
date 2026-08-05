@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 09 |
-| **Phase** | Phase 24–25 — Notes & Tasks Core Integration |
+| **Sprint** | Sprint 10 |
+| **Phase** | Phase 26–28 — Calendar, Files & Storage Foundation |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/24-notes-tasks` |
+| **Current Branch** | `phase/26-calendar-files` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Medium — Schema Notes & Tasks harus future-proof untuk Phase 76 |
+| **Risk** | Low — UI Scaffold & Metadata Indexer terisolasi |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Integrasi penuh modul Catatan (Notes) dan Tugas (Tasks) ke dalam storage engine lokal dengan filter, query engine, dan komponen antarmuka pendukung.
+Penyiapan antarmuka Kalender harian/mingguan, File Explorer internal, dan Storage Provider metadata indexer.
 
 ---
 
@@ -32,11 +32,11 @@ Integrasi penuh modul Catatan (Notes) dan Tugas (Tasks) ke dalam storage engine 
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP24-B** | `NoteRepository`, `TaskRepository`, Local Filter Query Engine | Core Platform Engineer | `[ ] Planned` | Phase 23 `🔒 Locked` |
-| **WP24-A** | Markdown Note Editor view, Task Checklist Item widget, Category Badge | Flutter Feature Engineer | `[ ] Planned` | WP24-B Done |
-| **WP24-C** | Unit test repositories, feature test editor & checklist, `PHASE24_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP24-A & WP24-B Done |
+| **WP26-B** | `CalendarRepository`, `FileMetadataIndexer`, Storage Provider adapter | Core Platform Engineer | `[ ] Planned` | Phase 24–25 `🔒 Locked` |
+| **WP26-A** | Calendar View Scaffold, File Explorer List Tile, File Tag Chip | Flutter Feature Engineer | `[ ] Planned` | WP26-B Done |
+| **WP26-C** | Unit test indexer & repository, widget test views, `PHASE26_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP26-A & WP26-B Done |
 
-> **Merge Sequence**: WP24-B ➔ WP24-A ➔ WP24-C
+> **Merge Sequence**: WP26-B ➔ WP26-A ➔ WP26-C
 
 ---
 
@@ -44,13 +44,13 @@ Integrasi penuh modul Catatan (Notes) dan Tugas (Tasks) ke dalam storage engine 
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE24_REPORT.md`) created
-- [ ] WP24-B merged to `phase/24-notes-tasks`
-- [ ] WP24-A merged to `phase/24-notes-tasks`
-- [ ] WP24-C merged to `phase/24-notes-tasks`
-- [ ] `phase/24-notes-tasks` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 24–25 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 10
+- [ ] Implementation Report (`docs/PHASE26_REPORT.md`) created
+- [ ] WP26-B merged to `phase/26-calendar-files`
+- [ ] WP26-A merged to `phase/26-calendar-files`
+- [ ] WP26-C merged to `phase/26-calendar-files`
+- [ ] `phase/26-calendar-files` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 26–28 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 11
 
 ---
 
@@ -58,10 +58,10 @@ Integrasi penuh modul Catatan (Notes) dan Tugas (Tasks) ke dalam storage engine 
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP24-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP24-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP24-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 24 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP26-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP26-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP26-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 26–28 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Integrasi penuh modul Catatan (Notes) dan Tugas (Tasks) ke dalam storage engine 
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 23 `🔒 Locked` — Sprint 08 Selesai |
-| 2026-08-05 | Sprint 09 (Phase 24–25 Notes & Tasks) Resmi Dimulai |
+| 2026-08-05 | Phase 24–25 `🔒 Locked` — Sprint 09 Selesai |
+| 2026-08-05 | Sprint 10 (Phase 26–28 Calendar & Files) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Integrasi penuh modul Catatan (Notes) dan Tugas (Tasks) ke dalam storage engine 
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 23 Merged & `🔒 Locked` | `[x]` |
-| WP24-B merged to `phase/24-notes-tasks` | `[ ]` |
-| WP24-A merged to `phase/24-notes-tasks` | `[ ]` |
-| WP24-C merged to `phase/24-notes-tasks` | `[ ]` |
-| `phase/24-notes-tasks` merged to `main` | `[ ]` |
-| Phase 24–25 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 24–25 Merged & `🔒 Locked` | `[x]` |
+| WP26-B merged to `phase/26-calendar-files` | `[ ]` |
+| WP26-A merged to `phase/26-calendar-files` | `[ ]` |
+| WP26-C merged to `phase/26-calendar-files` | `[ ]` |
+| `phase/26-calendar-files` merged to `main` | `[ ]` |
+| Phase 26–28 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 10 — Phase 26–28: Calendar, Files & Storage Foundation**
+**Sprint 11 — Phase 29–30: Global Search Indexer & Web Parity Lock**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 26–28 |
-| **Focus** | Calendar Day/Week/Month View Scaffold, File Explorer List Tile, Storage Provider Adapter |
+| **Phase** | Phase 29–30 |
+| **Focus** | Global Search UI Dialog, Multi-source Search Matcher Engine, Full Parity Audit & Wave 1 Lock |
 | **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
-| **Branch** | `phase/26-calendar-files` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 24–25 `🔒 Locked` |
+| **Branch** | `phase/29-global-search` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 26–28 `🔒 Locked` |
