@@ -118,13 +118,13 @@ Ringkasan status kelompok fase proyek Vysera saat ini:
 ## 📊 Current Progress
 
 ```
-Progress Bar: [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 14.12%
+Progress Bar: [████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 15.88%
 ```
 
-- **Current Phase**: Phase 26 – Phase 28 (Calendar, Files & Storage Foundation)
-- **Completed Phases**: Phase 1 – Phase 25 (24 Phase Selesai & `🔒 Locked`)
-- **Next Phase**: Phase 26 – Phase 30
-- **Overall Progress**: **14.12%** (24 / 170 Phase Selesai)
+- **Current Phase**: Phase 29 – Phase 30 (Global Search Indexer & Web Parity Lock)
+- **Completed Phases**: Phase 1 – Phase 28 (27 Phase Selesai & `🔒 Locked`)
+- **Next Phase**: Phase 29 – Phase 30
+- **Overall Progress**: **15.88%** (27 / 170 Phase Selesai)
 
 ---
 
@@ -135,7 +135,7 @@ Progress Bar: [███████░░░░░░░░░░░░░░�
 | **Phase 1–5** | Foundation | `[x]` Completed `🔒` | 5 | Setup repositori Git, struktur folder dasar, environment setup. |
 | **Phase 6–10** | Research & Discovery | `[x]` Completed `🔒` | 5 | Riset arsitektur lokal, evaluasi DB, dokumen spesifikasi. |
 | **Phase 11–20** | Product Design | `[x]` Completed `🔒` | 10 | Design system audit, token visual, wireframe & mockup UI. |
-| **Phase 21–30** | Web Foundation | `[/]` In Progress | 10 | Phase 21–25 Completed `🔒`, Phase 26 Active WP. |
+| **Phase 21–30** | Web Foundation | `[/]` In Progress | 10 | Phase 21–28 Completed `🔒`, Phase 29 Active WP. |
 | **Phase 31–38** | AI Core Foundation | `[ ]` Planned | 8 | AI Service Layer, adapter provider LLM, prompt formatting. |
 | **Phase 39** | Multi-Agent Runtime | `[ ]` Planned | 1 | Agent Coordinator Engine & IPC message bus terisolasi. |
 | **Phase 40** | Plugin Runtime | `[ ]` Planned | 1 | Plugin Loader Engine & Lifecycle Manager. |

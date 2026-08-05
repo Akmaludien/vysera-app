@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 10 |
-| **Phase** | Phase 26–28 — Calendar, Files & Storage Foundation |
+| **Sprint** | Sprint 11 |
+| **Phase** | Phase 29–30 — Global Search Indexer & Web Parity Lock |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/26-calendar-files` |
+| **Current Branch** | `phase/29-global-search` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Low — UI Scaffold & Metadata Indexer terisolasi |
+| **Risk** | Low — Multi-source Search Matcher Engine terisolasi |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Penyiapan antarmuka Kalender harian/mingguan, File Explorer internal, dan Storage Provider metadata indexer.
+Mesin pencarian global lintas seluruh modul (Notes, Tasks, Files, Spaces, Calendar) dan penguncian keseluruhan Wave 1 (`🔒 Locked`).
 
 ---
 
@@ -32,11 +32,11 @@ Penyiapan antarmuka Kalender harian/mingguan, File Explorer internal, dan Storag
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP26-B** | `CalendarRepository`, `FileMetadataIndexer`, Storage Provider adapter | Core Platform Engineer | `[ ] Planned` | Phase 24–25 `🔒 Locked` |
-| **WP26-A** | Calendar View Scaffold, File Explorer List Tile, File Tag Chip | Flutter Feature Engineer | `[ ] Planned` | WP26-B Done |
-| **WP26-C** | Unit test indexer & repository, widget test views, `PHASE26_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP26-A & WP26-B Done |
+| **WP29-B** | `GlobalSearchIndexer`, multi-source matcher engine, debounce stream provider | Core Platform Engineer | `[ ] Planned` | Phase 26–28 `🔒 Locked` |
+| **WP29-A** | Global Search UI Dialog, Filter Chip (by type/space/date), Search Result Tile | Flutter Feature Engineer | `[ ] Planned` | WP29-B Done |
+| **WP30-C** | Full regression test, parity audit vs Web MVP, `MASTER_ROADMAP.md` progress update | Independent Feature Engineer + Technical Lead | `[ ] Waiting` | WP29-A & WP29-B Done |
 
-> **Merge Sequence**: WP26-B ➔ WP26-A ➔ WP26-C
+> **Merge Sequence**: WP29-B ➔ WP29-A ➔ WP30-C
 
 ---
 
@@ -44,13 +44,13 @@ Penyiapan antarmuka Kalender harian/mingguan, File Explorer internal, dan Storag
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE26_REPORT.md`) created
-- [ ] WP26-B merged to `phase/26-calendar-files`
-- [ ] WP26-A merged to `phase/26-calendar-files`
-- [ ] WP26-C merged to `phase/26-calendar-files`
-- [ ] `phase/26-calendar-files` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 26–28 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 11
+- [ ] Implementation Report (`docs/PHASE29_REPORT.md`) created
+- [ ] WP29-B merged to `phase/29-global-search`
+- [ ] WP29-A merged to `phase/29-global-search`
+- [ ] WP30-C merged to `phase/29-global-search`
+- [ ] `phase/29-global-search` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 29–30 `[x] Completed 🔒` (Wave 1 Complete)
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 12 (Wave 2)
 
 ---
 
@@ -58,10 +58,10 @@ Penyiapan antarmuka Kalender harian/mingguan, File Explorer internal, dan Storag
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP26-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP26-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP26-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 26–28 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP29-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP29-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP30-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Wave 1 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Penyiapan antarmuka Kalender harian/mingguan, File Explorer internal, dan Storag
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 24–25 `🔒 Locked` — Sprint 09 Selesai |
-| 2026-08-05 | Sprint 10 (Phase 26–28 Calendar & Files) Resmi Dimulai |
+| 2026-08-05 | Phase 26–28 `🔒 Locked` — Sprint 10 Selesai |
+| 2026-08-05 | Sprint 11 (Phase 29–30 Global Search & Wave 1 Lock) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Penyiapan antarmuka Kalender harian/mingguan, File Explorer internal, dan Storag
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 24–25 Merged & `🔒 Locked` | `[x]` |
-| WP26-B merged to `phase/26-calendar-files` | `[ ]` |
-| WP26-A merged to `phase/26-calendar-files` | `[ ]` |
-| WP26-C merged to `phase/26-calendar-files` | `[ ]` |
-| `phase/26-calendar-files` merged to `main` | `[ ]` |
-| Phase 26–28 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 26–28 Merged & `🔒 Locked` | `[x]` |
+| WP29-B merged to `phase/29-global-search` | `[ ]` |
+| WP29-A merged to `phase/29-global-search` | `[ ]` |
+| WP30-C merged to `phase/29-global-search` | `[ ]` |
+| `phase/29-global-search` merged to `main` | `[ ]` |
+| Phase 29–30 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 11 — Phase 29–30: Global Search Indexer & Web Parity Lock**
+**Sprint 12 — Phase 31–34: AI Core Foundation & BYO LLM Adapters (Wave 2)**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 29–30 |
-| **Focus** | Global Search UI Dialog, Multi-source Search Matcher Engine, Full Parity Audit & Wave 1 Lock |
-| **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
-| **Branch** | `phase/29-global-search` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 26–28 `🔒 Locked` |
+| **Phase** | Phase 31–34 |
+| **Focus** | AI BYO LLM Provider Adapters (OpenAI, Anthropic, Gemini, Ollama Local), AI Assistant GUI |
+| **Primary Roles** | Core Platform Engineer & Flutter Feature Engineer |
+| **Branch** | `phase/31-ai-adapters` *(belum dibuat)* |
+| **Waiting for** | ✅ Wave 1 (Phase 29–30) `🔒 Locked` |
