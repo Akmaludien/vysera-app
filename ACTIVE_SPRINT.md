@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 17 |
-| **Phase** | Phase 51–55 — Today Dashboard & Spaces Feature Migration |
+| **Sprint** | Sprint 18 |
+| **Phase** | Phase 56–60 — Notes & Tasks Flutter Feature Migration |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/51-today-spaces` |
+| **Current Branch** | `phase/56-notes-tasks` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Medium — Responsive layout & state synchronization |
+| **Risk** | Low — Feature UI reaktif & Markdown preview |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Today Dashboard screen reaktif (Today overview, recent activity, quick task entry) dan Spaces management screens (Space list, Space detail tabs).
+Notes List screen, Markdown Note Editor View, Task Checklist, Priority Filter, dan Board View.
 
 ---
 
@@ -32,12 +32,12 @@ Today Dashboard screen reaktif (Today overview, recent activity, quick task entr
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP51-B** | Space Riverpod providers, Today overview data providers | Core Platform Engineer | `[ ] Planned` | Phase 41–50 `🔒 Locked` |
-| **WP51-A** | `TodayDashboardScreen` dengan greeting, quick task, recent notes card | Flutter Feature Engineer | `[ ] Planned` | WP51-B Done |
-| **WP54-A** | `SpaceListScreen` & `SpaceDetailScreen` dengan grid/list view & category chips | Flutter Feature Engineer | `[ ] Planned` | WP51-A Done |
-| **WP55-C** | Today & Spaces QA test suite, `TODAY_SPACES_ARCHITECTURE.md`, `PHASE51_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP54-A Done |
+| **WP56-B** | Notes & Tasks Riverpod providers & state notifier | Core Platform Engineer | `[ ] Planned` | Phase 51–55 `🔒 Locked` |
+| **WP56-A** | `NoteListScreen` & `NoteEditorScreen` dengan Toolbar Markdown & Preview toggle | Flutter Feature Engineer | `[ ] Planned` | WP56-B Done |
+| **WP58-A** | `TaskListScreen` dengan interactive TaskItemCard & Priority filter chips | Flutter Feature Engineer | `[ ] Planned` | WP56-A Done |
+| **WP60-C** | Notes & Tasks QA test suite, `NOTES_TASKS_ARCHITECTURE.md`, `PHASE56_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP58-A Done |
 
-> **Merge Sequence**: WP51-B ➔ WP51-A ➔ WP54-A ➔ WP55-C
+> **Merge Sequence**: WP56-B ➔ WP56-A ➔ WP58-A ➔ WP60-C
 
 ---
 
@@ -45,14 +45,14 @@ Today Dashboard screen reaktif (Today overview, recent activity, quick task entr
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE51_REPORT.md`) created
-- [ ] WP51-B merged to `phase/51-today-spaces`
-- [ ] WP51-A merged to `phase/51-today-spaces`
-- [ ] WP54-A merged to `phase/51-today-spaces`
-- [ ] WP55-C merged to `phase/51-today-spaces`
-- [ ] `phase/51-today-spaces` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 51–55 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 18 (Phase 56–60 Notes & Tasks)
+- [ ] Implementation Report (`docs/PHASE56_REPORT.md`) created
+- [ ] WP56-B merged to `phase/56-notes-tasks`
+- [ ] WP56-A merged to `phase/56-notes-tasks`
+- [ ] WP58-A merged to `phase/56-notes-tasks`
+- [ ] WP60-C merged to `phase/56-notes-tasks`
+- [ ] `phase/56-notes-tasks` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 56–60 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 19 (Phase 61–65 Calendar & Files)
 
 ---
 
@@ -60,10 +60,10 @@ Today Dashboard screen reaktif (Today overview, recent activity, quick task entr
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP51-A & WP54-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP51-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP55-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 51–55 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP56-A & WP58-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP56-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP60-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 56–60 di-lock |
 
 ---
 
@@ -77,8 +77,8 @@ Today Dashboard screen reaktif (Today overview, recent activity, quick task entr
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 41–50 (Flutter Native Foundation & M3 Tokens) Resmi `🔒 Locked` — Sprint 16 Selesai |
-| 2026-08-05 | Sprint 17 (Phase 51–55 Today Dashboard & Spaces Feature Migration) Resmi Dimulai |
+| 2026-08-05 | Phase 51–55 (Today Dashboard & Spaces Feature Migration) Resmi `🔒 Locked` — Sprint 17 Selesai |
+| 2026-08-05 | Sprint 18 (Phase 56–60 Notes & Tasks Flutter Migration) Resmi Dimulai |
 
 ---
 
@@ -86,24 +86,24 @@ Today Dashboard screen reaktif (Today overview, recent activity, quick task entr
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 41–50 Merged & `🔒 Locked` | `[x]` |
-| WP51-B merged to `phase/51-today-spaces` | `[ ]` |
-| WP51-A merged to `phase/51-today-spaces` | `[ ]` |
-| WP54-A merged to `phase/51-today-spaces` | `[ ]` |
-| WP55-C merged to `phase/51-today-spaces` | `[ ]` |
-| `phase/51-today-spaces` merged to `main` | `[ ]` |
-| Phase 51–55 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 51–55 Merged & `🔒 Locked` | `[x]` |
+| WP56-B merged to `phase/56-notes-tasks` | `[ ]` |
+| WP56-A merged to `phase/56-notes-tasks` | `[ ]` |
+| WP58-A merged to `phase/56-notes-tasks` | `[ ]` |
+| WP60-C merged to `phase/56-notes-tasks` | `[ ]` |
+| `phase/56-notes-tasks` merged to `main` | `[ ]` |
+| Phase 56–60 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 18 — Phase 56–60: Notes & Tasks Flutter Migration**
+**Sprint 19 — Phase 61–65: Calendar & Files Flutter Migration**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 56–60 |
-| **Focus** | Notes List, Markdown Note Editor View, Task Checklist, Priority Filter, Board View |
+| **Phase** | Phase 61–65 |
+| **Focus** | CalendarViewScaffold (Day/Week/Month views), File Explorer List, File Tag Chips |
 | **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
-| **Branch** | `phase/56-notes-tasks` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 51–55 `🔒 Locked` |
+| **Branch** | `phase/61-calendar-files` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 56–60 `🔒 Locked` |
