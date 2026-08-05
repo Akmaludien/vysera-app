@@ -19,7 +19,7 @@ class CalendarState {
 
   const CalendarState({
     this.mode = CalendarMode.month,
-    this.viewMode = CalendarViewMode.month,
+    this.viewMode = CalendarViewMode.agenda,
     required this.selectedDate,
     this.targetDate,
     this.selectedEventType,
@@ -91,7 +91,7 @@ class CalendarState {
 }
 
 class CalendarNotifier extends StateNotifier<CalendarState> {
-  CalendarNotifier() : super(CalendarState(selectedDate: DateTime.now()));
+  CalendarNotifier({List<UnifiedTimelineItem>? initialEvents}) : super(CalendarState(selectedDate: DateTime.now(), events: initialEvents ?? []));
 
   String get sortByLabel => state.sortBy == CalendarSortBy.timeAsc ? 'date_asc' : 'date_desc';
 

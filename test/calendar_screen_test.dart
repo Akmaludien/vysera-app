@@ -14,6 +14,7 @@ import 'package:vysera/core/domain/usecases/calendar_usecases.dart';
 import 'package:vysera/core/domain/usecases/notification_usecases.dart';
 import 'package:vysera/core/domain/usecases/task_usecases.dart';
 import 'package:vysera/features/activity/providers/activity_providers.dart';
+import 'package:vysera/features/calendar/models/unified_timeline_item.dart';
 import 'package:vysera/features/calendar/providers/calendar_providers.dart';
 import 'package:vysera/features/calendar/screens/calendar_screen.dart';
 import 'package:vysera/features/notifications/providers/notification_providers.dart';
@@ -198,8 +199,16 @@ void main() {
       ),
     ];
 
+    final List<UnifiedTimelineItem> initialItems = [
+      UnifiedTimelineItem(id: 'c1', sourceType: UnifiedTimelineSourceType.calendarEvent, title: 'Q4 Architecture Sync', timestamp: now),
+      UnifiedTimelineItem(id: 't1', sourceType: UnifiedTimelineSourceType.taskDue, title: 'Task Due: Ship milestone', timestamp: now),
+      UnifiedTimelineItem(id: 'a1', sourceType: UnifiedTimelineSourceType.activity, title: 'Created note', timestamp: now),
+      UnifiedTimelineItem(id: 'n1', sourceType: UnifiedTimelineSourceType.notification, title: 'Reminder', timestamp: now),
+    ];
+
     return ProviderScope(
       overrides: [
+        calendarNotifierProvider.overrideWith((ref) => CalendarNotifier(initialEvents: initialItems)),
         getCalendarTimelineUseCaseProvider
             .overrideWithValue(GetCalendarTimelineUseCase(FakeCalendarRepository(events))),
         getTasksUseCaseProvider
