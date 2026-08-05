@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 14 |
-| **Phase** | Phase 39 — Multi-Agent Coordinator Engine & IPC Message Bus |
+| **Sprint** | Sprint 15 |
+| **Phase** | Phase 40 — Sandboxed Plugin Loader Engine |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/39-multi-agent` |
+| **Current Branch** | `phase/40-plugin-runtime` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Heavy — Concurrency, deadlock detection & race condition prevention |
+| **Risk** | Medium — Plugin encapsulation & sandbox isolate validation |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Sistem koordinasi subagent internal terisolasi dengan event bus yang thread-safe dan lifecycle manager subagent.
+Plugin internal terisolasi (100% lokal) yang dapat di-load/unload tanpa merusak runtime utama.
 
 ---
 
@@ -32,25 +32,25 @@ Sistem koordinasi subagent internal terisolasi dengan event bus yang thread-safe
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP39-A** | `AgentCoordinator`, `IPCEventBus`, subagent lifecycle manager | Core Platform Engineer | `[ ] Planned` | Phase 31–38 `🔒 Locked` |
-| **WP39-B** | Concurrency audit, deadlock detection, race condition test suite | Independent Feature Engineer (Heavy QA) | `[ ] Planned` | WP39-A Done |
-| **WP39-C** | Multi-Agent QA checklist, `MULTI_AGENT_ARCHITECTURE.md`, `PHASE39_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP39-A & WP39-B Done |
+| **WP40-A** | `PluginLoader`, `PluginLifecycleManager`, sandbox isolate wrapper | Core Platform Engineer | `[ ] Planned` | Phase 39 `🔒 Locked` |
+| **WP40-B** | Plugin Management UI tile, enable/disable toggle di Settings | Flutter Feature Engineer | `[ ] Planned` | WP40-A Done |
+| **WP40-C** | Plugin encapsulation audit, `PLUGIN_RUNTIME.md`, `PHASE40_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP40-A & WP40-B Done |
 
-> **Merge Sequence**: WP39-A ➔ WP39-B ➔ WP39-C
+> **Merge Sequence**: WP40-A ➔ WP40-B ➔ WP40-C
 
 ---
 
 ## 📦 Deliverables Checklist
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
-- [ ] `flutter test` → All tests passed (Concurrency & Stress tests green)
-- [ ] Implementation Report (`docs/PHASE39_REPORT.md`) created
-- [ ] WP39-A merged to `phase/39-multi-agent`
-- [ ] WP39-B merged to `phase/39-multi-agent`
-- [ ] WP39-C merged to `phase/39-multi-agent`
-- [ ] `phase/39-multi-agent` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 39 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 15 (Phase 40 Plugin Runtime)
+- [ ] `flutter test` → All tests passed
+- [ ] Implementation Report (`docs/PHASE40_REPORT.md`) created
+- [ ] WP40-A merged to `phase/40-plugin-runtime`
+- [ ] WP40-B merged to `phase/40-plugin-runtime`
+- [ ] WP40-C merged to `phase/40-plugin-runtime`
+- [ ] `phase/40-plugin-runtime` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 40 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 16 (Phase 41–50 Flutter Foundation)
 
 ---
 
@@ -58,10 +58,10 @@ Sistem koordinasi subagent internal terisolasi dengan event bus yang thread-safe
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | — |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP39-A selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP39-B & WP39-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 39 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP40-B selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP40-A selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP40-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 40 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Sistem koordinasi subagent internal terisolasi dengan event bus yang thread-safe
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 31–38 (AI Core Foundation) Resmi `🔒 Locked` — Sprint 13 Selesai |
-| 2026-08-05 | Sprint 14 (Phase 39 Multi-Agent Coordinator & IPC Bus) Resmi Dimulai |
+| 2026-08-05 | Phase 39 (Multi-Agent Coordinator Engine & IPC Bus) Resmi `🔒 Locked` — Sprint 14 Selesai |
+| 2026-08-05 | Sprint 15 (Phase 40 Sandboxed Plugin Loader Engine) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Sistem koordinasi subagent internal terisolasi dengan event bus yang thread-safe
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 31–38 Merged & `🔒 Locked` | `[x]` |
-| WP39-A merged to `phase/39-multi-agent` | `[ ]` |
-| WP39-B merged to `phase/39-multi-agent` | `[ ]` |
-| WP39-C merged to `phase/39-multi-agent` | `[ ]` |
-| `phase/39-multi-agent` merged to `main` | `[ ]` |
-| Phase 39 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 39 Merged & `🔒 Locked` | `[x]` |
+| WP40-A merged to `phase/40-plugin-runtime` | `[ ]` |
+| WP40-B merged to `phase/40-plugin-runtime` | `[ ]` |
+| WP40-C merged to `phase/40-plugin-runtime` | `[ ]` |
+| `phase/40-plugin-runtime` merged to `main` | `[ ]` |
+| Phase 40 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 15 — Phase 40: Sandboxed Plugin Loader Engine**
+**Sprint 16 — Phase 41–50: Flutter Native Foundation & M3 Design Tokens**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 40 |
-| **Focus** | PluginLoader, PluginLifecycleManager, Isolate sandbox wrapper, Plugin UI settings toggle |
-| **Primary Roles** | Core Platform Engineer & Flutter Feature Engineer |
-| **Branch** | `phase/40-plugin-runtime` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 39 `🔒 Locked` |
+| **Phase** | Phase 41–50 |
+| **Focus** | App Shell responsif (Desktop & Mobile), GoRouter, M3 Tokens, 25+ Atomic UI Components |
+| **Primary Roles** | Flutter Feature Engineer & Shared Component Engineer |
+| **Branch** | `phase/41-flutter-foundation` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 40 `🔒 Locked` |
