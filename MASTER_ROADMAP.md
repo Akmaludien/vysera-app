@@ -118,13 +118,13 @@ Ringkasan status kelompok fase proyek Vysera saat ini:
 ## 📊 Current Progress
 
 ```
-Progress Bar: [█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 17.65%
+Progress Bar: [██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 20.00%
 ```
 
-- **Current Phase**: Phase 31 – Phase 34 (AI Core Foundation & BYO LLM Adapters)
-- **Completed Phases**: Phase 1 – Phase 30 (30 Phase Selesai & `🔒 Locked`)
-- **Next Phase**: Phase 31 – Phase 40 (Wave 2)
-- **Overall Progress**: **17.65%** (30 / 170 Phase Selesai)
+- **Current Phase**: Phase 35 – Phase 38 (Streaming UI & Prompt Templates Engine)
+- **Completed Phases**: Phase 1 – Phase 34 (34 Phase Selesai & `🔒 Locked`)
+- **Next Phase**: Phase 35 – Phase 40
+- **Overall Progress**: **20.00%** (34 / 170 Phase Selesai)
 
 ---
 
@@ -136,7 +136,7 @@ Progress Bar: [█████████░░░░░░░░░░░░�
 | **Phase 6–10** | Research & Discovery | `[x]` Completed `🔒` | 5 | Riset arsitektur lokal, evaluasi DB, dokumen spesifikasi. |
 | **Phase 11–20** | Product Design | `[x]` Completed `🔒` | 10 | Design system audit, token visual, wireframe & mockup UI. |
 | **Phase 21–30** | Web Foundation | `[x]` Completed `🔒` | 10 | Phase 21–30 Web MVP Completed & Locked `🔒`. |
-| **Phase 31–38** | AI Core Foundation | `[/]` In Progress | 8 | AI Service Layer, BYO LLM Adapters, Streaming UI. |
+| **Phase 31–38** | AI Core Foundation | `[/]` In Progress | 8 | Phase 31–34 Completed `🔒`, Phase 35 Active WP. |
 | **Phase 39** | Multi-Agent Runtime | `[ ]` Planned | 1 | Agent Coordinator Engine & IPC message bus terisolasi. |
 | **Phase 40** | Plugin Runtime | `[ ]` Planned | 1 | Plugin Loader Engine & Lifecycle Manager. |
 | **Phase 41–50** | Flutter Foundation | `[ ]` Planned | 10 | Core Domain, Data Layer, Riverpod, M3 Tokens, App Shell, Navigation, Shared Components, Initial Feature Foundation. |

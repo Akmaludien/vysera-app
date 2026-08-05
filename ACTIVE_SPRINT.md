@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 12 |
-| **Phase** | Phase 31–34 — BYO LLM Provider Adapters (Wave 2) |
+| **Sprint** | Sprint 13 |
+| **Phase** | Phase 35–38 — Streaming UI & Prompt Templates Engine |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/31-ai-adapters` |
+| **Current Branch** | `phase/35-ai-streaming` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Medium — Provider API key security & adapter interface stability |
+| **Risk** | Low — Token streaming UI & Prompt Formatter terisolasi |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Abstraksi provider LLM menggunakan API Key pribadi pengguna (OpenAI, Anthropic, Gemini, Ollama Local) tanpa cloud server intermediate.
+Real-time streaming AI response di antarmuka antarmuka, formatting prompt otomatis, dan error handling AI dengan fallback mechanism.
 
 ---
 
@@ -32,11 +32,11 @@ Abstraksi provider LLM menggunakan API Key pribadi pengguna (OpenAI, Anthropic, 
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP31-B** | `AIProviderAdapter` contract & adapters (OpenAI, Anthropic, Gemini, Ollama) | Core Platform Engineer | `[ ] Planned` | Wave 1 (Phase 30) `🔒 Locked` |
-| **WP31-A** | AI Chat UI, Provider Selection Tile, API Key Input Form | Flutter Feature Engineer | `[ ] Planned` | WP31-B Done |
-| **WP31-C** | Security audit BYO Key, `AI_ARCHITECTURE.md`, `PHASE31_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP31-A & WP31-B Done |
+| **WP35-B** | Prompt Templates Engine, Context Injector service, error handling with fallback | Core Platform Engineer | `[ ] Planned` | Phase 31–34 `🔒 Locked` |
+| **WP35-A** | Streaming chat bubble dengan token counter, retry UI, stop button | Flutter Feature Engineer | `[ ] Planned` | WP35-B Done |
+| **WP38-C** | AI Engine test suite, memory leak check, `PHASE35_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP35-A & WP35-B Done |
 
-> **Merge Sequence**: WP31-B ➔ WP31-A ➔ WP31-C
+> **Merge Sequence**: WP35-B ➔ WP35-A ➔ WP38-C
 
 ---
 
@@ -44,13 +44,13 @@ Abstraksi provider LLM menggunakan API Key pribadi pengguna (OpenAI, Anthropic, 
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE31_REPORT.md`) created
-- [ ] WP31-B merged to `phase/31-ai-adapters`
-- [ ] WP31-A merged to `phase/31-ai-adapters`
-- [ ] WP31-C merged to `phase/31-ai-adapters`
-- [ ] `phase/31-ai-adapters` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 31–34 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 13
+- [ ] Implementation Report (`docs/PHASE35_REPORT.md`) created
+- [ ] WP35-B merged to `phase/35-ai-streaming`
+- [ ] WP35-A merged to `phase/35-ai-streaming`
+- [ ] WP38-C merged to `phase/35-ai-streaming`
+- [ ] `phase/35-ai-streaming` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 35–38 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 14 (Phase 39 Multi-Agent)
 
 ---
 
@@ -58,10 +58,10 @@ Abstraksi provider LLM menggunakan API Key pribadi pengguna (OpenAI, Anthropic, 
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP31-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP31-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP31-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 31–34 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP35-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP35-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP38-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 35–38 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Abstraksi provider LLM menggunakan API Key pribadi pengguna (OpenAI, Anthropic, 
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Wave 1 (Phase 1–30 Web Foundation) Resmi `🔒 Locked` — Sprint 11 Selesai |
-| 2026-08-05 | Sprint 12 (Wave 2: Phase 31–34 AI Core & BYO LLM Adapters) Resmi Dimulai |
+| 2026-08-05 | Phase 31–34 `🔒 Locked` — Sprint 12 Selesai |
+| 2026-08-05 | Sprint 13 (Phase 35–38 AI Streaming & Prompt Templates) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Abstraksi provider LLM menggunakan API Key pribadi pengguna (OpenAI, Anthropic, 
 
 | Entry | Status |
 | :--- | :---: |
-| Wave 1 (Phase 1–30) Merged & `🔒 Locked` | `[x]` |
-| WP31-B merged to `phase/31-ai-adapters` | `[ ]` |
-| WP31-A merged to `phase/31-ai-adapters` | `[ ]` |
-| WP31-C merged to `phase/31-ai-adapters` | `[ ]` |
-| `phase/31-ai-adapters` merged to `main` | `[ ]` |
-| Phase 31–34 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 31–34 Merged & `🔒 Locked` | `[x]` |
+| WP35-B merged to `phase/35-ai-streaming` | `[ ]` |
+| WP35-A merged to `phase/35-ai-streaming` | `[ ]` |
+| WP38-C merged to `phase/35-ai-streaming` | `[ ]` |
+| `phase/35-ai-streaming` merged to `main` | `[ ]` |
+| Phase 35–38 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 13 — Phase 35–38: Streaming UI & Prompt Templates Engine**
+**Sprint 14 — Phase 39: Multi-Agent Coordinator Engine & IPC Message Bus**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 35–38 |
-| **Focus** | Streaming response UI, token counter, Prompt Templates Engine, Context Injector |
-| **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
-| **Branch** | `phase/35-ai-streaming` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 31–34 `🔒 Locked` |
+| **Phase** | Phase 39 |
+| **Focus** | Multi-Agent Coordinator, IPC Event Bus, Subagent Lifecycle Manager |
+| **Primary Roles** | Core Platform Engineer & Technical Lead |
+| **Branch** | `phase/39-multi-agent` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 35–38 `🔒 Locked` |
