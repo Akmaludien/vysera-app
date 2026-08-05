@@ -118,13 +118,13 @@ Ringkasan status kelompok fase proyek Vysera saat ini:
 ## 📊 Current Progress
 
 ```
-Progress Bar: [████████████████████████████████████░░░░░░░░░░░░░] 73.53%
+Progress Bar: [████████████████████████████████████████░░░░░░░░░] 79.41%
 ```
 
-- **Current Phase**: Phase 126 – Phase 135 (File Intelligence & PDF/Attachment Engine)
-- **Completed Phases**: Phase 1 – Phase 125 (125 Phase Selesai & `🔒 Locked`)
-- **Next Phase**: Phase 126 – Phase 135
-- **Overall Progress**: **73.53%** (125 / 170 Phase Selesai)
+- **Current Phase**: Phase 136 – Phase 145 (Automation Engine & Workflow Builder)
+- **Completed Phases**: Phase 1 – Phase 135 (135 Phase Selesai & `🔒 Locked`)
+- **Next Phase**: Phase 136 – Phase 145
+- **Overall Progress**: **79.41%** (135 / 170 Phase Selesai)
 
 ---
 
@@ -145,8 +145,8 @@ Progress Bar: [█████████████████████�
 | **Phase 86–100** | AI Runtime Integration | `[x]` Completed `🔒` | 15 | LLM Tool Calling Engine & Plugin Execution Completed & Locked `🔒`. |
 | **Phase 101–115** | Workspace Intelligence | `[x]` Completed `🔒` | 15 | Auto-indexer, Auto-tagger & Local Semantic Vector Matcher Completed & Locked `🔒`. |
 | **Phase 116–125** | Advanced Productivity | `[x]` Completed `🔒` | 10 | Habit Tracker, Routine Manager & Focus Pomodoro Timer Completed & Locked `🔒`. |
-| **Phase 126–135** | File Intelligence | `[/]` In Progress | 10 | Internal File Explorer, Document Parser, PDF Viewer & Attachment AI. |
-| **Phase 136–145** | Automation | `[ ]` Planned | 10 | Local Workflow Builder UI, Rule Trigger Engine & Scheduler. |
+| **Phase 126–135** | File Intelligence | `[x]` Completed `🔒` | 10 | Document Parser, Attachment AI & File Previewer Completed & Locked `🔒`. |
+| **Phase 136–145** | Automation | `[/]` In Progress | 10 | Local Workflow Builder UI, Rule Trigger Engine & Scheduler. |
 | **Phase 146–155** | Personal Knowledge | `[ ]` Planned | 10 | Knowledge Graph Visualizer, Backlink Manager, Obsidian Markdown Parser. |
 | **Phase 156–165** | Quality & Optimization | `[ ]` Planned | 10 | Test Suite (Unit/Widget/Integration), Profiling Memori/CPU, UX Polish. |
 | **Phase 166–170** | Personal Release | `[ ]` Planned | 5 | Desktop Installers, Auto Local Backup/Restore, Final Release Build. |
