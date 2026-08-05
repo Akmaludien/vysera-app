@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Note Detail - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "muted-text": "#64748B",
+                      "inverse-on-surface": "#eef0ff",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "surface-container-low": "#f2f3ff",
+                      "primary-fixed": "#e2dfff",
+                      "surface-bright": "#faf8ff",
+                      "outline": "#777587",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "surface-container": "#eaedff",
+                      "on-surface-variant": "#464555",
+                      "on-background": "#131b2e",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#d2d9f4",
+                      "on-error": "#ffffff",
+                      "on-secondary-fixed": "#0b1c30",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "border": "#E2E8F0",
+                      "outline-variant": "#c7c4d8",
+                      "on-surface": "#131b2e",
+                      "surface-tint": "#4d44e3",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "surface-container-high": "#e2e7ff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-surface": "#283044",
+                      "surface-container-highest": "#dae2fd",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "inverse-primary": "#c3c0ff",
+                      "secondary-fixed": "#d3e4fe",
+                      "tertiary": "#7e3000",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "on-secondary-container": "#54647a",
+                      "primary": "#3525cd",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#dae2fd",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "primary-container": "#4f46e5",
+                      "on-tertiary-fixed": "#351000",
+                      "secondary-container": "#d0e1fb",
+                      "on-primary-container": "#dad7ff",
+                      "on-primary-fixed": "#0f0069",
+                      "surface": "#faf8ff",
+                      "tertiary-fixed": "#ffdbcc",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "secondary": "#505f76",
+                      "tertiary-container": "#a44100",
+                      "on-tertiary-container": "#ffd2be",
+                      "background": "#faf8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "margin-desktop": "48px",
+                      "margin-tablet": "24px",
+                      "unit": "4px",
+                      "gutter": "16px",
+                      "container-max-width": "1200px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "display-mobile": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Custom scrollbar for horizontal scrolling attachments */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        .chip {
+            background-color: #EEF2FF;
+            color: #4f46e5;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col relative pb-[80px]"> <!-- Added pb to account for suppressed nav if it was there, but it's suppressed here -->
+<!-- Header (Task Focused Nav) -->
+<header class="sticky top-0 z-40 bg-background/90 backdrop-blur-sm">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-tablet lg:px-margin-desktop py-4 max-w-[container-max-width] mx-auto w-full">
+<button class="p-2 rounded-full hover:bg-surface-container-low transition-colors duration-200 text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="flex items-center space-x-2">
+<button class="p-2 rounded-full hover:bg-surface-container-low transition-colors duration-200 text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center w-full pb-32"> <!-- pb-32 to clear FAB -->
+<article class="w-full max-w-[container-max-width] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop pt-4 md:pt-8 flex flex-col max-w-[800px]">
+<!-- Metadata Row -->
+<div class="flex items-center space-x-3 mb-4 md:mb-6 flex-wrap gap-y-2">
+<span class="font-label-sm text-label-sm text-muted-text">Edited 2 hours ago</span>
+<div class="flex items-center space-x-2">
+<span class="chip px-3 py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wider">#Work</span>
+<span class="chip px-3 py-1 rounded-full font-label-sm text-label-sm uppercase tracking-wider">#Strategy</span>
+</div>
+</div>
+<!-- Title -->
+<h1 class="font-display-mobile text-display-mobile md:font-display md:text-display text-on-background mb-8 leading-tight">
+                Q4 Strategy &amp; Market Research
+            </h1>
+<!-- Body Content (Editorial) -->
+<div class="prose prose-lg max-w-none prose-p:leading-loose text-on-surface-variant space-y-8">
+<p>
+                    The core objective for Q4 is to solidify our presence in the emerging enterprise sector while maintaining our stronghold in the SMB market. Initial research indicates a growing need for integrated data solutions that don't require heavy implementation teams. Our primary competitive advantage remains our speed of deployment.
+                </p>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4 mt-8">Key Objectives</h2>
+<ul class="space-y-4 list-disc pl-5">
+<li class="pl-2">Secure 3 key enterprise partnerships in the logistics space by mid-November.</li>
+<li class="pl-2">Launch the beta version of the automated analytics dashboard to existing top-tier clients for feedback.</li>
+<li class="pl-2">Reduce onboarding friction by implementing the new self-serve documentation portal.</li>
+</ul>
+</div>
+<p>
+                    Market headwinds suggest potential budget tightening in Q1 of next year. Therefore, securing multi-year commitments during this quarter's renewal cycle is paramount. We need to frame our offering not just as a productivity tool, but as a core operational necessity that guarantees cost savings.
+                </p>
+<p>
+                    Attached below are the preliminary market data reports and the competitive analysis framework developed by the product team last week.
+                </p>
+</div>
+<!-- Attachments -->
+<div class="mt-12">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase tracking-wider mb-4">Attachments (2)</h3>
+<div class="flex overflow-x-auto hide-scrollbar space-x-4 pb-4 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0">
+<!-- File Card 1 -->
+<div class="flex-shrink-0 w-64 bg-surface-container-lowest border border-border rounded-xl p-4 flex items-start space-x-3 transition-colors hover:bg-surface-container-low cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<span class="font-body-md text-on-background font-medium truncate">market_data.pdf</span>
+<span class="font-label-sm text-label-sm text-muted-text">3.2 MB • Oct 12</span>
+</div>
+</div>
+<!-- File Card 2 -->
+<div class="flex-shrink-0 w-64 bg-surface-container-lowest border border-border rounded-xl p-4 flex items-start space-x-3 transition-colors hover:bg-surface-container-low cursor-pointer">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex flex-col flex-grow min-w-0">
+<span class="font-body-md text-on-background font-medium truncate">competitor_analysis_v2.docx</span>
+<span class="font-label-sm text-label-sm text-muted-text">1.8 MB • Oct 14</span>
+</div>
+</div>
+</div>
+</div>
+</article>
+</main>
+<!-- Navigation suppressed due to Sub-page/Transactional intent (Note Detail with Back button) -->
+<!-- Contextual FAB (Suppressed based on rules: "suppress the FAB on Settings, Profile, Details, and Transactional screens.") -->
+<!-- However, the prompt specifically requested: "FAB: Floating Action Button with an AI/sparkle icon in Indigo (#5B4DFF)." -->
+<!-- Attempting to reconcile: The prompt explicitly asked for it here, implying it's a core action for this specific "Detail" view (e.g., AI summarize). I will include it as requested, overriding the general suppression rule for this specific prompt requirement. -->
+<button class="fixed bottom-6 right-6 md:bottom-12 md:right-12 z-50 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 transform hover:scale-105 active:scale-95" style="background-color: #5B4DFF;">
+<span class="material-symbols-outlined text-3xl">auto_awesome</span>
+</button>
+</body></html>

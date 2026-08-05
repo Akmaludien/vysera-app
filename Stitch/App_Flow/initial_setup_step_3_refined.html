@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Initial Setup Step 3</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed-dim": "#ffb695",
+                      "surface-dim": "#d2d9f4",
+                      "on-surface": "#131b2e",
+                      "on-primary-container": "#dad7ff",
+                      "on-primary": "#ffffff",
+                      "on-secondary-fixed": "#0b1c30",
+                      "on-error-container": "#93000a",
+                      "secondary-container": "#d0e1fb",
+                      "surface-tint": "#4d44e3",
+                      "primary-fixed": "#e2dfff",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-background": "#131b2e",
+                      "surface-container-low": "#f2f3ff",
+                      "surface-variant": "#dae2fd",
+                      "error": "#ba1a1a",
+                      "outline": "#777587",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#54647a",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "background": "#faf8ff",
+                      "on-primary-fixed": "#0f0069",
+                      "primary": "#3525cd",
+                      "inverse-surface": "#283044",
+                      "on-tertiary-container": "#ffd2be",
+                      "surface-container-lowest": "#ffffff",
+                      "border": "#E2E8F0",
+                      "inverse-primary": "#c3c0ff",
+                      "inverse-on-surface": "#eef0ff",
+                      "surface-container-highest": "#dae2fd",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "tertiary-fixed": "#ffdbcc",
+                      "secondary-fixed": "#d3e4fe",
+                      "surface-container": "#eaedff",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#464555",
+                      "muted-text": "#64748B",
+                      "surface-container-high": "#e2e7ff",
+                      "on-tertiary": "#ffffff",
+                      "outline-variant": "#c7c4d8",
+                      "on-tertiary-fixed": "#351000",
+                      "secondary": "#505f76",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#faf8ff",
+                      "tertiary-container": "#a44100",
+                      "primary-container": "#4f46e5",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "surface": "#faf8ff",
+                      "tertiary": "#7e3000"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "16px",
+                      "margin-mobile": "16px",
+                      "margin-desktop": "48px",
+                      "container-max-width": "1200px",
+                      "unit": "4px",
+                      "margin-tablet": "24px"
+              },
+              "fontFamily": {
+                      "display-mobile": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #4f46e5;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #4f46e5;
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+        .toggle-label {
+            width: 52px;
+            height: 32px;
+            background-color: #E2E8F0;
+            border-radius: 9999px;
+            position: relative;
+            cursor: pointer;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .toggle-label:after {
+            content: '';
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: 24px;
+            height: 24px;
+            background-color: white;
+            border-radius: 50%;
+            transition: transform 0.2s ease-in-out;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md min-h-screen flex flex-col items-center">
+<div class="w-full max-w-container-max-width px-margin-mobile md:px-margin-desktop py-8 md:py-12 flex flex-col flex-grow">
+<!-- Header -->
+<header class="flex items-center justify-between w-full mb-8">
+<button aria-label="Go back" class="p-2 -ml-2 rounded-full hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Step 3 of 3</span>
+<div class="flex gap-1">
+<div class="w-8 h-1 rounded-full bg-primary-container"></div>
+<div class="w-8 h-1 rounded-full bg-primary-container"></div>
+<div class="w-8 h-1 rounded-full bg-primary-container"></div>
+</div>
+</div>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col max-w-2xl mx-auto w-full">
+<div class="mb-12">
+<h1 class="font-display-mobile text-display-mobile text-on-surface mb-4">Allow Vysera to help you better</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Enable permissions for the best personal productivity experience.</p>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Notification Permission -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 flex items-center justify-between">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container rounded-full text-primary-container flex-shrink-0 mt-1">
+<span class="material-symbols-outlined" data-icon="notifications" style="font-variation-settings: 'FILL' 1;">notifications</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface mb-1">Notifications</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-normal normal-case tracking-normal">Receive reminders and AI insights.</p>
+</div>
+</div>
+<div class="relative inline-block w-[52px] h-[32px] align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="toggle-notifications" name="toggle-notifications" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-8 rounded-full bg-border cursor-pointer" for="toggle-notifications"></label>
+</div>
+</div>
+<!-- Calendar Permission -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 flex items-center justify-between">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container rounded-full text-primary-container flex-shrink-0 mt-1">
+<span class="material-symbols-outlined" data-icon="calendar_month" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface mb-1">Calendar</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-normal normal-case tracking-normal">Sync your events and schedule.</p>
+</div>
+</div>
+<div class="relative inline-block w-[52px] h-[32px] align-middle select-none">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="toggle-calendar" name="toggle-calendar" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-8 rounded-full bg-border cursor-pointer" for="toggle-calendar"></label>
+</div>
+</div>
+<!-- Camera Permission -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 flex items-center justify-between">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container rounded-full text-primary-container flex-shrink-0 mt-1">
+<span class="material-symbols-outlined" data-icon="photo_camera" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface mb-1">Camera</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-normal normal-case tracking-normal">Capture documents and images.</p>
+</div>
+</div>
+<div class="relative inline-block w-[52px] h-[32px] align-middle select-none">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="toggle-camera" name="toggle-camera" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-8 rounded-full bg-border cursor-pointer" for="toggle-camera"></label>
+</div>
+</div>
+<!-- Microphone Permission -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 flex items-center justify-between">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container rounded-full text-primary-container flex-shrink-0 mt-1">
+<span class="material-symbols-outlined" data-icon="mic" style="font-variation-settings: 'FILL' 1;">mic</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface mb-1">Microphone</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-normal normal-case tracking-normal">Record voice notes.</p>
+</div>
+</div>
+<div class="relative inline-block w-[52px] h-[32px] align-middle select-none">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="toggle-mic" name="toggle-mic" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-8 rounded-full bg-border cursor-pointer" for="toggle-mic"></label>
+</div>
+</div>
+<!-- Photos Permission -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 flex items-center justify-between">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-surface-container rounded-full text-primary-container flex-shrink-0 mt-1">
+<span class="material-symbols-outlined" data-icon="photo_library" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-medium text-on-surface mb-1">Photos</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant font-normal normal-case tracking-normal">Import images into your workspace.</p>
+</div>
+</div>
+<div class="relative inline-block w-[52px] h-[32px] align-middle select-none">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 opacity-0" id="toggle-photos" name="toggle-photos" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-8 rounded-full bg-border cursor-pointer" for="toggle-photos"></label>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-12 flex flex-col gap-4 max-w-2xl mx-auto w-full"><p class="text-center text-label-sm font-label-sm text-on-surface-variant mb-1">Permissions can be changed anytime in Settings.</p>
+<button class="w-full bg-primary-container text-on-primary py-4 px-6 rounded-full font-body-md text-body-md font-medium hover:bg-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary-container focus:ring-offset-2">Start Using Vysera</button>
+<button class="w-full bg-transparent text-primary-container py-4 px-6 rounded-full font-body-md text-body-md font-medium hover:bg-surface-container-low transition-colors focus:outline-none">Configure Later</button>
+</footer>
+</div>
+</body></html>

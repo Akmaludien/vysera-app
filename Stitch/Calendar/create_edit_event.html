@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create / Edit Event - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline-variant": "#c7c4d8",
+                      "primary": "#3525cd",
+                      "outline": "#777587",
+                      "background": "#faf8ff",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "surface": "#faf8ff",
+                      "tertiary": "#7e3000",
+                      "tertiary-container": "#a44100",
+                      "border": "#E2E8F0",
+                      "surface-bright": "#faf8ff",
+                      "surface-container": "#eaedff",
+                      "surface-dim": "#d2d9f4",
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#d3e4fe",
+                      "on-tertiary": "#ffffff",
+                      "on-background": "#131b2e",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "surface-tint": "#4d44e3",
+                      "on-secondary": "#ffffff",
+                      "on-primary-container": "#dad7ff",
+                      "on-secondary-container": "#54647a",
+                      "primary-fixed": "#e2dfff",
+                      "on-secondary-fixed": "#0b1c30",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#dae2fd",
+                      "error-container": "#ffdad6",
+                      "error": "#ba1a1a",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-tertiary-fixed": "#351000",
+                      "inverse-primary": "#c3c0ff",
+                      "surface-container-high": "#e2e7ff",
+                      "on-surface-variant": "#464555",
+                      "secondary-container": "#d0e1fb",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "inverse-surface": "#283044",
+                      "on-primary-fixed": "#0f0069",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "surface-container-highest": "#dae2fd",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "on-surface": "#131b2e",
+                      "tertiary-fixed": "#ffdbcc",
+                      "primary-container": "#4f46e5",
+                      "surface-container-low": "#f2f3ff",
+                      "muted-text": "#64748B",
+                      "secondary": "#505f76",
+                      "inverse-on-surface": "#eef0ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "16px",
+                      "unit": "4px",
+                      "margin-desktop": "48px",
+                      "margin-mobile": "16px",
+                      "container-max-width": "1200px",
+                      "margin-tablet": "24px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "display-mobile": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #F8FAFC;
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #E2E8F0;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #cbd5e1;
+        }
+        
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+        }
+        
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #3525cd !important;
+            border-width: 2px !important;
+        }
+        
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #3525cd;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #3525cd;
+        }
+        .toggle-checkbox:checked + .toggle-label:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface antialiased bg-[#F8FAFC]">
+<!-- Top App Bar (Transactional variant - NO Nav Shell logic, customized for Create/Edit) -->
+<header class="w-full top-0 sticky bg-surface border-b border-border z-50">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-tablet lg:px-margin-desktop h-16 w-full max-w-container-max-width mx-auto">
+<button aria-label="Cancel" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-on-surface-variant active:scale-95 duration-200">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                New Event
+            </div>
+<button class="font-label-sm text-label-sm font-bold text-primary hover:bg-primary/10 px-4 py-2 rounded-full transition-colors active:scale-95 duration-200">
+                SAVE
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-3xl mx-auto px-margin-mobile md:px-margin-tablet py-8 pb-32">
+<!-- Header / Title -->
+<div class="mb-8">
+<input class="w-full bg-transparent font-display-mobile md:font-display text-display-mobile md:text-display font-bold text-on-surface border-none p-0 focus:ring-0 placeholder:text-muted-text" placeholder="Event Title" style="border:none !important;" type="text" value="Q4 Strategy Sync"/>
+</div>
+<!-- Description -->
+<div class="mb-8">
+<textarea class="w-full bg-transparent font-body-md text-body-md text-on-surface-variant border-none p-0 focus:ring-0 resize-none h-24 placeholder:text-muted-text" placeholder="Add description or meeting notes..." style="border:none !important;"></textarea>
+</div>
+<!-- Structured Details Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<!-- Date & Time Card -->
+<div class="card p-5 md:col-span-2 flex flex-col gap-4">
+<div class="flex items-center justify-between pb-4 border-b border-border">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">calendar_today</span>
+<span class="font-body-md text-body-md text-on-surface">Mon, Oct 28, 2024</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">schedule</span>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md text-on-surface">10:00 AM</span>
+<span class="text-outline mx-1">-</span>
+<span class="font-body-md text-body-md text-on-surface">11:30 AM</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">hourglass_empty</span>
+<span class="font-body-md text-body-md text-on-surface">1h 30m</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="font-body-md text-body-md text-on-surface-variant mr-2">All-day</span>
+<div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer border-outline-variant z-10 top-0.5 left-0.5 transition-transform duration-200" id="all-day-toggle" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-high cursor-pointer transition-colors duration-200" for="all-day-toggle"></label>
+</div>
+</div>
+</div>
+</div>
+<!-- Context Card (Location & Space) -->
+<div class="card p-5 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-outline">location_on</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface border-none p-0 focus:ring-0 placeholder:text-muted-text" placeholder="Add location..." style="border:none !important;" type="text"/>
+</div>
+<div class="h-px bg-border w-full"></div>
+<div class="flex items-center gap-3 cursor-pointer group">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">folder</span>
+<div class="flex items-center gap-2">
+<span class="font-body-md text-body-md text-on-surface">Work &amp; Strategy</span>
+<span class="material-symbols-outlined text-outline text-sm">arrow_drop_down</span>
+</div>
+</div>
+</div>
+<!-- Alerts Card (Reminder & Repeat) -->
+<div class="card p-5 flex flex-col gap-4">
+<div class="flex items-center gap-3 cursor-pointer group">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">notifications</span>
+<div class="flex items-center justify-between w-full">
+<span class="font-body-md text-body-md text-on-surface">15 minutes before</span>
+<span class="material-symbols-outlined text-outline text-sm">arrow_drop_down</span>
+</div>
+</div>
+<div class="h-px bg-border w-full"></div>
+<div class="flex items-center gap-3 cursor-pointer group">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors">sync</span>
+<div class="flex items-center justify-between w-full">
+<span class="font-body-md text-body-md text-on-surface">Does not repeat</span>
+<span class="material-symbols-outlined text-outline text-sm">arrow_drop_down</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Attachments Section -->
+<div class="mt-8">
+<h3 class="font-label-sm text-label-sm uppercase text-on-surface-variant mb-4">Attachments</h3>
+<button class="w-full card p-6 border-dashed flex flex-col items-center justify-center gap-2 hover:bg-surface-container-low transition-colors duration-200">
+<span class="material-symbols-outlined text-primary text-3xl">add_circle</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Add attachment or link</span>
+</button>
+</div>
+</main>
+<script>
+        // Simple script for the toggle to visually slide
+        const toggleInput = document.getElementById('all-day-toggle');
+        toggleInput.addEventListener('change', function() {
+            if(this.checked) {
+                this.style.transform = 'translateX(16px)';
+            } else {
+                this.style.transform = 'translateX(0)';
+            }
+        });
+    </script>
+</body></html>

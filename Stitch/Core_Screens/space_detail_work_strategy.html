@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Work &amp; Strategy Space</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "on-primary-container": "#dad7ff",
+                      "tertiary": "#7e3000",
+                      "outline": "#777587",
+                      "surface-tint": "#4d44e3",
+                      "surface-bright": "#faf8ff",
+                      "on-error": "#ffffff",
+                      "background": "#faf8ff",
+                      "muted-text": "#64748B",
+                      "inverse-surface": "#283044",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "border": "#E2E8F0",
+                      "on-primary-fixed": "#0f0069",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "on-error-container": "#93000a",
+                      "surface-container-low": "#f2f3ff",
+                      "primary-container": "#4f46e5",
+                      "surface-container-highest": "#dae2fd",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "surface": "#faf8ff",
+                      "surface-variant": "#dae2fd",
+                      "surface-container-lowest": "#ffffff",
+                      "primary": "#3525cd",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "inverse-on-surface": "#eef0ff",
+                      "tertiary-fixed": "#ffdbcc",
+                      "surface-dim": "#d2d9f4",
+                      "on-tertiary-fixed": "#351000",
+                      "primary-fixed": "#e2dfff",
+                      "on-surface-variant": "#464555",
+                      "surface-container": "#eaedff",
+                      "outline-variant": "#c7c4d8",
+                      "inverse-primary": "#c3c0ff",
+                      "surface-container-high": "#e2e7ff",
+                      "secondary-container": "#d0e1fb",
+                      "on-surface": "#131b2e",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-secondary-container": "#54647a",
+                      "tertiary-container": "#a44100",
+                      "secondary-fixed": "#d3e4fe",
+                      "secondary": "#505f76",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-secondary-fixed": "#0b1c30",
+                      "on-background": "#131b2e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "margin-tablet": "24px",
+                      "margin-desktop": "48px",
+                      "gutter": "16px",
+                      "container-max-width": "1200px",
+                      "margin-mobile": "16px",
+                      "32": "32px",
+                      "48": "48px"
+              },
+              "fontFamily": {
+                      "display": [
+                              "Inter", "sans-serif"
+                      ],
+                      "headline-lg": [
+                              "Inter", "sans-serif"
+                      ],
+                      "display-mobile": [
+                              "Inter", "sans-serif"
+                      ],
+                      "body-md": [
+                              "Inter", "sans-serif"
+                      ],
+                      "label-sm": [
+                              "Inter", "sans-serif"
+                      ]
+              },
+              "fontSize": {
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for horizontal scrolling areas */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-[100px] flex flex-col md:items-center">
+<div class="w-full max-w-container-max-width md:border-x md:border-border min-h-screen relative">
+<!-- Header -->
+<header class="flex items-center justify-between px-32 py-4 w-full bg-background border-b border-border z-10 sticky top-0">
+<button class="text-primary hover:bg-surface-container-low transition-colors duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex items-center flex-1 ml-4">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center mr-3 shrink-0">
+<span class="material-symbols-outlined text-on-primary text-xl" style="font-variation-settings: 'FILL' 1;">work</span>
+</div>
+<div class="flex flex-col">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Work &amp; Strategy</h1>
+<span class="text-xs text-muted-text">Active 5m ago</span>
+</div>
+</div>
+<button class="text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 p-2 rounded-full flex items-center justify-center ml-2">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<!-- Navigation Tabs -->
+<nav class="w-full bg-background border-b border-border overflow-x-auto no-scrollbar">
+<ul class="flex items-center px-32 min-w-max space-x-6">
+<li>
+<button class="py-4 border-b-2 border-primary text-primary font-label-sm text-label-sm font-semibold">Overview</button>
+</li>
+<li>
+<button class="py-4 border-b-2 border-transparent text-muted-text hover:text-on-surface font-label-sm text-label-sm">Tasks</button>
+</li>
+<li>
+<button class="py-4 border-b-2 border-transparent text-muted-text hover:text-on-surface font-label-sm text-label-sm">Notes</button>
+</li>
+<li>
+<button class="py-4 border-b-2 border-transparent text-muted-text hover:text-on-surface font-label-sm text-label-sm">Calendar</button>
+</li>
+<li>
+<button class="py-4 border-b-2 border-transparent text-muted-text hover:text-on-surface font-label-sm text-label-sm">Moments</button>
+</li>
+<li>
+<button class="py-4 border-b-2 border-transparent text-muted-text hover:text-on-surface font-label-sm text-label-sm">Files</button>
+</li>
+<li>
+<button class="py-4 border-b-2 border-transparent text-muted-text hover:text-on-surface font-label-sm text-label-sm">AI</button>
+</li>
+</ul>
+</nav>
+<!-- Main Content (Overview) -->
+<main class="flex flex-col gap-48 px-32 py-32">
+<!-- Statistics Overview -->
+<section>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="bg-surface border border-border rounded-xl p-4 flex flex-col justify-between h-24">
+<span class="text-xs text-muted-text uppercase tracking-wider font-semibold">Open Tasks</span>
+<span class="font-display text-display text-on-surface font-semibold">12</span>
+</div>
+<div class="bg-surface border border-border rounded-xl p-4 flex flex-col justify-between h-24">
+<span class="text-xs text-muted-text uppercase tracking-wider font-semibold">Events</span>
+<span class="font-display text-display text-on-surface font-semibold">3</span>
+</div>
+<div class="bg-surface border border-border rounded-xl p-4 flex flex-col justify-between h-24">
+<span class="text-xs text-muted-text uppercase tracking-wider font-semibold">Notes</span>
+<span class="font-display text-display text-on-surface font-semibold">8</span>
+</div>
+<div class="bg-surface border border-border rounded-xl p-4 flex flex-col justify-between h-24">
+<span class="text-xs text-muted-text uppercase tracking-wider font-semibold">Moments</span>
+<span class="font-display text-display text-on-surface font-semibold">24</span>
+</div>
+</div>
+</section>
+<!-- Today's Tasks -->
+<section class="flex flex-col gap-gutter">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Today's Tasks</h2>
+<div class="flex flex-col gap-2">
+<div class="bg-surface border border-border rounded-xl p-4 flex items-center gap-4 relative overflow-hidden group hover:border-outline-variant transition-colors">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<button class="w-5 h-5 rounded-full border border-outline flex items-center justify-center group-hover:border-primary transition-colors shrink-0">
+<!-- Empty circle for unchecked -->
+</button>
+<div class="flex flex-col flex-1">
+<span class="font-body-md text-body-md text-on-surface font-medium leading-tight">Finalize Q3 Marketing Strategy</span>
+<span class="text-xs text-muted-text mt-1">Due 2:00 PM</span>
+</div>
+</div>
+<div class="bg-surface border border-border rounded-xl p-4 flex items-center gap-4 relative overflow-hidden group hover:border-outline-variant transition-colors">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<button class="w-5 h-5 rounded-full border border-outline flex items-center justify-center group-hover:border-primary transition-colors shrink-0">
+<!-- Empty circle for unchecked -->
+</button>
+<div class="flex flex-col flex-1">
+<span class="font-body-md text-body-md text-on-surface font-medium leading-tight">Review Candidate Portfolios for UI Role</span>
+<span class="text-xs text-muted-text mt-1">Due EOD</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Events -->
+<section class="flex flex-col gap-gutter">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Upcoming Events</h2>
+</div>
+<div class="flex flex-col gap-2">
+<div class="bg-surface border border-border rounded-xl p-4 flex gap-4">
+<div class="flex flex-col items-center justify-center min-w-[60px] border-r border-border pr-4 shrink-0">
+<span class="font-body-md text-body-md font-semibold text-on-surface">2:00</span>
+<span class="text-xs text-muted-text">PM</span>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<span class="font-body-md text-body-md text-on-surface font-medium">Strategy Sync with Product Team</span>
+<span class="text-xs text-muted-text mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">videocam</span> Zoom Meeting
+                            </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Moments (Horizontal Gallery) -->
+<section class="flex flex-col gap-gutter -mx-32 px-32">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Recent Moments</h2>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-4 snap-x">
+<div class="w-64 h-40 shrink-0 rounded-xl overflow-hidden border border-border snap-start relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A clean, minimalist workspace desk setup featuring a high-end laptop, a neatly placed notebook, and a small potted plant in a bright, modern light-mode office setting. The aesthetic is calm, organized, and focused on productivity, utilizing deep blacks, pristine whites, and subtle slate tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx9plu54waRfkKOShn6XtMXRuW4Dz6erEBlBveht31D5znhnHcWljCWr3GaT-JZJSCvs0myX5zUTxOASldJBO4BDfW8d0HUkYffhzMV0FOVsDPvVy2ERkhygnM3exaIyyz_W0WTe6MyXreNpJXsUKymXk7ad-iFe1MrbfoNIpiovu0Tr9w6iZJmtXN74neRcnBfm70GJSHtacSwF3mZOMAPs7LR4cMONx5EpDarVy-B36TJSlN4iIruw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+<span class="text-white text-sm font-medium">Desk Inspiration</span>
+</div>
+</div>
+<div class="w-64 h-40 shrink-0 rounded-xl overflow-hidden border border-border snap-start relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A stylish, abstract whiteboard brainstorming session with colorful sticky notes and elegant diagrams drawn in marker. The environment is a modern, light-filled meeting room with a minimalist aesthetic, emphasizing strategic thinking and organized creativity within a light-mode color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdp52TQaRXYLyCPx0x3niyz6sWQuPOAWcZzdY8WnGSh89IKrkDH_V6MDellSRsl96vXtToBuz-rzFVXH7ObarsozGsXtd19ktShJMFXJWRm2Qhzl23-9SsY0PQnD0MdpGB5_sAeQ_qMoDJerIt2ZUyK_ySDraJ-SdWgke8SHjY0wcmHwbepO3uoxqMr3aBuwDNbfZnoD8q4AsGKPzIFLTVS7qMQ8_4jW3EOLPxNFnOrnDfY4nsr2-R-g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+<span class="text-white text-sm font-medium">Q3 Planning Board</span>
+</div>
+</div>
+<div class="w-64 h-40 shrink-0 rounded-xl overflow-hidden border border-border snap-start relative flex items-center justify-center bg-surface-container-lowest group cursor-pointer hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-muted-text text-3xl">add_photo_alternate</span>
+</div>
+</div>
+</section>
+<!-- AI Insight Card -->
+<section class="mb-8">
+<div class="bg-surface border border-primary rounded-xl p-5 flex gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-body-md text-body-md text-on-surface font-semibold mb-1">Weekly Strategy Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            Based on your recent notes and completed tasks, you're making steady progress on the Q3 goals. Consider scheduling 30 minutes to finalize the budget allocations before Friday's meeting.
+                        </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Shell (Suppressed on Web, Visible on Mobile/MD) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-safe bg-surface-container-lowest border-t border-border h-[80px]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-label-sm text-label-sm mt-1">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-primary-container text-on-secondary-container dark:text-on-primary-container rounded-xl px-4 py-1 Active: scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-label-sm text-label-sm mt-1">Spaces</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-transform duration-150 relative -top-4" href="#">
+<div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center shadow-lg text-on-primary">
+<span class="material-symbols-outlined text-3xl">add</span>
+</div>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-sm text-label-sm mt-1">AI</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm mt-1">Settings</span>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-container": "#4f46e5",
+                        "tertiary": "#7e3000",
+                        "on-primary": "#ffffff",
+                        "outline": "#777587",
+                        "on-primary-fixed": "#0f0069",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#a44100",
+                        "on-tertiary-fixed": "#351000",
+                        "surface": "#faf8ff",
+                        "surface-bright": "#faf8ff",
+                        "on-surface": "#131b2e",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#4d44e3",
+                        "on-secondary-container": "#54647a",
+                        "surface-container": "#eaedff",
+                        "surface-container-low": "#f2f3ff",
+                        "secondary-container": "#d0e1fb",
+                        "secondary": "#505f76",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "inverse-surface": "#283044",
+                        "on-error": "#ffffff",
+                        "on-background": "#131b2e",
+                        "border": "#E2E8F0",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#d2d9f4",
+                        "surface-container-highest": "#dae2fd",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#dad7ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#3525cd",
+                        "primary-fixed": "#e2dfff",
+                        "surface-variant": "#dae2fd",
+                        "on-surface-variant": "#464555",
+                        "background": "#faf8ff",
+                        "outline-variant": "#c7c4d8",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-secondary-fixed": "#0b1c30",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-container-high": "#e2e7ff",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-tertiary-container": "#ffd2be",
+                        "on-tertiary": "#ffffff",
+                        "muted-text": "#64748B",
+                        "inverse-on-surface": "#eef0ff",
+                        "inverse-primary": "#c3c0ff",
+                        "primary-fixed-dim": "#c3c0ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "unit": "4px",
+                        "container-max-width": "1200px",
+                        "margin-tablet": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "display": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased pb-24 md:pb-0">
+<!-- Desktop Navigation Cluster (TopAppBar) -->
+<header class="hidden md:flex w-full top-0 left-0 border-b border-border dark:border-outline-variant bg-background dark:bg-background transition-colors duration-200 sticky z-40 px-margin-desktop py-4 items-center justify-between">
+<div class="flex items-center gap-8">
+<h1 class="font-display text-display font-bold text-primary dark:text-primary-fixed tracking-tight">Vysera</h1>
+<nav class="flex items-center gap-6">
+<a class="text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 px-3 py-2 rounded-lg font-label-sm text-label-sm flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+                    Today
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 px-3 py-2 rounded-lg font-label-sm text-label-sm flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+                    Spaces
+                </a>
+<a class="text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200 px-3 py-2 rounded-lg font-label-sm text-label-sm flex items-center gap-2" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+                    AI
+                </a>
+<a class="bg-primary-container text-on-primary-container transition-colors duration-200 px-4 py-2 rounded-xl font-label-sm text-label-sm flex items-center gap-2 shadow-sm" href="#">
+<span class="material-symbols-outlined">settings</span>
+                    Profile
+                </a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-full font-label-sm text-label-sm hover:bg-primary/90 transition-colors flex items-center gap-2">
+<span class="material-symbols-outlined">add</span>
+                New Space
+            </button>
+</div>
+</header>
+<!-- Mobile TopAppBar (Sub-page style) -->
+<header class="md:hidden w-full top-0 left-0 border-b border-border bg-background transition-colors duration-200 sticky z-40 flex items-center justify-between px-margin-mobile py-4">
+<button class="p-2 -ml-2 text-primary hover:bg-surface-container-low rounded-full transition-colors flex items-center justify-center min-w-[44px] min-h-[44px]">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary flex-1 text-center">Profile</h1>
+<button class="p-2 -mr-2 text-primary hover:bg-surface-container-low rounded-full transition-colors font-label-sm text-label-sm min-w-[44px] min-h-[44px]">
+            Edit
+        </button>
+</header>
+<main class="w-full max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12 flex flex-col gap-12">
+<!-- Header Section -->
+<section class="flex flex-col items-center justify-center text-center gap-6">
+<div class="relative w-32 h-32 md:w-40 md:h-40 rounded-full border border-border p-1 bg-surface-container-lowest">
+<img class="w-full h-full rounded-full object-cover" data-alt="A high-resolution portrait photograph of a confident young professional with a calm expression. The background is a clean, bright minimalist studio setting with soft, natural light-mode lighting. The aesthetic is modern, elegant, and premium, suitable for an upscale professional profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyU5QX8b5MSREo2WT2EJ2Tk0K_cX2lG4vD_KTN3yDSAdlHnG_nY_MR497Ho9E19dkVsWaQ4_G2NZeZnlrGcJOPWthvgixn_Fq7nSvj4sl3L2JGNtK7u21A_NatzRpH6KuZc5tpwXloMxE9MrXk5lo2aezSzV0fzz6MsnQiR_tW_sMgnLNVWXECLdShICPZBLBzdc7CRnnI7XsgWDvGptd411M7WLXpofscboFneSz8nsNimAFqVj16vw"/>
+</div>
+<div class="flex flex-col items-center gap-2">
+<h2 class="font-display-mobile md:font-display text-display-mobile md:text-display font-bold text-on-surface">Akmal</h2>
+<div class="flex items-center gap-3 font-body-md text-on-surface-variant">
+<span>@akmal</span>
+<span class="w-1 h-1 rounded-full bg-border"></span>
+<span>akmal@vysera.com</span>
+</div>
+<div class="mt-2 bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm text-label-sm inline-flex items-center gap-1 border border-primary/20">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+                    Vysera Pro
+                </div>
+</div>
+</section>
+<!-- Productivity Overview Bento Grid -->
+<section class="grid grid-cols-2 md:grid-cols-5 gap-4">
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-5 flex flex-col gap-3 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary">grid_view</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">12</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Spaces</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-5 flex flex-col gap-3 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary">task_alt</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">458</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Tasks</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-5 flex flex-col gap-3 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary">sticky_note_2</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">89</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Notes</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-5 flex flex-col gap-3 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary">photo_camera</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">24</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Moments</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-5 flex flex-col gap-3 hover:bg-surface-container-low transition-colors col-span-2 md:col-span-1">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+<div>
+<div class="font-headline-lg text-headline-lg text-on-surface">156</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">AI Chats</div>
+</div>
+</div>
+</section>
+<!-- Information Groups -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Left Column -->
+<div class="flex flex-col gap-8">
+<!-- Personal Info -->
+<section class="flex flex-col gap-4">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Personal Information</h3>
+<div class="bg-surface-container-lowest border border-border rounded-2xl flex flex-col overflow-hidden">
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<span class="font-body-md text-on-surface-variant">Name</span>
+<span class="font-body-md text-on-surface">Akmal</span>
+</div>
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<span class="font-body-md text-on-surface-variant">Email</span>
+<span class="font-body-md text-on-surface">akmal@vysera.com</span>
+</div>
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<span class="font-body-md text-on-surface-variant">Phone</span>
+<span class="font-body-md text-on-surface">+1 (555) 019-2834</span>
+</div>
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<span class="font-body-md text-on-surface-variant">Timezone</span>
+<span class="font-body-md text-on-surface">UTC +7</span>
+</div>
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<span class="font-body-md text-on-surface-variant">Language</span>
+<span class="font-body-md text-on-surface">English</span>
+</div>
+</div>
+</section>
+<!-- Connected Accounts -->
+<section class="flex flex-col gap-4">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Connected Accounts</h3>
+<div class="bg-surface-container-lowest border border-border rounded-2xl flex flex-col overflow-hidden">
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-surface-container rounded-full flex items-center justify-center">
+<span class="font-bold text-on-surface text-sm">G</span>
+</div>
+<span class="font-body-md text-on-surface">Google</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-primary/10 px-3 py-1 rounded-full">Connected</span>
+</div>
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-surface-container rounded-full flex items-center justify-center">
+<span class="font-bold text-on-surface text-sm">A</span>
+</div>
+<span class="font-body-md text-on-surface">Apple</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-primary/10 px-3 py-1 rounded-full">Connected</span>
+</div>
+<div class="flex items-center justify-between p-5 border-b border-border last:border-b-0 hover:bg-surface-container-low transition-colors min-h-[64px]">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-surface-container rounded-full flex items-center justify-center">
+<span class="font-bold text-on-surface text-sm">M</span>
+</div>
+<span class="font-body-md text-on-surface">Microsoft</span>
+</div>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors min-w-[44px] min-h-[44px]">Connect</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column -->
+<div class="flex flex-col gap-8">
+<!-- Achievements -->
+<section class="flex flex-col gap-4">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Achievements</h3>
+<div class="grid grid-cols-1 gap-4">
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-6 flex items-center gap-6 hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'wght' 200;">local_fire_department</span>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-1">32 Day Streak</h4>
+<p class="font-body-md text-on-surface-variant">Consistent daily activity</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-6 flex items-center gap-6 hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'wght' 200;">add_box</span>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-1">12 Spaces Created</h4>
+<p class="font-body-md text-on-surface-variant">Master organizer</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-border rounded-2xl p-6 flex items-center gap-6 hover:bg-surface-container-low transition-colors">
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'wght' 200;">camera</span>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-on-surface mb-1">24 Moments Captured</h4>
+<p class="font-body-md text-on-surface-variant">Documenting life</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Danger Zone -->
+<section class="flex flex-col gap-4 mt-auto">
+<h3 class="font-headline-lg text-headline-lg text-error">Danger Zone</h3>
+<div class="bg-surface-container-lowest border border-border rounded-2xl flex flex-col overflow-hidden">
+<button class="flex items-center justify-between p-5 border-b border-border hover:bg-error/5 transition-colors min-h-[64px] w-full text-left">
+<span class="font-body-md text-on-surface">Sign Out</span>
+<span class="material-symbols-outlined text-on-surface-variant">logout</span>
+</button>
+<button class="flex items-center justify-between p-5 hover:bg-error/5 transition-colors min-h-[64px] w-full text-left">
+<span class="font-body-md text-error font-medium">Delete Account</span>
+<span class="material-symbols-outlined text-error">delete_forever</span>
+</button>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Mobile BottomNavBar (From JSON) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-safe bg-surface-container-lowest border-t border-border h-[80px]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-colors duration-150 min-w-[64px] min-h-[64px]" href="#">
+<span class="material-symbols-outlined mb-1">calendar_today</span>
+<span class="font-label-sm text-label-sm">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-colors duration-150 min-w-[64px] min-h-[64px]" href="#">
+<span class="material-symbols-outlined mb-1">grid_view</span>
+<span class="font-label-sm text-label-sm">Spaces</span>
+</a>
+<button class="flex items-center justify-center bg-primary text-on-primary rounded-full w-12 h-12 -mt-6 shadow-sm hover:scale-95 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:bg-surface-container transition-colors duration-150 min-w-[64px] min-h-[64px]" href="#">
+<span class="material-symbols-outlined mb-1">auto_awesome</span>
+<span class="font-label-sm text-label-sm">AI</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-xl px-4 py-1 scale-95 transition-transform duration-150 min-w-[64px] min-h-[64px]" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</a>
+</nav>
+</body></html>

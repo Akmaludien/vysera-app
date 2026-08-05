@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+<!-- STITCH_SVG_START:ANIMATION_44 class="fixed inset-0 w-full h-full" --><div class="fixed inset-0 w-full h-full" id="animated-svg-ANIMATION_44" style="display:block;"><svg viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<style>
+      @keyframes orbit {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.7; }
+      }
+      .orbit-path {
+        fill: none;
+        stroke: #5B4DFF;
+        stroke-width: 0.5;
+        opacity: 0.2;
+      }
+      .planet {
+        fill: #5B4DFF;
+        animation: orbit 4s linear infinite;
+        transform-origin: center;
+      }
+      .logo-core {
+        fill: #5B4DFF;
+      }
+    </style>
+</defs>
+<!-- Main Logo Orbit -->
+<circle class="orbit-path" cx="100" cy="100" r="40"></circle>
+<circle class="planet" cx="100" cy="60" r="3"></circle>
+<!-- Outer Subtle Orbit -->
+<circle class="orbit-path" cx="100" cy="100" r="60" style="opacity: 0.1;"></circle>
+<circle class="planet" cx="160" cy="100" r="2" style="animation-duration: 8s; opacity: 0.5;"></circle>
+<!-- Central Monogram Symbol -->
+<path class="logo-core" d="M100 85C108.284 85 115 91.7157 115 100C115 108.284 108.284 115 100 115C91.7157 115 85 108.284 85 100C85 91.7157 91.7157 85 100 85Z"></path>
+<path d="M100 92C104.418 92 108 95.5817 108 100C108 104.418 104.418 108 100 108C95.5817 108 92 104.418 92 100C92 95.5817 95.5817 92 100 92Z" fill="white"></path>
+</svg></div><!-- STITCH_SVG_END:ANIMATION_44 -->
+</body>
+</html>

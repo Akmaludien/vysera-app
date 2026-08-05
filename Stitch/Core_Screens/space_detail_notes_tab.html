@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Q4 Planning - Notes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#ffd2be",
+                        "error": "#ba1a1a",
+                        "border": "#E2E8F0",
+                        "surface-variant": "#dae2fd",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "on-background": "#131b2e",
+                        "tertiary-container": "#a44100",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-container-highest": "#dae2fd",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "on-primary-fixed": "#0f0069",
+                        "on-surface": "#131b2e",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-dim": "#d2d9f4",
+                        "secondary-fixed": "#d3e4fe",
+                        "primary": "#3525cd",
+                        "surface-container-high": "#e2e7ff",
+                        "surface-tint": "#4d44e3",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#505f76",
+                        "outline-variant": "#c7c4d8",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#faf8ff",
+                        "on-primary-container": "#dad7ff",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "muted-text": "#64748B",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-container": "#eaedff",
+                        "surface-container-low": "#f2f3ff",
+                        "secondary-container": "#d0e1fb",
+                        "on-surface-variant": "#464555",
+                        "on-secondary-container": "#54647a",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-secondary-fixed": "#0b1c30",
+                        "background": "#faf8ff",
+                        "inverse-surface": "#283044",
+                        "primary-fixed": "#e2dfff",
+                        "outline": "#777587",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#eef0ff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-container": "#4f46e5",
+                        "tertiary": "#7e3000",
+                        "surface": "#faf8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#351000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1rem"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "margin-tablet": "24px",
+                        "margin-desktop": "48px",
+                        "container-max-width": "1200px"
+                    },
+                    "fontFamily": {
+                        "display-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; color: #131b2e; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[#F8FAFC] pb-24 relative min-h-screen">
+<!-- Top Navigation (Mobile) / Desktop Top Nav -->
+<header class="fixed top-0 w-full bg-surface dark:bg-surface border-b border-border dark:border-outline-variant transition-colors duration-200 ease-in-out flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 z-50">
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:bg-primary/5 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center border border-border text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+</div>
+<div>
+<h1 class="text-headline-lg font-headline-lg font-semibold text-on-surface dark:text-on-surface leading-tight">Q4 Planning</h1>
+<p class="font-label-sm text-label-sm text-muted-text">Work Space • Last updated 2 hours ago</p>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="text-on-surface-variant hover:bg-primary/5 p-2 rounded-full transition-colors hidden sm:block">
+<span class="material-symbols-outlined">star</span>
+</button>
+<button class="text-on-surface-variant hover:bg-primary/5 p-2 rounded-full transition-colors hidden sm:block">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="text-on-surface-variant hover:bg-primary/5 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="max-w-[container-max-width] mx-auto mt-16 px-margin-mobile md:px-margin-desktop">
+<!-- Tabs -->
+<div class="flex items-center gap-6 overflow-x-auto hide-scrollbar border-b border-border mb-6 pt-4">
+<button class="pb-3 text-muted-text font-body-md whitespace-nowrap hover:text-on-surface transition-colors">Overview</button>
+<button class="pb-3 text-primary border-b-2 border-primary font-body-md whitespace-nowrap font-medium">Notes</button>
+<button class="pb-3 text-muted-text font-body-md whitespace-nowrap hover:text-on-surface transition-colors">Tasks</button>
+<button class="pb-3 text-muted-text font-body-md whitespace-nowrap hover:text-on-surface transition-colors">Files</button>
+<button class="pb-3 text-muted-text font-body-md whitespace-nowrap hover:text-on-surface transition-colors">AI</button>
+<button class="pb-3 text-muted-text font-body-md whitespace-nowrap hover:text-on-surface transition-colors">Activity</button>
+</div>
+<!-- AI Search Bar -->
+<div class="relative w-full max-w-2xl mb-6 group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-primary group-focus-within:text-primary-container transition-colors">auto_awesome</span>
+</div>
+<input class="w-full bg-surface border border-border rounded-full py-3 pl-12 pr-4 text-body-md focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Search notes with AI..." type="text"/>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-3 overflow-x-auto hide-scrollbar mb-8">
+<button class="px-4 py-2 bg-[#EEF2FF] text-primary border border-[#EEF2FF] rounded-full font-label-sm uppercase tracking-wider whitespace-nowrap">All</button>
+<button class="px-4 py-2 bg-[#F1F5F9] text-secondary border border-border rounded-full font-label-sm uppercase tracking-wider whitespace-nowrap hover:bg-[#E2E8F0] transition-colors">AI Generated</button>
+<button class="px-4 py-2 bg-[#F1F5F9] text-secondary border border-border rounded-full font-label-sm uppercase tracking-wider whitespace-nowrap hover:bg-[#E2E8F0] transition-colors">Meeting</button>
+<button class="px-4 py-2 bg-[#F1F5F9] text-secondary border border-border rounded-full font-label-sm uppercase tracking-wider whitespace-nowrap hover:bg-[#E2E8F0] transition-colors">Personal</button>
+<button class="px-4 py-2 bg-[#F1F5F9] text-secondary border border-border rounded-full font-label-sm uppercase tracking-wider whitespace-nowrap hover:bg-[#E2E8F0] transition-colors">Archived</button>
+</div>
+<!-- Note Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Card 1 -->
+<article class="bg-surface border border-border rounded-2xl p-5 hover:border-primary/50 transition-colors cursor-pointer group flex flex-col h-full">
+<div class="flex justify-between items-start mb-3">
+<h3 class="font-headline-lg text-headline-lg text-on-surface group-hover:text-primary transition-colors">Q4 Planning Meeting</h3>
+<button class="text-muted-text hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">star</span>
+</button>
+</div>
+<p class="font-body-md text-muted-text line-clamp-3 mb-4 flex-grow">Discussed key objectives for the upcoming quarter, focusing on engineering velocity, product roadmap alignment, and resource allocation. AI summary suggests prioritizing technical debt reduction in sprint 1.</p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-border/50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container border border-border">
+<img alt="Author" class="w-full h-full object-cover" data-alt="A detailed, realistic portrait of a young professional in a bright, modern office setting. High key lighting, minimalist aesthetic, natural skin tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_q7dC6ni78XbL2XUkpJbr8PtplF68QrWUWVv0vrJ74TXiCMti5xEgaPFkFhsbV6v9UZy5QdufcRwIjkQqtotrOd2SpOrLNkcCkdkktClV62YcoAjgorfa_0BxqBZNJmgsUhAqHXbGKLggUKLw5kAwXvfTctCiUvOlhLwh9XYfAa5N0P4qLsX_GweZLkrMJIV4jChz3pNCOTJ2biDFvl9ETkxg221mioxV6ydA2VlMniw0NJSdOXQPhw"/>
+</div>
+<span class="font-label-sm text-muted-text">2h ago</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container-high text-primary rounded-md font-label-sm text-[11px]"><span class="material-symbols-outlined text-[14px]">auto_awesome</span> AI Summary</span>
+<span class="text-muted-text text-xs">#Work #Strategy</span>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface border border-border rounded-2xl p-5 hover:border-primary/50 transition-colors cursor-pointer group flex flex-col h-full">
+<div class="flex justify-between items-start mb-3">
+<h3 class="font-headline-lg text-headline-lg text-on-surface group-hover:text-primary transition-colors">Marketing Launch Strategy</h3>
+<button class="text-muted-text hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">star</span>
+</button>
+</div>
+<p class="font-body-md text-muted-text line-clamp-3 mb-4 flex-grow">Preliminary timeline for the mobile app launch. Includes social media teaser campaigns, PR outreach schedule, and influencer partnership drafts. Need to finalize budget by Friday.</p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-border/50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container border border-border">
+<img alt="Author" class="w-full h-full object-cover" data-alt="A professional headshot of a marketing executive, soft lighting, neutral background, modern business attire, calm expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaBI4HWBcS8NqDzvGGXpk_Y-2-5295QSCBTMGjS02z0JWYU6Qv_UqkMyXwxNMRC5jeE53e7e5mWz2CHowLnPJ5N6yqjdY0_7ikyxa5LO85OHoxy25tuaZW6Gof0ubH_L6r8JdGSRqNvs3u-K6fPK28U0qb_0Yu0obxCmN9aJReXLN6UI4asSpLg_LWT4qx6e2-t7pkAr09aJlxgp5TVnfjaNJiB6EySbpzajxL10j6ifq_Ej1X3Jedpw"/>
+</div>
+<span class="font-label-sm text-muted-text">Yesterday</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-muted-text text-xs">#Marketing #Launch</span>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface border border-border rounded-2xl p-5 hover:border-primary/50 transition-colors cursor-pointer group flex flex-col h-full">
+<div class="flex justify-between items-start mb-3">
+<h3 class="font-headline-lg text-headline-lg text-on-surface group-hover:text-primary transition-colors">Sprint Retrospective</h3>
+<button class="text-muted-text hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">star</span>
+</button>
+</div>
+<p class="font-body-md text-muted-text line-clamp-3 mb-4 flex-grow">Reviewing the last two weeks. Key wins: improved CI/CD pipeline speed. Bottlenecks: design handoff delays causing sprint bleed. Action items logged in Jira.</p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-border/50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container border border-border">
+<img alt="Author" class="w-full h-full object-cover" data-alt="A portrait of an engineering lead in a minimalist tech workspace. Warm light, focused demeanor, wearing glasses and a dark sweater." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj9kSNqAj2rjB0UluG_wAP2tUF-AuBQHLwUB6Q6JpZ_Ha6lNnoMBwxXv2D-qM7LT8yIlLrVeurtV6_tNxOpkFUB7bm8V2xUbKK13j8ltDnk31R5rgxdUqs2s_YhTV0W8a9HWau7lhR80EK6fQlFRweCa0SOSS3_ugSFoF2LfVcSR27zSKa-c7RW6W2eVJCOgadeU8n5Uu6k0RkV8aQ2Pi7Hbi2VQlRkUxjMkxHfaBsvVeLYvXFdRt6SA"/>
+</div>
+<span class="font-label-sm text-muted-text">3 days ago</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 bg-surface-container-high text-primary rounded-md font-label-sm text-[11px]"><span class="material-symbols-outlined text-[14px]">auto_awesome</span> AI Summary</span>
+<span class="text-muted-text text-xs">#Engineering</span>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface border border-border rounded-2xl p-5 hover:border-primary/50 transition-colors cursor-pointer group flex flex-col h-full">
+<div class="flex justify-between items-start mb-3">
+<h3 class="font-headline-lg text-headline-lg text-on-surface group-hover:text-primary transition-colors">Investor Pitch Draft</h3>
+<button class="text-muted-text hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+</div>
+<p class="font-body-md text-muted-text line-clamp-3 mb-4 flex-grow">Drafting the vision statement and financial projections for the Series A round. Need to tighten the competitive analysis section and update market size estimates based on new Forrester report.</p>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-border/50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container border border-border">
+<img alt="Author" class="w-full h-full object-cover" data-alt="A confident CEO portrait, soft natural light from a window, modern architectural background, professional and approachable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB20EwY1UPuu-hfIz4BX1F1h_zysn4v8n-x2cZM9gG9BPovGQp3VDC7SrsCvA9rh7Yvj8OW0W7Emj3ZYjsHaLnuWaCjfoJrdV2mIdiwH24tPWZHwH2HwWkvKx5moRSnS5LFkpRvksRI3_xXvTLBilnTcKI9moOfXn5CF-Q4-fwp6GsXhIaK0kyMYDUVVxxNCAa6Rl7rCygnN3O0SeJR9xoF82YxDDblp-2UKWL_X1tb5PuI5DBZLgRmYg"/>
+</div>
+<span class="font-label-sm text-muted-text">Oct 12</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-muted-text text-xs">#Business</span>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 md:right-8 bg-primary hover:bg-primary-container text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg transition-transform hover:scale-105 active:scale-95 z-40 group">
+<span class="material-symbols-outlined text-[24px]">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 bg-surface dark:bg-surface px-unit border-t border-border dark:border-outline-variant md:hidden">
+<button class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim px-4 py-1 hover:text-primary dark:hover:text-primary-fixed active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1">today</span>
+<span class="font-label-sm text-label-sm">Today</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-full px-4 py-1 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="font-label-sm text-label-sm">Spaces</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim px-4 py-1 hover:text-primary dark:hover:text-primary-fixed active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1">add</span>
+<span class="font-label-sm text-label-sm">Capture</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim px-4 py-1 hover:text-primary dark:hover:text-primary-fixed active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1">auto_awesome</span>
+<span class="font-label-sm text-label-sm">AI</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim px-4 py-1 hover:text-primary dark:hover:text-primary-fixed active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</button>
+</nav>
+</body></html>

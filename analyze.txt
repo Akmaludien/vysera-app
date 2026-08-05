@@ -1,0 +1,154 @@
+Analyzing Vysera...                                             
+
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\ai_assistant\screens\ai_assistant_dashboard.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\profile\screens\profile_screen.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\settings\screens\settings_screen.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\spaces\screens\spaces_screen.dart:5:9 - use_super_parameters
+   info - The private field _totalSteps could be 'final'. Try making the field 'final' - lib\features\today\screens\onboarding_setup.dart:19:7 - prefer_final_fields
+warning - The value of the field '_userName' isn't used. Try removing the field, or using it - lib\features\today\screens\onboarding_setup.dart:22:11 - unused_field
+warning - The value of the field '_workspaceName' isn't used. Try removing the field, or using it - lib\features\today\screens\onboarding_setup.dart:23:11 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\today\screens\onboarding_setup.dart:151:41 - deprecated_member_use
+  error - Undefined name 'shrinkWrap'. Try correcting the name to one that is defined, or defining the name - lib\features\today\screens\onboarding_setup.dart:195:11 - undefined_identifier
+  error - Expected to find ')' - lib\features\today\screens\onboarding_setup.dart:195:21 - expected_token
+  error - Expected to find ']' - lib\features\today\screens\onboarding_setup.dart:195:21 - expected_token
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:207:9 - expected_token
+warning - Dead code. Try removing the code, or fixing the code before it so that it can be reached - lib\features\today\screens\onboarding_setup.dart:207:10 - dead_code
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:207:10 - missing_identifier
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:207:10 - unexpected_token
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:208:28 - expected_token
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:208:29 - missing_identifier
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:208:29 - unexpected_token
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:211:65 - expected_token
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:211:66 - missing_identifier
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:211:66 - unexpected_token
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:212:28 - expected_token
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:212:29 - missing_identifier
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:212:29 - unexpected_token
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:227:9 - expected_token
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:227:10 - missing_identifier
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:227:10 - expected_token
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:227:10 - unexpected_token
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:228:7 - missing_identifier
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:228:7 - expected_token
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:228:7 - unexpected_token
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:228:8 - missing_identifier
+  error - Expected to find ';' - lib\features\today\screens\onboarding_setup.dart:228:8 - expected_token
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:228:8 - unexpected_token
+  error - Expected an identifier - lib\features\today\screens\onboarding_setup.dart:229:5 - missing_identifier
+  error - Unexpected text ';'. Try removing the text - lib\features\today\screens\onboarding_setup.dart:229:5 - unexpected_token
+   info - Unnecessary empty statement. Try removing the empty statement or restructuring the code - lib\features\today\screens\onboarding_setup.dart:229:6 - empty_statements
+warning - The declaration '_buildAiProviderCard' isn't referenced. Try removing the declaration of '_buildAiProviderCard' - lib\features\today\screens\onboarding_setup.dart:232:10 - unused_element
+  error - The method 'VyseraSecondaryButton' isn't defined for the type '_SetupWizardScreenState'. Try correcting the name to the name of an existing method, or defining a method named 'VyseraSecondaryButton' - lib\features\today\screens\onboarding_setup.dart:409:23 - undefined_method
+  error - The method 'VyseraPrimaryButton' isn't defined for the type '_SetupWizardScreenState'. Try correcting the name to the name of an existing method, or defining a method named 'VyseraPrimaryButton' - lib\features\today\screens\onboarding_setup.dart:415:21 - undefined_method
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\today\screens\today_screen.dart:5:9 - use_super_parameters
+warning - Unused import: '../../../core/theme/tokens/tokens.dart'. Try removing the import directive - lib\shared\components\buttons\buttons.dart:3:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\buttons\vysera_primary_button.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\buttons\vysera_secondary_button.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\cards\vysera_space_card.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\cards\vysera_space_card.dart:68:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\cards\vysera_space_card.dart:70:73 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\indicators\filter_chips.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\indicators\filter_chips.dart:49:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\indicators\filter_chips.dart:104:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\indicators\filter_chips.dart:144:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\indicators\filter_chips.dart:145:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\indicators\filter_chips.dart:149:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\indicators\filter_chips.dart:150:41 - deprecated_member_use
+warning - Unused import: '../../../core/theme/tokens/tokens.dart'. Try removing the import directive - lib\shared\components\inputs\inputs.dart:3:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\inputs\setup_wizard_components.dart:2:8 - unused_import
+warning - Unused import: '../buttons/vysera_primary_button.dart'. Try removing the import directive - lib\shared\components\inputs\setup_wizard_components.dart:3:8 - unused_import
+warning - Unused import: '../buttons/vysera_secondary_button.dart'. Try removing the import directive - lib\shared\components\inputs\setup_wizard_components.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\inputs\setup_wizard_components.dart:160:47 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\inputs\vysera_search_bar.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\layout\vysera_bottom_nav_bar.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\layout\vysera_bottom_nav_bar.dart:89:54 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\layout\vysera_top_app_bar.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\states\empty_error_loading_states.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\states\empty_error_loading_states.dart:138:55 - deprecated_member_use
+   info - Use a 'SizedBox' to add whitespace to a layout. Try using a 'SizedBox' rather than a 'Container' - lib\shared\components\states\empty_error_loading_states.dart:283:13 - sized_box_for_whitespace
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\components\states\empty_error_loading_states.dart:401:47 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - lib\shared\components\widgets\bento_grid_components.dart:2:8 - unused_import
+   info - The 'children' argument should be last in widget constructor invocations. Try moving the argument to the end of the argument list - lib\shared\components\widgets\bento_grid_components.dart:111:17 - sort_child_properties_last
+  error - The method 'split' isn't defined for the type '<unknown>'. Try correcting the name to the name of an existing method, or defining a method named 'split' - lib\shared\components\widgets\bento_grid_components.dart:120:26 - undefined_method
+  error - Expected to find ')' - lib\shared\components\widgets\bento_grid_components.dart:120:38 - expected_token
+  error - The argument type 'String' can't be assigned to the parameter type 'List<Text>'.  - lib\shared\components\widgets\bento_grid_components.dart:120:40 - argument_type_not_assignable
+  error - Unterminated string literal - lib\shared\components\widgets\bento_grid_components.dart:120:65 - unterminated_string_literal
+  error - Expected to find ',' - lib\shared\components\widgets\bento_grid_components.dart:121:21 - expected_token
+  error - The named parameter 'style' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'style' - lib\shared\components\widgets\bento_grid_components.dart:121:21 - undefined_named_parameter
+  error - Expected to find ')' - lib\shared\components\widgets\bento_grid_components.dart:125:17 - expected_token
+  error - Expected an identifier - lib\shared\components\widgets\bento_grid_components.dart:155:11 - missing_identifier
+  error - Expected to find ')' - lib\shared\components\widgets\bento_grid_components.dart:155:11 - expected_token
+  error - Expected to find ';' - lib\shared\components\widgets\bento_grid_components.dart:156:9 - expected_token
+warning - Dead code. Try removing the code, or fixing the code before it so that it can be reached - lib\shared\components\widgets\bento_grid_components.dart:156:10 - dead_code
+  error - Expected an identifier - lib\shared\components\widgets\bento_grid_components.dart:156:10 - missing_identifier
+  error - Expected to find ';' - lib\shared\components\widgets\bento_grid_components.dart:156:10 - expected_token
+  error - Unexpected text ';'. Try removing the text - lib\shared\components\widgets\bento_grid_components.dart:156:10 - unexpected_token
+  error - Expected an identifier - lib\shared\components\widgets\bento_grid_components.dart:157:7 - missing_identifier
+  error - Expected to find ';' - lib\shared\components\widgets\bento_grid_components.dart:157:7 - expected_token
+  error - Unexpected text ';'. Try removing the text - lib\shared\components\widgets\bento_grid_components.dart:157:7 - unexpected_token
+  error - Expected an identifier - lib\shared\components\widgets\bento_grid_components.dart:157:8 - missing_identifier
+  error - Expected to find ';' - lib\shared\components\widgets\bento_grid_components.dart:157:8 - expected_token
+  error - Unexpected text ';'. Try removing the text - lib\shared\components\widgets\bento_grid_components.dart:157:8 - unexpected_token
+  error - Expected an identifier - lib\shared\components\widgets\bento_grid_components.dart:158:5 - missing_identifier
+  error - Unexpected text ';'. Try removing the text - lib\shared\components\widgets\bento_grid_components.dart:158:5 - unexpected_token
+   info - Unnecessary empty statement. Try removing the empty statement or restructuring the code - lib\shared\components\widgets\bento_grid_components.dart:158:6 - empty_statements
+   info - Use a 'SizedBox' to add whitespace to a layout. Try using a 'SizedBox' rather than a 'Container' - lib\shared\components\widgets\bento_grid_components.dart:175:12 - sized_box_for_whitespace
+  error - The named parameter 'maxLines' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'maxLines' - lib\shared\components\widgets\bento_grid_components.dart:206:17 - undefined_named_parameter
+  error - This requires the 'dot-shorthands' language feature to be enabled. Try updating your pubspec.yaml to set the minimum SDK constraint to 3.10.0 or higher, and running 'pub get' - lib_demo_backup\main.dart:31:22 - experiment_not_enabled
+  error - This requires the 'dot-shorthands' language feature to be enabled. Try updating your pubspec.yaml to set the minimum SDK constraint to 3.10.0 or higher, and running 'pub get' - lib_demo_backup\main.dart:105:30 - experiment_not_enabled
+  error - The name 'MyApp' isn't a class. Try correcting the name to match an existing class - test\widget_test.dart:16:35 - creation_with_non_type
+   info - Dangling library doc comment. Add a 'library' directive after the library comment - vysera_flutter\lib\core\theme\tokens\border_radius.dart:1:1 - dangling_library_doc_comments
+   info - Dangling library doc comment. Add a 'library' directive after the library comment - vysera_flutter\lib\core\theme\tokens\colors.dart:1:1 - dangling_library_doc_comments
+   info - Dangling library doc comment. Add a 'library' directive after the library comment - vysera_flutter\lib\core\theme\tokens\spacing.dart:1:1 - dangling_library_doc_comments
+   info - Dangling library doc comment. Add a 'library' directive after the library comment - vysera_flutter\lib\core\theme\tokens\tokens.dart:1:1 - dangling_library_doc_comments
+   info - Dangling library doc comment. Add a 'library' directive after the library comment - vysera_flutter\lib\core\theme\tokens\typography.dart:1:1 - dangling_library_doc_comments
+   info - Dangling library doc comment. Add a 'library' directive after the library comment - vysera_flutter\lib\core\theme\vysera_theme.dart:1:1 - dangling_library_doc_comments
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - vysera_flutter\lib\features\ai_assistant\screens\ai_assistant_dashboard.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - vysera_flutter\lib\features\profile\screens\profile_screen.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - vysera_flutter\lib\features\settings\screens\settings_screen.dart:5:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - vysera_flutter\lib\features\spaces\screens\spaces_screen.dart:5:9 - use_super_parameters
+   info - Dangling library doc comment. Add a 'library' directive after the library comment - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:1:1 - dangling_library_doc_comments
+warning - Unused import: 'package:vysera/shared/components/inputs/vysera_search_bar.dart'. Try removing the import directive - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:4:8 - unused_import
+warning - Unused import: 'package:vysera/core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:5:8 - unused_import
+   info - The private field _totalSteps could be 'final'. Try making the field 'final' - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:17:7 - prefer_final_fields
+warning - The value of the field '_userName' isn't used. Try removing the field, or using it - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:20:11 - unused_field
+warning - The value of the field '_workspaceName' isn't used. Try removing the field, or using it - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:21:11 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:149:41 - deprecated_member_use
+  error - Too many positional arguments: 3 expected, but 5 found. Try removing the extra positional arguments, or specifying the name for named arguments - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:201:73 - extra_positional_arguments_could_be_named
+  error - The method 'VyseraSecondaryButton' isn't defined for the type '_SetupWizardScreenState'. Try correcting the name to the name of an existing method, or defining a method named 'VyseraSecondaryButton' - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:408:23 - undefined_method
+  error - The method 'VyseraPrimaryButton' isn't defined for the type '_SetupWizardScreenState'. Try correcting the name to the name of an existing method, or defining a method named 'VyseraPrimaryButton' - vysera_flutter\lib\features\today\screens\onboarding_setup.dart:414:21 - undefined_method
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - vysera_flutter\lib\features\today\screens\today_screen.dart:5:9 - use_super_parameters
+warning - Unused import: '../../../core/theme/tokens/tokens.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\buttons\buttons.dart:3:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\buttons\vysera_primary_button.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\buttons\vysera_secondary_button.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\cards\vysera_space_card.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\cards\vysera_space_card.dart:68:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\cards\vysera_space_card.dart:70:73 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\indicators\filter_chips.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\indicators\filter_chips.dart:49:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\indicators\filter_chips.dart:104:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\indicators\filter_chips.dart:144:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\indicators\filter_chips.dart:145:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\indicators\filter_chips.dart:149:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\indicators\filter_chips.dart:150:41 - deprecated_member_use
+warning - Unused import: '../../../core/theme/tokens/tokens.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\inputs\inputs.dart:3:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\inputs\setup_wizard_components.dart:2:8 - unused_import
+warning - Unused import: '../buttons/vysera_primary_button.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\inputs\setup_wizard_components.dart:3:8 - unused_import
+warning - Unused import: '../buttons/vysera_secondary_button.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\inputs\setup_wizard_components.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\inputs\setup_wizard_components.dart:160:47 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\inputs\vysera_search_bar.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\layout\vysera_bottom_nav_bar.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\layout\vysera_bottom_nav_bar.dart:89:54 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\layout\vysera_top_app_bar.dart:2:8 - unused_import
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\states\empty_error_loading_states.dart:2:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\states\empty_error_loading_states.dart:138:55 - deprecated_member_use
+  error - The getter 'logo' isn't defined for the type 'Icons'. Try importing the library that defines 'logo', correcting the name to the name of an existing getter, or defining a getter or field named 'logo' - vysera_flutter\lib\shared\components\states\empty_error_loading_states.dart:225:25 - undefined_getter
+   info - Use a 'SizedBox' to add whitespace to a layout. Try using a 'SizedBox' rather than a 'Container' - vysera_flutter\lib\shared\components\states\empty_error_loading_states.dart:283:13 - sized_box_for_whitespace
+  error - The named parameter 'style' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'style' - vysera_flutter\lib\shared\components\states\empty_error_loading_states.dart:310:21 - undefined_named_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - vysera_flutter\lib\shared\components\states\empty_error_loading_states.dart:402:47 - deprecated_member_use
+warning - Unused import: '../../../core/theme/vysera_theme.dart'. Try removing the import directive - vysera_flutter\lib\shared\components\widgets\bento_grid_components.dart:2:8 - unused_import
+warning - The left operand can't be null, so the right operand is never executed. Try removing the operator and the right operand - vysera_flutter\lib\shared\components\widgets\bento_grid_components.dart:120:43 - dead_null_aware_expression
+   info - Use a 'SizedBox' to add whitespace to a layout. Try using a 'SizedBox' rather than a 'Container' - vysera_flutter\lib\shared\components\widgets\bento_grid_components.dart:175:12 - sized_box_for_whitespace
+  error - The named parameter 'maxLines' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'maxLines' - vysera_flutter\lib\shared\components\widgets\bento_grid_components.dart:206:17 - undefined_named_parameter
+
+150 issues found. (ran in 11.8s)

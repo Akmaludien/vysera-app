@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#d0e1fb",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#d2d9f4",
+                        "on-tertiary-container": "#ffd2be",
+                        "secondary-fixed": "#d3e4fe",
+                        "outline": "#777587",
+                        "surface-container-low": "#f2f3ff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "on-surface": "#131b2e",
+                        "on-primary-container": "#dad7ff",
+                        "primary-fixed": "#e2dfff",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#eef0ff",
+                        "inverse-primary": "#c3c0ff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "muted-text": "#64748B",
+                        "surface-container-highest": "#dae2fd",
+                        "on-secondary-fixed": "#0b1c30",
+                        "primary-container": "#4f46e5",
+                        "outline-variant": "#c7c4d8",
+                        "inverse-surface": "#283044",
+                        "error": "#ba1a1a",
+                        "tertiary": "#7e3000",
+                        "on-error-container": "#93000a",
+                        "surface": "#faf8ff",
+                        "on-secondary-container": "#54647a",
+                        "surface-container-high": "#e2e7ff",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "primary": "#3525cd",
+                        "on-primary-fixed": "#0f0069",
+                        "surface-variant": "#dae2fd",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#131b2e",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-bright": "#faf8ff",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-tint": "#4d44e3",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "tertiary-container": "#a44100",
+                        "surface-container": "#eaedff",
+                        "background": "#faf8ff",
+                        "on-tertiary-fixed": "#351000",
+                        "border": "#E2E8F0",
+                        "secondary": "#505f76",
+                        "on-surface-variant": "#464555"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max-width": "1200px",
+                        "margin-desktop": "48px",
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "margin-tablet": "24px"
+                    },
+                    "fontFamily": {
+                        "display-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .fade-in-up {
+            animation: fadeInUp 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        
+        .fade-in {
+            animation: fadeIn 1.5s ease-out 0.8s forwards;
+            opacity: 0;
+        }
+
+        .progress-bar-fill {
+            animation: progressFill 2.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+            width: 0%;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes progressFill {
+            0% { width: 0%; }
+            50% { width: 70%; }
+            100% { width: 100%; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-[#FFFFFF] min-h-screen flex flex-col items-center justify-center font-display-mobile md:font-display text-on-background selection:bg-primary-container selection:text-on-primary-container">
+<!-- Main Content Container -->
+<main class="flex-1 flex flex-col items-center justify-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto">
+<!-- Logo & Branding -->
+<div class="flex flex-col items-center justify-center space-y-6 fade-in-up">
+<!-- Animated Logo Container -->
+<div class="w-32 h-32 flex items-center justify-center">
+<!-- STITCH_SVG_START:ANIMATION_44 class="w-full h-full" --><div class="w-full h-full" id="animated-svg-ANIMATION_44" style="display:block;"><svg viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<style>
+      @keyframes orbit {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 0.7; }
+      }
+      .orbit-path {
+        fill: none;
+        stroke: #5B4DFF;
+        stroke-width: 0.5;
+        opacity: 0.2;
+      }
+      .planet {
+        fill: #5B4DFF;
+        animation: orbit 4s linear infinite;
+        transform-origin: center;
+      }
+      .logo-core {
+        fill: #5B4DFF;
+      }
+    </style>
+</defs>
+<!-- Main Logo Orbit -->
+<circle class="orbit-path" cx="100" cy="100" r="40"></circle>
+<circle class="planet" cx="100" cy="60" r="3"></circle>
+<!-- Outer Subtle Orbit -->
+<circle class="orbit-path" cx="100" cy="100" r="60" style="opacity: 0.1;"></circle>
+<circle class="planet" cx="160" cy="100" r="2" style="animation-duration: 8s; opacity: 0.5;"></circle>
+<!-- Central Monogram Symbol -->
+<path class="logo-core" d="M100 85C108.284 85 115 91.7157 115 100C115 108.284 108.284 115 100 115C91.7157 115 85 108.284 85 100C85 91.7157 91.7157 85 100 85Z"></path>
+<path d="M100 92C104.418 92 108 95.5817 108 100C108 104.418 104.418 108 100 108C95.5817 108 92 104.418 92 100C92 95.5817 95.5817 92 100 92Z" fill="white"></path>
+</svg></div><!-- STITCH_SVG_END:ANIMATION_44 -->
+</div>
+<!-- Typography Group -->
+<div class="text-center space-y-2">
+<h1 class="font-display text-display tracking-tight text-on-surface font-bold">Vysera</h1>
+<p class="font-label-sm text-label-sm text-muted-text tracking-wide uppercase">Everything has its place.</p>
+</div>
+</div>
+</main>
+<!-- Bottom Loading Section -->
+<footer class="w-full py-12 flex flex-col items-center justify-center space-y-4 fade-in">
+<!-- Subtle Progress Bar -->
+<div class="w-[100px] h-[2px] bg-border rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full progress-bar-fill"></div>
+</div>
+<!-- Version Text -->
+<span class="font-label-sm text-label-sm text-muted-text/60">v1.0</span>
+</footer>
+<!-- Optional: Minimal JS to handle redirect after loading animation completes -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Simulate loading complete and transition to next screen
+            setTimeout(() => {
+                // In a real app, this would route to the main activity/dashboard
+                console.log("Splash screen animation complete. Ready for transition.");
+                // document.body.style.opacity = '0';
+                // document.body.style.transition = 'opacity 0.5s ease';
+            }, 3000);
+        });
+    </script>
+</body></html>

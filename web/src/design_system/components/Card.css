@@ -1,0 +1,74 @@
+/* ==========================================================================
+   VYSERA CARD & BENTO CARD SYSTEM v1.0
+   ========================================================================== */
+
+.vys-card {
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl); /* 16px standard card radius */
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.vys-card--interactive {
+  cursor: pointer;
+}
+
+.vys-card--interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-strong);
+}
+
+/* Bento Grid Card Variant (24px radius + Bento Shadow) */
+.vys-card--bento {
+  border-radius: var(--radius-xxl); /* 24px radius */
+  box-shadow: var(--shadow-bento);
+  border: 1px solid var(--color-border);
+}
+
+/* Glassmorphism Card Variant */
+.vys-card--glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+}
+
+.vys-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+}
+
+.vys-card__title {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-headline-lg-size);
+  font-weight: var(--font-headline-lg-weight);
+  color: var(--color-on-surface);
+}
+
+.vys-card__subtitle {
+  font-size: var(--font-label-sm-size);
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+.vys-card__body {
+  font-size: var(--font-body-md-size);
+  line-height: var(--font-body-md-lh);
+  color: var(--color-on-surface);
+}
+
+.vys-card__footer {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-border);
+}

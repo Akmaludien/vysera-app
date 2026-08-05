@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Spaces</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#dae2fd",
+                        "primary": "#3525cd",
+                        "inverse-primary": "#c3c0ff",
+                        "on-surface": "#131b2e",
+                        "inverse-on-surface": "#eef0ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#0b1c30",
+                        "surface": "#faf8ff",
+                        "surface-tint": "#4d44e3",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "border": "#E2E8F0",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#283044",
+                        "surface-container-high": "#e2e7ff",
+                        "on-tertiary-fixed": "#351000",
+                        "muted-text": "#64748B",
+                        "on-primary-fixed": "#0f0069",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "surface-dim": "#d2d9f4",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#d0e1fb",
+                        "surface-container": "#eaedff",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-tertiary-container": "#ffd2be",
+                        "on-secondary-container": "#54647a",
+                        "background": "#faf8ff",
+                        "surface-variant": "#dae2fd",
+                        "on-background": "#131b2e",
+                        "tertiary-container": "#a44100",
+                        "outline": "#777587",
+                        "surface-container-low": "#f2f3ff",
+                        "outline-variant": "#c7c4d8",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "tertiary": "#7e3000",
+                        "primary-container": "#4f46e5",
+                        "on-surface-variant": "#464555",
+                        "primary-fixed": "#e2dfff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#faf8ff",
+                        "on-primary-container": "#dad7ff",
+                        "secondary": "#505f76",
+                        "secondary-fixed-dim": "#b7c8e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "margin-tablet": "24px",
+                        "container-max-width": "1200px",
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "display": ["Inter", "sans-serif"],
+                        "display-mobile": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-on-surface w-full top-0 sticky border-b border-border dark:border-outline-variant flat flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 z-40">
+<!-- Leading Avatar -->
+<div class="h-8 w-8 rounded-full overflow-hidden border border-border cursor-pointer hover:opacity-80 transition-opacity">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A small, high-quality circular user profile avatar photograph featuring a professional individual in soft, natural light against a minimalist neutral background, conveying a premium and calm digital sanctuary aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATXee3nOiQFMIxhMKYLfYeiF5la6lbpUpjaSP4cmLE1kKclsGgVm0qngIhqyJgGkCGDrZ_hLP2gHaBoJsq8KCPiDstu41XHKH2Eg-pRF4A6Kfr1a45iuBqUihqgGJzme28kW-xDl3CBzX82TwazsVmwxDk8ijzbGygm3qzDeo4MJwj_8ZpdaVMFzIwjl9pVMWoMxtl1-Llyh-bNJvfn5_hz-SnTjEmA0ug4ZWIUf1CmGU2hUds1afVXg"/>
+</div>
+<!-- Headline -->
+<div class="font-headline-lg text-headline-lg font-semibold text-primary dark:text-inverse-primary">
+            Vysera
+        </div>
+<!-- Trailing Icon -->
+<button class="text-on-surface-variant dark:text-outline hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant transition-colors active:scale-95 duration-150 h-10 w-10 flex items-center justify-center rounded-full">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</header>
+<!-- Main Canvas -->
+<main class="flex-1 w-full max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-8 pb-32">
+<!-- Page Header -->
+<div class="mb-8">
+<h1 class="font-display text-display text-on-surface font-semibold tracking-tight">Spaces</h1>
+</div>
+<!-- Search Bar -->
+<div class="relative w-full mb-10 group">
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-muted-text group-focus-within:text-primary transition-colors" data-icon="search">search</span>
+<input class="w-full pl-14 pr-6 py-4 rounded-full border border-border bg-surface text-on-surface font-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all shadow-sm" placeholder="Search your spaces..." type="text"/>
+</div>
+<!-- Featured Space Card -->
+<div class="mb-12 border border-border rounded-[24px] bg-surface-container-high p-8 flex flex-col hover:border-primary transition-colors cursor-pointer group">
+<div class="flex items-start justify-between mb-8">
+<div class="h-14 w-14 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[28px]" data-icon="work">work</span>
+</div>
+<!-- AI Indicator -->
+<div class="flex items-center gap-1.5 text-primary bg-surface py-1.5 px-3 rounded-full border border-primary/20 shadow-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Active Insights</span>
+</div>
+</div>
+<h2 class="font-display-mobile text-display-mobile md:font-display md:text-display text-on-surface font-semibold mb-3">Work &amp; Strategy</h2>
+<div class="flex items-center gap-3 text-muted-text font-label-sm text-label-sm uppercase tracking-wider">
+<span>12 Tasks</span>
+<span class="w-1 h-1 rounded-full bg-border"></span>
+<span>8 Notes</span>
+<span class="w-1 h-1 rounded-full bg-border"></span>
+<span>3 Events</span>
+</div>
+</div>
+<!-- Grid Layout for Contexts -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Space Card: Personal Growth -->
+<div class="border border-border rounded-2xl bg-surface p-6 hover:border-primary hover:bg-surface-container-low transition-all cursor-pointer flex flex-col justify-between min-h-[160px]">
+<div class="flex items-center gap-4 mb-6">
+<div class="h-12 w-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Personal Growth</h3>
+</div>
+<div class="text-muted-text font-label-sm text-label-sm uppercase tracking-wider">
+                    5 Tasks • 12 Notes
+                </div>
+</div>
+<!-- Space Card: Engineering Docs -->
+<div class="border border-border rounded-2xl bg-surface p-6 hover:border-primary hover:bg-surface-container-low transition-all cursor-pointer flex flex-col justify-between min-h-[160px]">
+<div class="flex items-center gap-4 mb-6">
+<div class="h-12 w-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Engineering Docs</h3>
+</div>
+<div class="text-muted-text font-label-sm text-label-sm uppercase tracking-wider">
+                    2 Tasks • 48 Notes
+                </div>
+</div>
+<!-- Space Card: Home Life -->
+<div class="border border-border rounded-2xl bg-surface p-6 hover:border-primary hover:bg-surface-container-low transition-all cursor-pointer flex flex-col justify-between min-h-[160px]">
+<div class="flex items-center gap-4 mb-6">
+<div class="h-12 w-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Home Life</h3>
+</div>
+<div class="text-muted-text font-label-sm text-label-sm uppercase tracking-wider">
+                    8 Tasks • 1 Note
+                </div>
+</div>
+<!-- Space Card: Design System -->
+<div class="border border-border rounded-2xl bg-surface p-6 hover:border-primary hover:bg-surface-container-low transition-all cursor-pointer flex flex-col justify-between min-h-[160px]">
+<div class="flex items-center gap-4 mb-6">
+<div class="h-12 w-12 rounded-full bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Design System</h3>
+</div>
+<div class="text-muted-text font-label-sm text-label-sm uppercase tracking-wider">
+                    14 Tasks • 5 Notes
+                </div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface dark:bg-on-surface h-20 border-t border-border dark:border-outline-variant flat">
+<!-- Today (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-secondary-container dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity w-16 h-14 rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="calendar_today">calendar_today</span>
+<span class="font-label-sm text-label-sm">Today</span>
+</button>
+<!-- Spaces (Active) -->
+<button class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity w-16 h-14 rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="grid_view" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-label-sm text-label-sm">Spaces</span>
+</button>
+<!-- Capture (Contextual FAB integration) -->
+<div class="relative w-16 h-16 flex items-center justify-center -mt-8">
+<button class="absolute inset-0 bg-primary text-on-primary rounded-full flex items-center justify-center active:scale-95 transition-transform duration-200 border-[6px] border-background shadow-sm hover:bg-surface-tint">
+<span class="material-symbols-outlined text-[28px]" data-icon="add">add</span>
+</button>
+</div>
+<!-- AI (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-secondary-container dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity w-16 h-14 rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm">AI</span>
+</button>
+<!-- Settings (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-secondary-container dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity w-16 h-14 rounded-xl">
+<span class="material-symbols-outlined mb-1" data-icon="settings">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</button>
+</nav>
+</body></html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Task Assistant - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#505f76",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-surface-variant": "#464555",
+                      "on-tertiary-fixed": "#351000",
+                      "surface-container": "#eaedff",
+                      "muted-text": "#64748B",
+                      "surface-container-high": "#e2e7ff",
+                      "outline-variant": "#c7c4d8",
+                      "background": "#faf8ff",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "surface": "#faf8ff",
+                      "on-secondary-container": "#54647a",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "secondary-container": "#d0e1fb",
+                      "on-error-container": "#93000a",
+                      "tertiary": "#7e3000",
+                      "primary": "#3525cd",
+                      "on-background": "#131b2e",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-variant": "#dae2fd",
+                      "outline": "#777587",
+                      "border": "#E2E8F0",
+                      "inverse-primary": "#c3c0ff",
+                      "surface-bright": "#faf8ff",
+                      "surface-container-highest": "#dae2fd",
+                      "on-surface": "#131b2e",
+                      "surface-container-low": "#f2f3ff",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#283044",
+                      "tertiary-container": "#a44100",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "primary-fixed": "#e2dfff",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed": "#0f0069",
+                      "primary-container": "#4f46e5",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-primary-container": "#dad7ff",
+                      "surface-dim": "#d2d9f4",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#ffdbcc",
+                      "secondary-fixed": "#d3e4fe",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "surface-tint": "#4d44e3",
+                      "on-secondary-fixed": "#0b1c30",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "inverse-on-surface": "#eef0ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-tablet": "24px",
+                      "margin-desktop": "48px",
+                      "gutter": "16px",
+                      "unit": "4px",
+                      "container-max-width": "1200px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "display-mobile": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex items-end justify-center sm:items-center p-0 sm:p-margin-tablet">
+<!-- Scrim / Backdrop -->
+<div aria-hidden="true" class="fixed inset-0 bg-on-background/40 z-40 transition-opacity duration-300"></div>
+<!-- Bottom Sheet Container -->
+<div class="relative w-full max-w-[600px] bg-surface rounded-t-[24px] sm:rounded-[24px] border border-border z-50 flex flex-col max-h-[795px] sm:max-h-[707px] overflow-hidden transform transition-transform duration-300 translate-y-0 shadow-lg">
+<!-- Drag Handle (Mobile) -->
+<div class="w-full flex justify-center pt-3 pb-1 sm:hidden">
+<div class="w-12 h-1.5 bg-outline-variant rounded-full"></div>
+</div>
+<!-- Header -->
+<header class="flex items-center justify-between px-margin-mobile sm:px-margin-tablet py-4 border-b border-border bg-surface sticky top-0 z-10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">AI Task Assistant</h1>
+</div>
+<button aria-label="Close" class="p-2 rounded-full hover:bg-surface-container-low transition-colors text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined">close</span>
+</button>
+</header>
+<!-- Content Area -->
+<main class="flex-1 overflow-y-auto p-margin-mobile sm:p-margin-tablet flex flex-col gap-8 bg-background">
+<!-- Quick Actions Grid -->
+<section class="flex flex-col gap-4">
+<h2 class="font-label-sm text-label-sm text-on-surface-variant uppercase">Quick Actions</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<button class="flex items-center gap-3 p-4 rounded-xl border border-border bg-surface hover:bg-surface-container-low hover:border-primary-fixed-dim transition-all text-left group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">splitscreen</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Break Down Task</span>
+</button>
+<button class="flex items-center gap-3 p-4 rounded-xl border border-border bg-surface hover:bg-surface-container-low hover:border-primary-fixed-dim transition-all text-left group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">checklist</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Generate Checklist</span>
+</button>
+<button class="flex items-center gap-3 p-4 rounded-xl border border-border bg-surface hover:bg-surface-container-low hover:border-primary-fixed-dim transition-all text-left group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Estimate Duration</span>
+</button>
+<button class="flex items-center gap-3 p-4 rounded-xl border border-border bg-surface hover:bg-surface-container-low hover:border-primary-fixed-dim transition-all text-left group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">priority_high</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Suggest Priority</span>
+</button>
+<button class="flex items-center gap-3 p-4 rounded-xl border border-border bg-surface hover:bg-surface-container-low hover:border-primary-fixed-dim transition-all text-left group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Suggest Deadline</span>
+</button>
+<button class="flex items-center gap-3 p-4 rounded-xl border border-border bg-surface hover:bg-surface-container-low hover:border-primary-fixed-dim transition-all text-left group">
+<div class="text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">edit_note</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface">Rewrite Description</span>
+</button>
+</div>
+</section>
+<!-- Preview Panel -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h2 class="font-label-sm text-label-sm text-on-surface-variant uppercase">Preview Suggestions</h2>
+<span class="font-label-sm text-label-sm text-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">sync</span> Updating...
+                    </span>
+</div>
+<div class="bg-surface border border-border rounded-xl p-5 flex flex-col gap-4 relative overflow-hidden">
+<!-- Subtle AI Glow Indicator -->
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-surface via-primary to-surface opacity-30"></div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Suggested Breakdown</h3>
+<ul class="flex flex-col gap-3">
+<li class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low border border-transparent hover:border-border transition-colors">
+<div class="mt-0.5 text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-medium">Research Initial Concepts</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Est. 45 mins</span>
+</div>
+</li>
+<li class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low border border-transparent hover:border-border transition-colors">
+<div class="mt-0.5 text-outline">
+<span class="material-symbols-outlined text-[20px]">radio_button_unchecked</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-medium">Draft Outline Document</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Est. 30 mins</span>
+</div>
+</li>
+<li class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low border border-transparent hover:border-border transition-colors">
+<div class="mt-0.5 text-outline">
+<span class="material-symbols-outlined text-[20px]">radio_button_unchecked</span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface font-medium">Review with Team</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Est. 60 mins • Requires Scheduling</span>
+</div>
+</li>
+</ul>
+</div>
+</section>
+</main>
+<!-- Footer Actions -->
+<footer class="p-margin-mobile sm:p-margin-tablet border-t border-border bg-surface flex flex-col sm:flex-row gap-3 sm:justify-end sticky bottom-0 z-10">
+<button class="px-6 py-3 rounded-full border border-border text-on-surface font-body-md text-body-md hover:bg-surface-container-low transition-colors w-full sm:w-auto text-center font-medium">
+                Discard
+            </button>
+<button class="px-6 py-3 rounded-full bg-primary text-on-primary font-body-md text-body-md hover:bg-primary-container hover:text-on-primary-container transition-colors w-full sm:w-auto text-center font-medium flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">check</span>
+                Apply Suggestions
+            </button>
+</footer>
+</div>
+</body></html>

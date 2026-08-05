@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Capture Inbox - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e2e7ff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "border": "#E2E8F0",
+                        "surface-container-low": "#f2f3ff",
+                        "tertiary-container": "#a44100",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#0f0069",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "outline-variant": "#c7c4d8",
+                        "primary-container": "#4f46e5",
+                        "muted-text": "#64748B",
+                        "inverse-on-surface": "#eef0ff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#54647a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#351000",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "inverse-primary": "#c3c0ff",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-tertiary-container": "#ffd2be",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#dae2fd",
+                        "background": "#faf8ff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#777587",
+                        "surface-bright": "#faf8ff",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-surface": "#131b2e",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "tertiary": "#7e3000",
+                        "primary": "#3525cd",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#505f76",
+                        "on-primary-container": "#dad7ff",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "surface-container": "#eaedff",
+                        "surface-dim": "#d2d9f4",
+                        "on-surface-variant": "#464555",
+                        "surface-variant": "#dae2fd",
+                        "primary-fixed": "#e2dfff",
+                        "on-background": "#131b2e",
+                        "surface": "#faf8ff",
+                        "surface-tint": "#4d44e3",
+                        "secondary-container": "#d0e1fb",
+                        "on-secondary-fixed": "#0b1c30",
+                        "inverse-surface": "#283044"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "margin-tablet": "24px",
+                        "container-max-width": "1200px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "48px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "display": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface dark:bg-on-surface border-b border-border dark:border-outline-variant flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full z-40">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center overflow-hidden hover:bg-surface-container-highest transition-colors">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A small, circular avatar portrait of a modern professional, soft natural lighting, minimalist aesthetic, suitable for a highly organized life operating system UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIImXiLkwouuHwrk4NT6KprYvTbc9g52BWI3pPGJTvRmpP_rLiiF7zXTgx7Iy_aByzBwLRLghQd8tzXmmGwK8Jr8WK45e4m54csWXppRWEVIzLaTceyYxPdObAwuQVZlk9e4scO06I_9DubYawZvFE4ZCF5cUlj_t3PSI-G1_7qmsue5a0kNC78IVdHcxYATyG1gd7HxVqnCd4Xth0fDLF_iaxV1h3-RReSzVX8j5EQ8RAigNPuH3POg"/>
+</button>
+<span class="font-headline-lg text-headline-lg font-semibold text-primary dark:text-inverse-primary">Vysera</span>
+</div>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant transition-colors flex items-center justify-center text-on-surface-variant dark:text-outline active:scale-95 duration-150">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-[1200px] mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop py-8 md:py-12 mb-24 md:mb-0">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<h1 class="font-display text-display-mobile md:text-display text-on-background mb-2">Capture Inbox</h1>
+<p class="font-body-md text-body-md text-muted-text">Process your raw captures into actionable items.</p>
+</div>
+<!-- Batch Actions -->
+<div class="flex items-center gap-4 bg-surface px-4 py-2 rounded-full border border-border">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="form-checkbox h-5 w-5 text-primary rounded border-outline-variant focus:ring-primary focus:ring-offset-0 bg-transparent cursor-pointer" type="checkbox"/>
+<span class="font-label-sm text-label-sm text-on-surface-variant group-hover:text-on-background transition-colors">Select All</span>
+</label>
+<div class="w-[1px] h-4 bg-border"></div>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors disabled:opacity-50" disabled="">Approve Selected</button>
+</div>
+</div>
+<!-- Needs Review Section -->
+<section>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-6 flex items-center gap-2">
+                Needs Review <span class="bg-surface-container-high text-primary px-2 py-0.5 rounded-full font-label-sm text-[11px]">3</span>
+</h2>
+<div class="space-y-6">
+<!-- Card 1 -->
+<div class="bg-surface rounded-2xl border border-border p-6 flex flex-col md:flex-row gap-6 transition-all hover:border-primary-fixed-dim">
+<div class="flex-grow space-y-4">
+<!-- Header / Meta -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<label class="cursor-pointer">
+<input class="form-checkbox h-5 w-5 text-primary rounded border-outline-variant focus:ring-primary focus:ring-offset-0 bg-transparent cursor-pointer" type="checkbox"/>
+</label>
+<span class="font-label-sm text-label-sm text-muted-text flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">mic</span> Voice Note • 10 mins ago
+                                </span>
+</div>
+</div>
+<!-- Content Preview -->
+<div>
+<p class="font-body-md text-body-md text-on-background leading-relaxed">
+                                "Remind me to call Sarah about the Q3 marketing budget next Tuesday. Also, need to pick up dry cleaning."
+                            </p>
+</div>
+<!-- AI Suggestion & Move -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-1.5 rounded-full border border-border">
+<span class="material-symbols-outlined text-primary text-[18px]">auto_awesome</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Task</span>
+<span class="font-label-sm text-label-sm text-primary opacity-80 ml-1">98%</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-muted-text">Move to:</span>
+<select class="form-select font-body-md text-[14px] bg-transparent border-none p-0 pr-6 text-on-background focus:ring-0 cursor-pointer">
+<option>To-Do List</option>
+<option>Work Projects</option>
+<option>Errands</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex md:flex-col items-center justify-end md:justify-start gap-3 border-t md:border-t-0 md:border-l border-border pt-4 md:pt-0 md:pl-6">
+<button class="w-full md:w-auto bg-primary text-on-primary font-label-sm text-label-sm px-6 py-3 rounded-full hover:bg-primary-container transition-colors active:scale-95 duration-150 whitespace-nowrap">
+                            Approve
+                        </button>
+<div class="flex gap-2 w-full md:w-auto justify-end">
+<button class="w-10 h-10 rounded-full border border-border text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-border text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">archive</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-border text-error hover:bg-error-container hover:border-error-container transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface rounded-2xl border border-border p-6 flex flex-col md:flex-row gap-6 transition-all hover:border-primary-fixed-dim">
+<div class="flex-grow space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<label class="cursor-pointer">
+<input class="form-checkbox h-5 w-5 text-primary rounded border-outline-variant focus:ring-primary focus:ring-offset-0 bg-transparent cursor-pointer" type="checkbox"/>
+</label>
+<span class="font-label-sm text-label-sm text-muted-text flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">image</span> Screenshot • 2 hours ago
+                                </span>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-24 h-24 rounded-lg overflow-hidden border border-border flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist screenshot of a digital article about productivity habits, displayed on a sleek device, bright lighting, suitable for a reference note capture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-71BONCKSzXj_nuLxVO1g69hx8HaxtNoD6JnjWq4oxrJZy1o3DuKMU6AO58zrHXqWMzf-KcLgi9h2-UIDbb8c866hb06eN59Q5nOMPVe5zrpBY2Xn5nfLQ2FgE4f3JDia4s4xpoD_pAa0DkyZn8AdRjXM8gC9Hyo464RqKy54mMwsfZn8LaHmHokDwZAKN0xk1bdDHgPICyGjrR4Hm01WrvutHcCMxcvkHMEyx_ThvtuPKiOzTBm1VA"/>
+</div>
+<p class="font-body-md text-body-md text-on-background leading-relaxed">
+                                Text extracted: "The key to maintaining focus is managing environmental friction. Reduce the steps to start a task."
+                            </p>
+</div>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-1.5 rounded-full border border-border">
+<span class="material-symbols-outlined text-primary text-[18px]">auto_awesome</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Note / Quote</span>
+<span class="font-label-sm text-label-sm text-primary opacity-80 ml-1">85%</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-muted-text">Move to:</span>
+<select class="form-select font-body-md text-[14px] bg-transparent border-none p-0 pr-6 text-on-background focus:ring-0 cursor-pointer">
+<option>Reading Notes</option>
+<option>Inspiration</option>
+<option>General Reference</option>
+</select>
+</div>
+</div>
+</div>
+<div class="flex md:flex-col items-center justify-end md:justify-start gap-3 border-t md:border-t-0 md:border-l border-border pt-4 md:pt-0 md:pl-6">
+<button class="w-full md:w-auto bg-primary text-on-primary font-label-sm text-label-sm px-6 py-3 rounded-full hover:bg-primary-container transition-colors active:scale-95 duration-150 whitespace-nowrap">
+                            Approve
+                        </button>
+<div class="flex gap-2 w-full md:w-auto justify-end">
+<button class="w-10 h-10 rounded-full border border-border text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-border text-on-surface-variant hover:bg-surface-container-low transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">archive</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-border text-error hover:bg-error-container hover:border-error-container transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface dark:bg-on-surface h-20 border-t border-border dark:border-outline-variant md:hidden">
+<a class="flex flex-col items-center justify-center text-on-secondary-container dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">calendar_today</span>
+<span class="font-label-sm text-[11px]">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">grid_view</span>
+<span class="font-label-sm text-[11px]">Spaces</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity p-2 rounded-lg bg-surface-container-high" href="#">
+<span class="material-symbols-outlined mb-1 icon-fill">add</span>
+<span class="font-label-sm text-[11px]">Capture</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">auto_awesome</span>
+<span class="font-label-sm text-[11px]">AI</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-secondary-container dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-on-secondary-fixed-variant active:opacity-80 transition-opacity p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label-sm text-[11px]">Settings</span>
+</a>
+</nav>
+<script>
+        // Simple script to handle checkbox states
+        const selectAll = document.querySelector('label input[type="checkbox"]');
+        const itemCheckboxes = document.querySelectorAll('.space-y-6 input[type="checkbox"]');
+        const approveBtn = document.querySelector('button[disabled]');
+
+        if(selectAll && itemCheckboxes) {
+            selectAll.addEventListener('change', (e) => {
+                itemCheckboxes.forEach(cb => cb.checked = e.target.checked);
+                updateApproveButton();
+            });
+
+            itemCheckboxes.forEach(cb => {
+                cb.addEventListener('change', () => {
+                    const allChecked = Array.from(itemCheckboxes).every(c => c.checked);
+                    selectAll.checked = allChecked;
+                    updateApproveButton();
+                });
+            });
+
+            function updateApproveButton() {
+                const anyChecked = Array.from(itemCheckboxes).some(c => c.checked);
+                if(approveBtn) {
+                    approveBtn.disabled = !anyChecked;
+                    if(anyChecked) {
+                        approveBtn.classList.remove('opacity-50');
+                    } else {
+                        approveBtn.classList.add('opacity-50');
+                    }
+                }
+            }
+        }
+    </script>
+</body></html>

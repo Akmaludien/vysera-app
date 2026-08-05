@@ -1,0 +1,196 @@
+/* ==========================================================================
+   VYSERA DESIGN SYSTEM v1.0 - TOKENS & DESIGN FOUNDATION
+   Source of Truth: docs/Vysera_Design_System_Audit_Phase5.1.md
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. COLOR PALETTE (LIGHT THEME - CANONICAL DEFAULT)
+     ------------------------------------------------------------------------ */
+  --color-primary: #4F46E5;       /* Indigo-600 M3 Primary */
+  --color-primary-hover: #4338CA; /* Indigo-700 Hover state */
+  --color-primary-light: #EEF2FF; /* Indigo-50 Container background */
+  --color-primary-dim: #3525CD;   /* Indigo-800 Legacy reference */
+
+  --color-bg: #FAF8FF;            /* Cool neutral off-white background */
+  --color-surface: #FAF8FF;       /* Card & Container surface */
+  --color-surface-elevated: #FFFFFF; /* Lifted card surface */
+
+  --color-on-primary: #FFFFFF;    /* Text on primary buttons */
+  --color-on-surface: #131B2E;    /* Primary body/heading text */
+  --color-on-background: #131B2E; /* Primary text on page background */
+  --color-muted: #64748B;         /* Secondary text / icon color */
+  --color-muted-light: #94A3B8;   /* Disabled / placeholder text */
+
+  --color-border: #E2E8F0;        /* Subtle border color */
+  --color-border-strong: #CBD5E1; /* Input hover / active border */
+
+  --color-accent-teal: #0D9488;   /* Context / Tag accents */
+  --color-accent-amber: #D97706;  /* Warning / Priority accents */
+  --color-accent-rose: #E11D48;   /* Danger / High Priority accents */
+  --color-accent-emerald: #059669;/* Success / Completed state */
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --glass-blur: 16px;
+
+  /* ------------------------------------------------------------------------
+     2. TYPOGRAPHY SCALE (Google Fonts: Inter & Outfit)
+     ------------------------------------------------------------------------ */
+  --font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-display: 'Outfit', 'Inter', sans-serif;
+
+  /* Display Large (Page Titles: Today, Spaces, Profile) */
+  --font-display-size: 32px;
+  --font-display-lh: 40px;
+  --font-display-weight: 600;
+  --font-display-ls: -0.02em;
+
+  /* Display Mobile (Greeting headers) */
+  --font-display-mobile-size: 28px;
+  --font-display-mobile-lh: 36px;
+  --font-display-mobile-weight: 600;
+
+  /* Headline LG (Section headers) */
+  --font-headline-lg-size: 20px;
+  --font-headline-lg-lh: 28px;
+  --font-headline-lg-weight: 600;
+
+  /* Body MD (Standard body text) */
+  --font-body-md-size: 16px;
+  --font-body-md-lh: 24px;
+  --font-body-md-weight: 400;
+
+  /* Label SM (Captions, badges, metadata) */
+  --font-label-sm-size: 13px;
+  --font-label-sm-lh: 16px;
+  --font-label-sm-weight: 500;
+  --font-label-sm-ls: +0.05em;
+
+  /* ------------------------------------------------------------------------
+     3. SPACING SYSTEM (4px Base Unit Multiples)
+     ------------------------------------------------------------------------ */
+  --space-unit: 4px;
+  --space-xs: 4px;      /* #1 unit */
+  --space-sm: 8px;      /* #2 unit */
+  --space-md: 16px;     /* #4 unit - mobile margins */
+  --space-lg: 24px;     /* #6 unit - tablet margins */
+  --space-xl: 48px;     /* #12 unit - desktop margins */
+  --container-max-width: 1200px;
+
+  /* ------------------------------------------------------------------------
+     4. BORDER RADIUS SCALE
+     ------------------------------------------------------------------------ */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;    /* Standard Card Radius */
+  --radius-xxl: 24px;   /* Featured / Bento Card Radius */
+  --radius-full: 9999px;/* Buttons, Pills, Badges */
+
+  /* ------------------------------------------------------------------------
+     5. ELEVATION & SHADOWS
+     ------------------------------------------------------------------------ */
+  --shadow-sm: 0 1px 2px 0 rgba(19, 27, 46, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(19, 27, 46, 0.08), 0 2px 4px -1px rgba(19, 27, 46, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(19, 27, 46, 0.1), 0 4px 6px -2px rgba(19, 27, 46, 0.05);
+  --shadow-bento: 0 12px 32px -4px rgba(79, 70, 229, 0.08), 0 4px 12px 0 rgba(19, 27, 46, 0.03);
+
+  /* ------------------------------------------------------------------------
+     6. TRANSITIONS & ANIMATIONS
+     ------------------------------------------------------------------------ */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-spring: 350ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* ------------------------------------------------------------------------
+   DARK THEME OVERRIDES
+   ------------------------------------------------------------------------ */
+[data-theme="dark"] {
+  --color-primary: #818CF8;       /* Indigo-400 for dark mode contrast */
+  --color-primary-hover: #A5B4FC;
+  --color-primary-light: rgba(129, 140, 248, 0.15);
+  --color-primary-dim: #4F46E5;
+
+  --color-bg: #0F172A;            /* Slate-900 */
+  --color-surface: #1E293B;       /* Slate-800 */
+  --color-surface-elevated: #334155; /* Slate-700 */
+
+  --color-on-primary: #0F172A;
+  --color-on-surface: #F8FAFC;
+  --color-on-background: #F8FAFC;
+  --color-muted: #94A3B8;
+  --color-muted-light: #64748B;
+
+  --color-border: #334155;
+  --color-border-strong: #475569;
+
+  --glass-bg: rgba(30, 41, 59, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.1);
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  --shadow-bento: 0 12px 32px -4px rgba(0, 0, 0, 0.4);
+}
+
+/* CSS Resets & Base Typography Utility Classes */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background-color: var(--color-bg);
+  color: var(--color-on-background);
+  font-size: var(--font-body-md-size);
+  line-height: var(--font-body-md-lh);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+.text-display {
+  font-family: var(--font-family-display);
+  font-size: var(--font-display-size);
+  line-height: var(--font-display-lh);
+  font-weight: var(--font-display-weight);
+  letter-spacing: var(--font-display-ls);
+}
+
+.text-display-mobile {
+  font-family: var(--font-family-display);
+  font-size: var(--font-display-mobile-size);
+  line-height: var(--font-display-mobile-lh);
+  font-weight: var(--font-display-mobile-weight);
+}
+
+.text-headline-lg {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-headline-lg-size);
+  line-height: var(--font-headline-lg-lh);
+  font-weight: var(--font-headline-lg-weight);
+}
+
+.text-body-md {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-body-md-size);
+  line-height: var(--font-body-md-lh);
+  font-weight: var(--font-body-md-weight);
+}
+
+.text-label-sm {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-label-sm-size);
+  line-height: var(--font-label-sm-lh);
+  font-weight: var(--font-label-sm-weight);
+  letter-spacing: var(--font-label-sm-ls);
+}
+
+.text-muted {
+  color: var(--color-muted);
+}

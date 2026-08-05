@@ -1,0 +1,206 @@
+# Vysera Today: Modern Editorial
+
+## Product Overview
+
+**The Pitch:** A unified, premium daily dashboard that cuts through the noise. Vysera aggregates tasks, events, and memories into a calm, highly legible interface that grounds the user for the day ahead.
+
+**For:** Busy professionals and mindful productivity enthusiasts who value clarity, focus, and premium typography over cluttered, feature-heavy dashboards.
+
+**Device:** mobile
+
+**Design Direction:** Calm, premium, minimal. An editorial interpretation of Material 3 (Android-first and Flutter-friendly). Generous whitespace, stark contrast, and an absence of glassmorphism ensure absolute legibility and focus. 
+
+**Inspired by:** Notion, The New York Times App (for typographic hierarchy)
+
+---
+
+## Screens
+
+- **Today:** The primary dashboard aggregating daily tasks, schedule, and recent memories.
+- **Spaces:** Categorized folders for long-term projects and organized notes.
+- **Create (Modal):** A rapid-entry bottom sheet for capturing thoughts, tasks, or events.
+- **AI Assistant:** A dedicated conversational interface for querying schedule and summarizing notes.
+- **Settings:** App preferences, theme toggles, and account management.
+
+---
+
+## Key Flows
+
+**Daily Triage:** Reviewing the day's commitments and generating insights.
+
+1. User opens app -> sees **Today** screen with prioritized tasks and events.
+2. User scrolls past primary items -> clicks **AI Summary Widget**.
+3. Bottom sheet expands -> displays concise, bulleted briefing of the day's workload and potential conflicts.
+
+---
+
+<details>
+<summary>Design System</summary>
+
+## Color Palette
+
+- **Primary:** `#4F46E5` (Indigo) - Buttons, active navigation icons, strong highlights
+- **Background:** `#F8FAFC` (Slate) - Page background (cool, neutral off-white)
+- **Surface:** `#FFFFFF` - Cards, modals, bottom navigation
+- **Text:** `#0F172A` - Body text, primary headings
+- **Muted:** `#64748B` - Secondary text, borders, inactive states
+- **Accent:** `#4F46E5` (Indigo) - Highlights, success states, AI highlights
+
+*Note: For dark mode, invert background/surface to `#0F172A`/`#1E293B`, text to `#F8FAFC`, and primary to `#818CF8`.*
+
+## Typography
+
+Exclusive use of Inter, strictly styled to mimic editorial rigor through tracking and weight adjustments.
+
+- **Display:** Inter, 400, 32px, `-0.03em` tracking
+- **Headings:** Inter, 600, 20px, `-0.01em` tracking
+- **Body:** Inter, 400, 16px, `1.5` line-height
+- **Small text:** Inter, 500, 13px, uppercase, `0.05em` tracking
+- **Buttons:** Inter, 500, 15px, no tracking
+
+**Style notes:** Strict Material 3 geometry but with flat surfaces. `0px` elevation on standard cards, utilizing `1px` solid borders (`#E2E8F0`) instead of shadows. No glassmorphism. Rounded corners are standardized at `16px` for cards, `100px` for pills/buttons.
+
+## Design Tokens
+
+```css
+:root {
+  --color-primary: #4F46E5;
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text: #0F172A;
+  --color-muted: #64748B;
+  --color-accent: #4F46E5;
+  --font-primary: 'Inter', sans-serif;
+  --radius-card: 16px;
+  --radius-pill: 100px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}
+```
+
+</details>
+
+---
+
+<details>
+<summary>Screen Specifications</summary>
+
+### Today
+
+**Purpose:** Ground the user with a calm, immediately actionable view of their day.
+
+**Layout:** Vertical scroll. Top: Greeting & Context, Search. Middle: Overview Widgets, Tasks, Events. Bottom: Moments, AI Summary. Fixed Bottom Nav with Primary FAB.
+
+**Key Elements:**
+- **Greeting & Context:** Two lines, left-aligned. Line 1: `24px` text ("Good morning,"). Line 2: `32px` Display text ("Akmal"). Context Indicator below: `13px` muted text ("Today / All Spaces").
+- **Search Bar:** Pill-shaped (`100px` radius), `48px` height, `#FFFFFF` background, `1px` border, left-aligned search icon. Placeholder text: "Search everything...".
+- **Quick Overview Widgets:** 4 compact statistic cards in a grid (Tasks, Events, Notes, Moments). Content: Only a count and a simple icon per card.
+- **Today's Tasks & Events:** List format. Flat cards, left-aligned Indigo indicator (`4px` width).
+- **Recent Moments:** Horizontal scrolling gallery row. `120px` x `160px` cards with cropped imagery and `13px` captions.
+- **AI Summary (Secondary):** Small banner relocated to the bottom of the feed. Indigo background, `#FFFFFF` text, subtle sparkle icon.
+- **Bottom Nav & FAB:** Material 3 standard. `80px` height. Destinations: Today (active), Spaces, FAB, AI, Settings. The center '+' button is slightly larger and styled as the primary visual action (Indigo).
+
+**States:**
+- **Empty:** "Nothing scheduled today." `16px` muted text, centered.
+- **Loading:** Shimmer effect on cards, muted base, highlight.
+- **Error:** Subtle inline banner, dark text on light red background.
+
+**Components:**
+- **Task Row:** `56px` height, `#FFFFFF` surface, left-aligned checkbox, right-aligned time metadata.
+- **Navigation Bar:** `80px` height, fixed bottom, `24px` icons, `12px` labels.
+
+**Interactions:**
+- **Click FAB [+]:** Triggers haptic feedback, slides up **Create (Quick Capture)** modal offering options for Task, Note, Event, Moment, Voice (300ms ease-out).
+- **Click [Checkbox]:** Fills primary, strikes through text, fades out task (500ms).
+
+**Responsive:**
+- **Mobile:** Primary target (Android-first, Material 3 compliant). `24px` horizontal padding.
+- **Tablet:** Two-column masonry layout (Tasks left, Events right).
+- **Desktop:** N/A (Mobile focus).
+
+### Spaces
+
+**Purpose:** Navigate categorized folders and long-term notes.
+
+**Layout:** Standard list view, alphabetized.
+
+**Key Elements:**
+- **Header:** `20px` Heading, left-aligned ("Spaces").
+- **Space Items:** `72px` list items, large `40px` folder icon, subtitle with item count.
+- **Filter Pills:** Horizontal scroll, `32px` height, pills for "All", "Work", "Personal".
+
+**States:**
+- **Empty:** "Create your first space." with an outline button.
+
+**Components:**
+- **Space List Item:** `#FFFFFF` background, `1px` border bottom, chevron right icon.
+
+**Interactions:**
+- **Click [Space Item]:** Navigates to Space Detail (slide-in from right).
+
+### Create (Modal)
+
+**Purpose:** Rapid capture of new data without losing context.
+
+**Layout:** Bottom sheet taking up 60% of screen height.
+
+**Key Elements:**
+- **Drag Handle:** `4px` x `32px` pill, muted border color, top center.
+- **Input Area:** Auto-focus text area, `20px` text, no border.
+- **Action Bar:** Keyboard-attached toolbar with icons for Tag, Date, Location, Image.
+- **Submit Button:** Floating bottom right pill, Indigo background, `#FFFFFF` text.
+
+**States:**
+- **Loading:** Submit button changes to spinning loader.
+
+**Interactions:**
+- **Drag Down:** Dismisses modal.
+
+### AI Assistant
+
+**Purpose:** Conversational interface for querying data.
+
+**Layout:** Chat interface. Top header, middle scrollable chat history, bottom input anchored above Nav bar.
+
+**Key Elements:**
+- **AI Messages:** Left-aligned bubbles, `#FFFFFF` surface, `16px` text.
+- **User Messages:** Right-aligned bubbles, `#F8FAFC` surface, `16px` text.
+- **Suggestions:** Horizontal scrollable pills above input ("Summarize my day", "Find notes on Project X").
+
+**States:**
+- **Loading:** Typing indicator (3 pulsing dots) inside AI bubble.
+
+**Interactions:**
+- **Click [Suggestion]:** Instantly populates input and submits.
+
+### Settings
+
+**Purpose:** App configuration.
+
+**Layout:** Grouped list layout.
+
+**Key Elements:**
+- **Profile Block:** Top area, `64px` avatar, Name, Email.
+- **Settings Groups:** "Account", "Appearance", "Data".
+- **Toggles:** Material 3 switches, Indigo track when active.
+
+</details>
+
+---
+
+<details>
+<summary>Build Guide</summary>
+
+**Stack:** HTML + Tailwind CSS v3 (Structured for easy mapping to Flutter/Android widgets following Android-first Material 3 standards)
+
+**Build Order:**
+1. **Design System & Layout:** Configure Tailwind `tailwind.config.js` with exact hex colors, Inter font, and spacing tokens to establish the base environment.
+2. **Bottom Navigation & App Shell:** Build the fixed `80px` navigation bar (M3 specs) with the prominent central FAB to lock in the viewport constraints.
+3. **Today Screen - Structure:** Scaffold the vertical scroll view, applying the `24px` horizontal padding.
+4. **Today Screen - Components:** Build cards (Widgets, Tasks, Events) prioritizing the `1px` borders and zero elevation requirements.
+5. **Create Modal:** Implement the bottom sheet behavior and keyboard-attached action bar to ensure rapid-entry flow works flawlessly.
+
+</details>

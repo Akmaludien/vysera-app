@@ -1,0 +1,60 @@
+/* ==========================================================================
+   VYSERA SETTINGS UI v1.0
+   ========================================================================== */
+
+.vys-settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  max-width: 800px;
+}
+
+.vys-settings-section {
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xxl);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.vys-settings-section__title {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-headline-lg-size);
+  font-weight: 600;
+  color: var(--color-on-surface);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vys-settings-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.vys-settings-row:last-child {
+  border-bottom: none;
+}
+
+.vys-settings-row__label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vys-settings-row__title {
+  font-size: var(--font-body-md-size);
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.vys-settings-row__desc {
+  font-size: var(--font-label-sm-size);
+  color: var(--color-muted);
+}

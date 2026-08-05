@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Q4 Planning - Activity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-variant": "#dae2fd",
+                      "on-primary-container": "#dad7ff",
+                      "inverse-surface": "#283044",
+                      "on-surface": "#131b2e",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-container": "#a44100",
+                      "tertiary-fixed": "#ffdbcc",
+                      "surface-tint": "#4d44e3",
+                      "on-error-container": "#93000a",
+                      "on-secondary-container": "#54647a",
+                      "surface-bright": "#faf8ff",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "primary-fixed": "#e2dfff",
+                      "on-background": "#131b2e",
+                      "error": "#ba1a1a",
+                      "surface-container-high": "#e2e7ff",
+                      "primary-container": "#4f46e5",
+                      "on-tertiary-fixed": "#351000",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#eef0ff",
+                      "on-primary-fixed": "#0f0069",
+                      "primary": "#3525cd",
+                      "surface-container": "#eaedff",
+                      "border": "#E2E8F0",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#d2d9f4",
+                      "muted-text": "#64748B",
+                      "secondary-fixed": "#d3e4fe",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "on-secondary-fixed": "#0b1c30",
+                      "on-primary": "#ffffff",
+                      "inverse-primary": "#c3c0ff",
+                      "on-surface-variant": "#464555",
+                      "secondary-container": "#d0e1fb",
+                      "outline": "#777587",
+                      "tertiary": "#7e3000",
+                      "surface-container-highest": "#dae2fd",
+                      "secondary": "#505f76",
+                      "surface-container-low": "#f2f3ff",
+                      "surface": "#faf8ff",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "outline-variant": "#c7c4d8",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-tertiary": "#ffffff",
+                      "background": "#faf8ff",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-fixed-variant": "#7b2f00"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "margin-tablet": "24px",
+                      "gutter": "16px",
+                      "unit": "4px",
+                      "margin-mobile": "16px",
+                      "container-max-width": "1200px"
+              },
+              "fontFamily": {
+                      "display-mobile": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface min-h-screen flex flex-col pb-[80px]">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky bg-surface border-b border-border z-40 hidden md:flex">
+<div class="flex justify-between items-center h-16 px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-surface-container-low transition-colors text-primary active:opacity-80">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<h1 class="font-headline-lg text-headline-lg font-bold tracking-tight text-on-surface">Vysera</h1>
+</div>
+<div>
+<img alt="User profile photo" class="w-8 h-8 rounded-full object-cover border border-border" data-alt="A small, circular avatar portrait of a professional individual in a minimalist, well-lit studio setting. The lighting is soft and neutral, enhancing a clean, modern aesthetic suitable for a high-end application interface. The background is completely plain white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy2H6GsoPjqPtbF8lFY2e0xPh7L8euk_1QKpgTupg6NogjHKIBDtibRIBf0MhpCL55MYZzM76mxnIgythT9YUQxAntQj14hdL-l5jUi_M3G8FE9vYesDDq9WwET2aDoTAslLwW2lVQBKHAQzuZE87jJYTktrC578azb3ZzyN4K1bloIb1HMN6QT5srw-7QLirLKxzgc2mcX9i5Vy7Ew2aJoQE-P2OWG7ivHrgnhgOFDJO90rg1VUwmOg"/>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12 space-y-8">
+<!-- Header Section -->
+<section class="space-y-4">
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-surface-container-low transition-colors md:hidden text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div>
+<h2 class="font-display-mobile text-display-mobile md:font-display md:text-display font-bold text-on-surface">Q4 Planning</h2>
+<p class="font-body-md text-body-md text-muted-text mt-1">Work Space • Last updated 2 hours ago</p>
+</div>
+</div>
+<!-- Tab Navigation -->
+<div class="border-b border-border overflow-x-auto hide-scrollbar">
+<nav class="flex gap-8 px-2 min-w-max">
+<a class="pb-3 font-body-md text-body-md font-medium text-muted-text hover:text-on-surface transition-colors" href="#">Overview</a>
+<a class="pb-3 font-body-md text-body-md font-medium text-muted-text hover:text-on-surface transition-colors" href="#">Notes</a>
+<a class="pb-3 font-body-md text-body-md font-medium text-muted-text hover:text-on-surface transition-colors" href="#">Tasks</a>
+<a class="pb-3 font-body-md text-body-md font-medium text-muted-text hover:text-on-surface transition-colors" href="#">Files</a>
+<a class="pb-3 font-body-md text-body-md font-medium text-muted-text hover:text-on-surface transition-colors" href="#">AI</a>
+<a class="pb-3 font-body-md text-body-md font-medium text-primary border-b-2 border-primary" href="#">Activity</a>
+</nav>
+</div>
+</section>
+<!-- Search and Filters -->
+<section class="space-y-4">
+<div class="relative w-full md:max-w-md">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-muted-text">search</span>
+<input class="w-full pl-12 pr-4 py-3 rounded-xl border border-border bg-surface-container-lowest focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all font-body-md text-body-md placeholder:text-muted-text" placeholder="Search activities with AI..." type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-primary">auto_awesome</span>
+</div>
+<div class="flex gap-2 overflow-x-auto hide-scrollbar pb-2">
+<button class="px-4 py-1.5 rounded-full bg-primary-container/10 text-primary border border-primary/20 font-label-sm text-label-sm uppercase tracking-wide whitespace-nowrap">All</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant border border-border hover:bg-surface-container-low transition-colors font-label-sm text-label-sm uppercase tracking-wide whitespace-nowrap">AI</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant border border-border hover:bg-surface-container-low transition-colors font-label-sm text-label-sm uppercase tracking-wide whitespace-nowrap">Team</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant border border-border hover:bg-surface-container-low transition-colors font-label-sm text-label-sm uppercase tracking-wide whitespace-nowrap">Files</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant border border-border hover:bg-surface-container-low transition-colors font-label-sm text-label-sm uppercase tracking-wide whitespace-nowrap">Tasks</button>
+</div>
+</section>
+<!-- Timeline / Activity List -->
+<section class="space-y-4">
+<!-- Activity 1 -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 hover:bg-surface-container-low/50 transition-colors cursor-pointer">
+<div class="flex gap-4 items-start">
+<img alt="Sarah avatar" class="w-10 h-10 rounded-full object-cover shrink-0" data-alt="A small circular profile picture of a woman named Sarah, smiling professionally. She is in a bright, modern office environment. The image is cropped tightly to her face, suitable for an avatar in a minimalist web application interface. Lighting is even and flattering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB9por1xt2_dOuQjyqxEhxnL3T36Is-9GjeWH5OG-5VkJ1XCOBkodAxlUshbPlxpVPEHL20J2QgEhU-8eRkeFQLMnB6oneWSomEj35__bV0834YaVQOVKVXTBPrWPOmdDNLbCC8vnhJViJQWClGvJrr3vdAR7ZutWrVA6rQ1IULFhUYzkgUnfH2BtjrR5xacnjPHuuiwndqQtKJttCdbc-8t0rThqATZMjpzqVXFYxDhN7mvCS3cD_pg"/>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Sarah updated Product Strategy</h3>
+<span class="font-label-sm text-label-sm text-muted-text whitespace-nowrap">2 min ago</span>
+</div>
+<p class="font-body-md text-body-md text-muted-text mt-1">Edited roadmap milestone for November launch.</p>
+<div class="mt-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider border border-border">Strategy</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Activity 2 -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 hover:bg-surface-container-low/50 transition-colors cursor-pointer relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary"></div>
+<div class="flex gap-4 items-start">
+<div class="w-10 h-10 rounded-full bg-primary-container/10 flex items-center justify-center shrink-0 border border-primary/20">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">AI generated Sprint Summary</h3>
+<span class="font-label-sm text-label-sm text-muted-text whitespace-nowrap">18 min ago</span>
+</div>
+<p class="font-body-md text-body-md text-muted-text mt-1">Executive summary created from 24 notes.</p>
+<div class="mt-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-primary-container/10 text-primary font-label-sm text-[11px] uppercase tracking-wider border border-primary/20">AI</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Activity 3 -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 hover:bg-surface-container-low/50 transition-colors cursor-pointer">
+<div class="flex gap-4 items-start">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0 border border-border">
+<span class="material-symbols-outlined text-on-surface-variant">folder</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Marketing uploaded Campaign Assets</h3>
+<span class="font-label-sm text-label-sm text-muted-text whitespace-nowrap">42 min ago</span>
+</div>
+<p class="font-body-md text-body-md text-muted-text mt-1">8 new media files added.</p>
+<div class="mt-3 flex gap-2 flex-wrap">
+<div class="w-12 h-12 rounded border border-border bg-surface-container-low bg-cover bg-center" data-alt="A tiny thumbnail image representing a marketing asset, specifically a vibrant social media graphic featuring abstract geometric shapes in bright primary colors, set against a clean white background, conveying a sense of energy and modern design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB-tPuEZvrtlSSzuY8Tyz0SSHEtNvGqu9RSXQbzolwif0WnPCpUekBTU5Ajkkoin251cnp4c8vU3S-N7f9de7_BiW-Hj31HIRfYq877Ll77YhvVI0moVYPm4uDqXQ62kVHEOV6SHtelalx1fqgBTMLg50-7ArJeuJ2fAWvWYZR5VC8Zsv19E4ZgZFAhK8VIH8M7ve_q-HBvy6xQosYvE-9kn16AL4nrIZcl9IMeTi-CckS5E-0f5X9ywA')"></div>
+<div class="w-12 h-12 rounded border border-border bg-surface-container-low bg-cover bg-center" data-alt="A tiny thumbnail image representing a marketing asset, specifically a professional product photograph of a sleek, modern smartphone resting on a minimalist concrete surface, illuminated by dramatic side lighting to emphasize texture and form." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXL4n4HRdjvI1mhOTmJiy6_WAjIqZvcBAITcGbwDs8Ack8Ic8pJPrHznrd9qvrVsjblX2ufzc4MijihI9O-BfN4S5MVKGDEeSFTvD-1kWdAnmyqgWI74hM9DvO2h6vdGYJrl2U1JqIG22dJSu665jGq547om-ogxR4hXpiPsUa0IEwvF-8U6L4mU5S6w9fNWvJzxnu-saymHnQJe5d5GJ4t4o6cjImxIJOPKZZK0K033S9fDanRrRK2A')"></div>
+</div>
+<div class="mt-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider border border-border">Files</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Activity 4 -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 hover:bg-surface-container-low/50 transition-colors cursor-pointer">
+<div class="flex gap-4 items-start">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0 border border-border">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">John completed Review Analytics</h3>
+<span class="font-label-sm text-label-sm text-muted-text whitespace-nowrap">Today 10:15 AM</span>
+</div>
+<p class="font-body-md text-body-md text-muted-text mt-1">Task marked as completed.</p>
+<div class="mt-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider border border-border">Tasks</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Activity 5 -->
+<div class="bg-surface-container-lowest border border-border rounded-[16px] p-5 hover:bg-surface-container-low/50 transition-colors cursor-pointer">
+<div class="flex gap-4 items-start">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center shrink-0 border border-border">
+<span class="material-symbols-outlined text-tertiary">present_to_all</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start gap-2">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">Investor Presentation uploaded</h3>
+<span class="font-label-sm text-label-sm text-muted-text whitespace-nowrap">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-primary mt-1 font-medium">Presentation_v7.pptx</p>
+<div class="mt-3">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[11px] uppercase tracking-wider border border-border">Files</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Widget: Insights -->
+<section class="mt-8">
+<div class="bg-surface-container-low border border-border rounded-[16px] p-6 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none"></div>
+<h3 class="font-headline-lg text-headline-lg font-semibold text-on-surface mb-4">Workspace Activity Insight</h3>
+<div class="grid grid-cols-4 gap-4 mb-6">
+<div class="bg-surface-container-lowest p-3 rounded-lg border border-border text-center">
+<span class="block text-2xl font-semibold text-on-surface">37</span>
+<span class="font-label-sm text-label-sm text-muted-text">Activities</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg border border-border text-center">
+<span class="block text-2xl font-semibold text-on-surface">14</span>
+<span class="font-label-sm text-label-sm text-muted-text">Tasks</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg border border-border text-center">
+<span class="block text-2xl font-semibold text-on-surface">8</span>
+<span class="font-label-sm text-label-sm text-muted-text">Notes</span>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg border border-border text-center">
+<span class="block text-2xl font-semibold text-on-surface">5</span>
+<span class="font-label-sm text-label-sm text-muted-text">Files</span>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-surface-container-lowest p-4 rounded-xl border border-primary/20 mb-4">
+<span class="material-symbols-outlined text-primary mt-0.5">auto_awesome</span>
+<p class="font-body-md text-body-md text-on-surface">AI detected higher engineering activity compared to marketing this week.</p>
+</div>
+<button class="w-full md:w-auto px-6 py-3 bg-primary text-on-primary rounded-full font-body-md font-medium hover:bg-primary/90 transition-colors active:scale-95 shadow-sm">
+                    Generate Weekly Timeline
+                </button>
+</div>
+</section>
+<!-- Spacer for FAB & Bottom Nav -->
+<div class="h-16 md:hidden"></div>
+</main>
+<!-- FAB -->
+<button class="fixed md:hidden bottom-24 right-6 w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center hover:bg-primary/90 active:scale-95 transition-all z-40 border border-primary/20">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- Bottom Nav Bar (Mobile) -->
+<nav class="fixed bottom-0 w-full h-[80px] z-50 bg-surface border-t border-border md:hidden">
+<div class="flex justify-around items-center px-4 max-w-container-max-width mx-auto h-full">
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text hover:text-primary transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">today</span>
+<span class="font-label-sm text-label-sm">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 bg-secondary-container text-on-secondary-container rounded-xl px-3 py-1 active:scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard_customize</span>
+<span class="font-label-sm text-label-sm font-semibold">Spaces</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text hover:text-primary transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">Capture</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text hover:text-primary transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">auto_graph</span>
+<span class="font-label-sm text-label-sm">Growth</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text hover:text-primary transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</a>
+</div>
+</nav>
+</body></html>

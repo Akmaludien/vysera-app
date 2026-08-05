@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Vysera - Today</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-dim": "#d2d9f4",
+                        "secondary-fixed": "#d3e4fe",
+                        "surface-variant": "#dae2fd",
+                        "on-surface": "#131b2e",
+                        "background": "#faf8ff",
+                        "tertiary": "#7e3000",
+                        "surface-container-low": "#f2f3ff",
+                        "surface-bright": "#faf8ff",
+                        "on-background": "#131b2e",
+                        "tertiary-container": "#a44100",
+                        "surface-container-highest": "#dae2fd",
+                        "surface-tint": "#4d44e3",
+                        "surface-container-high": "#e2e7ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#0b1c30",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eaedff",
+                        "on-tertiary-container": "#ffd2be",
+                        "inverse-on-surface": "#eef0ff",
+                        "primary": "#3525cd",
+                        "surface": "#faf8ff",
+                        "muted-text": "#64748B",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "on-tertiary-fixed": "#351000",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-surface-variant": "#464555",
+                        "border": "#E2E8F0",
+                        "inverse-surface": "#283044",
+                        "secondary": "#505f76",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "on-primary-fixed": "#0f0069",
+                        "outline-variant": "#c7c4d8",
+                        "primary-container": "#4f46e5",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-primary-container": "#dad7ff",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#e2dfff",
+                        "outline": "#777587",
+                        "on-secondary-container": "#54647a",
+                        "inverse-primary": "#c3c0ff",
+                        "secondary-container": "#d0e1fb",
+                        "primary-fixed-dim": "#c3c0ff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "margin-desktop": "48px",
+                        "container-max-width": "1200px",
+                        "gutter": "16px",
+                        "unit": "4px",
+                        "margin-tablet": "24px",
+                        "margin-mobile": "16px",
+                        "safe": "env(safe-area-inset-bottom)"
+                    },
+                    fontFamily: {
+                        "label-sm": ["Inter"],
+                        "display": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    fontSize: {
+                        "label-sm": ["13px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "500" }],
+                        "display": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "400" }],
+                        "display-mobile": ["28px", { lineHeight: "36px", fontWeight: "400" }],
+                        "headline-lg": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { -webkit-tap-highlight-color: transparent; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-[100px] md:pb-0">
+<!-- Top Navigation Container (Web) -->
+<header class="hidden md:flex items-center justify-between px-margin-desktop py-4 w-full bg-background border-b border-border fixed top-0 z-50 h-[72px]">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist portrait photo of a professional in a modern, light-filled office space. Subtle indigo background accents. Shot with a 50mm lens, natural daylight. High resolution, editorial style, calm mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtmBvpTH1LNphDs7bx8HV6aNNq-2wGSuZSsm3PdNA0hksi-L4p4AiAe8fpRQznYSjdqXigcCuZB6ik-FWiUrS707bXQPQl_uTXWAVEngXBTPtTQcCKJcuroBFlQ4aGpgpKg8j9KVH-n3znNSuTnGcmsx0Xxt59uEDrp8l7mZu4R1CAfNcr24S_tKoMwVWID8BSx9HwPlL0FNQ6lqEs8FuJYZKXszo6rlGm1s7bngEDPPbqIT7oul-OUg"/>
+</div>
+<h1 class="font-headline-lg text-headline-lg font-bold text-primary tracking-tight">Today</h1>
+</div>
+<div class="flex items-center gap-8">
+<nav class="flex gap-6">
+<a class="font-label-sm text-label-sm text-primary flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined group-hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span>Today</span>
+</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined group-hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2">grid_view</span>
+<span>Spaces</span>
+</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined group-hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2">auto_awesome</span>
+<span>AI</span>
+</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined group-hover:bg-surface-container-low transition-colors duration-200 rounded-lg p-2">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<button class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="w-full max-w-container-max-width mx-auto md:px-margin-desktop pt-12 md:pt-[104px] pb-12 flex flex-col md:gap-12 px-8 gap-12"><!-- Header Section -->
+<section class="flex flex-col gap-4">
+<div>
+<p class="text-[24px] leading-8 text-on-surface-variant">Good morning,</p>
+<h1 class="text-[48px] leading-[56px] font-bold text-on-surface mt-2">Akmal</h1>
+</div>
+<div class="flex">
+<span class="bg-surface-container px-3 py-1 rounded-full text-[11px] font-medium uppercase tracking-wider text-on-surface-variant">Today / All Spaces</span>
+</div>
+</section>
+<!-- Search Bar -->
+<section class="mt-4">
+<div class="relative w-full h-14 rounded-full border border-border bg-surface flex items-center px-4 focus-within:border-primary focus-within:border-2 transition-all">
+<span class="material-symbols-outlined text-outline mr-3">search</span>
+<input class="w-full h-full bg-transparent border-none focus:ring-0 font-body-md text-on-surface placeholder:text-outline outline-none" placeholder="Search everything..." type="text"/>
+</div>
+</section>
+<!-- Quick Overview Widgets -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-4">
+<div class="bg-surface border border-border rounded-xl p-5 flex flex-col gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</div>
+<div>
+<p class="text-[32px] font-bold text-on-surface leading-none">12</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Tasks</p>
+</div>
+</div>
+<div class="bg-surface border border-border rounded-xl p-5 flex flex-col gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">event</span>
+</div>
+<div>
+<p class="text-[32px] font-bold text-on-surface leading-none">3</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Events</p>
+</div>
+</div>
+<div class="bg-surface border border-border rounded-xl p-5 flex flex-col gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">description</span>
+</div>
+<div>
+<p class="text-[32px] font-bold text-on-surface leading-none">8</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Notes</p>
+</div>
+</div>
+<div class="bg-surface border border-border rounded-xl p-5 flex flex-col gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+</div>
+<div>
+<p class="text-[32px] font-bold text-on-surface leading-none">5</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Moments</p>
+</div>
+</div>
+</section>
+<!-- Today's Tasks -->
+<section class="flex flex-col gap-6 mt-4">
+<h2 class="font-headline-lg text-on-surface">Today's Tasks</h2>
+<div class="flex flex-col gap-4">
+<div class="bg-surface border border-border rounded-xl p-5 flex items-start gap-4 relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<button class="w-6 h-6 rounded-full border border-outline flex-shrink-0 mt-0.5 flex items-center justify-center hover:bg-surface-container-low"></button>
+<div class="flex flex-col flex-grow">
+<p class="font-body-md text-on-surface font-medium">Finalize Q3 Marketing Report</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Due 2:00 PM • Work Space</p>
+</div>
+</div>
+<div class="bg-surface border border-border rounded-xl p-5 flex items-start gap-4 relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<button class="w-6 h-6 rounded-full border border-outline flex-shrink-0 mt-0.5 flex items-center justify-center hover:bg-surface-container-low"></button>
+<div class="flex flex-col flex-grow">
+<p class="font-body-md text-on-surface font-medium">Call Plumber for kitchen sink</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Personal Space</p>
+</div>
+</div>
+<div class="bg-surface border border-border rounded-xl p-5 flex items-start gap-4 relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<button class="w-6 h-6 rounded-full border border-outline flex-shrink-0 mt-0.5 flex items-center justify-center hover:bg-surface-container-low"></button>
+<div class="flex flex-col flex-grow">
+<p class="font-body-md text-on-surface font-medium">Read 2 chapters of new book</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Growth Space</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Events -->
+<section class="flex flex-col gap-6 mt-4">
+<h2 class="font-headline-lg text-on-surface">Upcoming Events</h2>
+<div class="flex flex-col gap-4">
+<div class="bg-surface border border-border rounded-xl p-5 flex gap-6">
+<div class="flex flex-col items-center justify-center min-w-[60px] text-primary">
+<span class="text-[24px] font-bold">10</span>
+<span class="text-[11px] font-medium uppercase tracking-wider">AM</span>
+</div>
+<div class="w-px bg-border h-auto"></div>
+<div class="flex flex-col justify-center">
+<p class="font-body-md text-on-surface font-medium">Sync with Design Team</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Google Meet</p>
+</div>
+</div>
+<div class="bg-surface border border-border rounded-xl p-5 flex gap-6">
+<div class="flex flex-col items-center justify-center min-w-[60px] text-primary">
+<span class="text-[24px] font-bold">02</span>
+<span class="text-[11px] font-medium uppercase tracking-wider">PM</span>
+</div>
+<div class="w-px bg-border h-auto"></div>
+<div class="flex flex-col justify-center">
+<p class="font-body-md text-on-surface font-medium">Dentist Appointment</p>
+<p class="text-label-sm text-on-surface-variant mt-1">Downtown Clinic</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Moments -->
+<section class="flex flex-col gap-6 mt-4">
+<div class="flex justify-between items-center">
+<h2 class="font-headline-lg text-on-surface">Recent Moments</h2>
+<button class="text-label-sm text-primary hover:underline">View All</button>
+</div>
+<div class="flex gap-6 overflow-x-auto hide-scrollbar pb-2 -mx-8 px-8 md:mx-0 md:px-0">
+<div class="flex flex-col gap-3 min-w-[140px]">
+<div class="w-[140px] h-[180px] rounded-xl overflow-hidden border border-border bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Workspace setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvm9UfyTDT4ATnrGpA2DJ7tNZ6DNYlKfngPGssNPFU4kQWzGVohu0slFx7fne_UF1SaHUO_ysNy_ndklL3oxME2cB9j5STzUtRNV_goulDqHdFzmq5H6cTm_lbCesOfFWpAC63DQNF1IDd_F-BVs3p5iXwEHiO5kJFxCheq3vgGmDbCp0TKVbtS1VXRrFnONPO0GqppZwV-CX_NFgTNwvP1Qe73B_mNvv8LhYZOYuZ3D2efId7d0Jebw"/>
+</div>
+<p class="text-label-sm text-on-surface-variant truncate font-medium">Workspace setup</p>
+</div>
+<div class="flex flex-col gap-3 min-w-[140px]">
+<div class="w-[140px] h-[180px] rounded-xl overflow-hidden border border-border bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Morning coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkI6OwMDRqR8QaHKRmi7sl5P9cnrkeWsNcAdx6rj0cKssJmUVcEs-f9zOmCiw1jaBL_U0qWKIpoIvX9gVrQ7jqEfHHPXz60trV_7zMqNcVoeRuU7Mp50VbV1RwX452pw8HRGYCdPjcL_5yDJo6TtacAtuKLM-GXYE4d-jhEjAljqPe4jf8ysv-VkbV2y9r1VRnN5Vlkaq_miYjE4Hy_oDPp06pyTRthlHAefJ0bxRs8VQwuX0_WwUeew"/>
+</div>
+<p class="text-label-sm text-on-surface-variant truncate font-medium">Morning coffee</p>
+</div>
+<div class="flex flex-col gap-3 min-w-[140px]">
+<div class="w-[140px] h-[180px] rounded-xl overflow-hidden border border-border bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="City walk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBh3EgKGQttcN3TIe-JGyOdBLV95UgIX4vUps00IgTaYNt14X6wD3sFBzUO_vRL3q2NoUQLeIxeSmhp7R5uFvKHdXhiCXODLMPMP3x4AlsM-_07Gl23QOtWPlAGlz9xrENXwaVQsiy9N9oaae7EQWCQ1hTbY8gS7nwbY6-g22Ts21OrvEhRiNw9_XxsEt_eqc59cB5OO61XFwvxB6z4ZaCUqZ0FgKPlBenNe7GJD6P4mEtmR0cPM5O4rw"/>
+</div>
+<p class="text-label-sm text-on-surface-variant truncate font-medium">City walk</p>
+</div>
+</div>
+</section>
+<!-- AI Summary -->
+<section class="mt-8">
+<div class="bg-surface rounded-xl p-6 flex items-start gap-4 border border-primary">
+<span class="material-symbols-outlined text-primary flex-shrink-0 mt-0.5">auto_awesome</span>
+<p class="font-body-md text-on-surface text-sm leading-relaxed">
+            You have a light schedule today. 10:00 AM Sync with Design Team is your first meeting. You might have time to tackle the "Read 2 chapters" task this afternoon.
+        </p>
+</div>
+</section></main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-margin-mobile pb-safe bg-surface-container-lowest border-t border-border h-[80px]">
+<button class="flex flex-col items-center justify-center bg-secondary-container dark:bg-primary-container text-on-secondary-container dark:text-on-primary-container rounded-xl px-4 py-1 Active: scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="font-label-sm text-label-sm mt-1">Today</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-sm text-label-sm mt-1">Spaces</span>
+</button>
+<div class="relative -top-5">
+<button class="w-14 h-14 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-sm border-4 border-surface-container-lowest hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-sm text-label-sm mt-1">AI</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-4 py-1 hover:bg-surface-container dark:hover:bg-surface-container-high">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm mt-1">Settings</span>
+</button>
+</nav>
+</body></html>

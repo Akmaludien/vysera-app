@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Workspace AI - Q4 Planning</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#d0e1fb",
+                        "surface-bright": "#faf8ff",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#4f46e5",
+                        "tertiary-container": "#a44100",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#dad7ff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eaedff",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-fixed": "#e2dfff",
+                        "inverse-surface": "#283044",
+                        "on-background": "#131b2e",
+                        "muted-text": "#64748B",
+                        "outline": "#777587",
+                        "inverse-primary": "#c3c0ff",
+                        "border": "#E2E8F0",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#4d44e3",
+                        "surface-dim": "#d2d9f4",
+                        "on-secondary-container": "#54647a",
+                        "on-tertiary-fixed": "#351000",
+                        "tertiary": "#7e3000",
+                        "secondary": "#505f76",
+                        "on-surface-variant": "#464555",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-variant": "#dae2fd",
+                        "on-tertiary-container": "#ffd2be",
+                        "surface-container-high": "#e2e7ff",
+                        "on-surface": "#131b2e",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "secondary-fixed": "#d3e4fe",
+                        "surface-container-low": "#f2f3ff",
+                        "surface": "#faf8ff",
+                        "background": "#faf8ff",
+                        "outline-variant": "#c7c4d8",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "on-primary-fixed": "#0f0069",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-container-highest": "#dae2fd",
+                        "on-secondary-fixed": "#0b1c30",
+                        "primary": "#3525cd",
+                        "inverse-on-surface": "#eef0ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "margin-tablet": "24px",
+                        "container-max-width": "1200px",
+                        "unit": "4px",
+                        "margin-desktop": "48px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "display": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-[200px]">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface border-b border-border dark:border-outline-variant w-full sticky top-0 z-40">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full">
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:opacity-70 transition-opacity p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-semibold text-on-surface dark:text-inverse-on-surface md:font-headline-lg md:text-headline-lg">
+                Q4 Planning
+            </h1>
+<button class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:opacity-70 transition-opacity p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+<!-- Local Tab Navigation -->
+<div class="w-full overflow-x-auto hide-scrollbar px-margin-mobile md:px-margin-desktop md:max-w-container-max-width md:mx-auto">
+<div class="flex gap-6 min-w-max border-b border-border">
+<button class="pb-3 text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors">Overview</button>
+<button class="pb-3 text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors">Notes</button>
+<button class="pb-3 text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors">Tasks</button>
+<button class="pb-3 text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors">Files</button>
+<button class="pb-3 text-primary font-label-sm text-label-sm border-b-2 border-primary relative z-10">AI</button>
+<button class="pb-3 text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors">Activity</button>
+</div>
+</div>
+</header>
+<main class="px-margin-mobile md:px-margin-desktop md:max-w-container-max-width mx-auto mt-8 flex flex-col gap-[48px]">
+<!-- Workspace AI Status Card -->
+<section class="bg-surface-container-low border border-border rounded-xl p-6 md:p-8 flex flex-col md:flex-row gap-6 justify-between items-start md:items-center relative overflow-hidden">
+<!-- Subtle Background Element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container opacity-5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4 pointer-events-none"></div>
+<div class="flex flex-col gap-4 relative z-10">
+<div class="flex items-center gap-3">
+<div class="bg-primary-container text-on-primary-container p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm" data-icon="memory">memory</span>
+</div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Memory Active</span>
+</div>
+<h2 class="font-display-mobile text-display-mobile md:font-display md:text-display text-on-surface">Context: Q4 Planning Workspace</h2>
+<div class="flex flex-wrap gap-x-6 gap-y-2 text-on-surface-variant font-body-md text-body-md">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">description</span> 146 Notes</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">check_circle</span> 28 Tasks</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">folder</span> 19 Files</span>
+</div>
+<div class="flex items-center gap-4 mt-2">
+<span class="font-label-sm text-label-sm text-outline">Last indexed 2 hours ago</span>
+<span class="w-1 h-1 rounded-full bg-border"></span>
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span> Confidence: 98%
+                    </span>
+</div>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm rounded-full px-8 py-4 hover:bg-surface-tint active:scale-95 transition-all w-full md:w-auto flex-shrink-0 relative z-10">
+                Ask Vysera
+            </button>
+</section>
+<!-- Suggested AI Actions -->
+<section class="flex flex-col gap-6">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">Suggested Actions</h3>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<!-- Action Card 1 -->
+<button class="bg-surface border border-border rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:bg-surface-container-low transition-colors group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="summarize">summarize</span>
+<span class="font-body-md text-body-md text-on-surface leading-snug">Summarize Workspace</span>
+</button>
+<!-- Action Card 2 -->
+<button class="bg-surface border border-border rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:bg-surface-container-low transition-colors group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="warning">warning</span>
+<span class="font-body-md text-body-md text-on-surface leading-snug">Find Risks</span>
+</button>
+<!-- Action Card 3 -->
+<button class="bg-surface border border-border rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:bg-surface-container-low transition-colors group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="format_list_bulleted">format_list_bulleted</span>
+<span class="font-body-md text-body-md text-on-surface leading-snug">Create Action Items</span>
+</button>
+<!-- Action Card 4 -->
+<button class="bg-surface border border-border rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:bg-surface-container-low transition-colors group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="assessment">assessment</span>
+<span class="font-body-md text-body-md text-on-surface leading-snug">Generate Weekly Report</span>
+</button>
+<!-- Action Card 5 -->
+<button class="bg-surface border border-border rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:bg-surface-container-low transition-colors group hidden md:flex">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="groups">groups</span>
+<span class="font-body-md text-body-md text-on-surface leading-snug">Prepare Meeting Brief</span>
+</button>
+<!-- Action Card 6 -->
+<button class="bg-surface border border-border rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:bg-surface-container-low transition-colors group hidden md:flex">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" data-icon="event">event</span>
+<span class="font-body-md text-body-md text-on-surface leading-snug">Review Deadlines</span>
+</button>
+</div>
+</section>
+<!-- Conversation History -->
+<section class="flex flex-col gap-8">
+<!-- User Message -->
+<div class="flex justify-end">
+<div class="bg-surface-container text-on-surface px-6 py-4 rounded-2xl rounded-tr-sm max-w-[85%] border border-border">
+<p class="font-body-md text-body-md">Summarize everything blocking the Q4 launch.</p>
+</div>
+</div>
+<!-- AI Response -->
+<div class="flex justify-start">
+<div class="flex gap-4 max-w-[95%] md:max-w-[85%]">
+<!-- AI Avatar -->
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-on-primary-container text-[18px]" data-icon="smart_toy">smart_toy</span>
+</div>
+<!-- Response Content -->
+<div class="flex flex-col gap-6 w-full">
+<!-- Header -->
+<div>
+<h4 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-2">Executive Summary</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Based on the latest notes and active tasks, the Q4 launch is currently at risk due to critical delays in the marketing pipeline, despite engineering being ahead of schedule.</p>
+</div>
+<!-- Action Items -->
+<div class="bg-surface border border-border rounded-xl p-5">
+<h5 class="font-label-sm text-label-sm uppercase tracking-wide text-outline mb-4">Action Items</h5>
+<div class="flex flex-col gap-3">
+<label class="flex items-start gap-3 cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline text-primary focus:ring-primary focus:ring-offset-0 bg-transparent cursor-pointer" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Approve revised copy for landing page hero section</span>
+</label>
+<div class="w-full h-px bg-border my-1"></div>
+<label class="flex items-start gap-3 cursor-pointer group">
+<input class="mt-1 w-5 h-5 rounded border-outline text-primary focus:ring-primary focus:ring-offset-0 bg-transparent cursor-pointer" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Finalize budget allocation for Q4 Paid Social</span>
+</label>
+</div>
+</div>
+<!-- Insights & Risks -->
+<div>
+<h5 class="font-label-sm text-label-sm uppercase tracking-wide text-outline mb-4">Insights & Risks</h5>
+<div class="flex flex-col md:flex-row gap-4">
+<!-- Positive Insight -->
+<div class="flex-1 bg-secondary-container border border-border rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center gap-2 text-on-secondary-container">
+<span class="material-symbols-outlined text-[18px]" data-icon="trending_up">trending_up</span>
+<span class="font-label-sm text-label-sm font-semibold">Engineering Progress</span>
+</div>
+<p class="font-body-md text-body-md text-on-secondary-container opacity-90">Currently at 82% completion, pacing 3 days ahead of the internal milestone.</p>
+</div>
+<!-- Risk Insight -->
+<div class="flex-1 bg-error-container border border-border rounded-xl p-4 flex flex-col gap-2">
+<div class="flex items-center gap-2 text-on-error-container">
+<span class="material-symbols-outlined text-[18px]" data-icon="warning">warning</span>
+<span class="font-label-sm text-label-sm font-semibold">Delivery Risk</span>
+</div>
+<p class="font-body-md text-body-md text-on-error-container opacity-90">Marketing campaign delayed. Pending external agency assets (due 48 hrs ago).</p>
+</div>
+</div>
+</div>
+<!-- Recommendations -->
+<div>
+<h5 class="font-label-sm text-label-sm uppercase tracking-wide text-outline mb-3">Recommendations</h5>
+<ul class="flex flex-col gap-2 font-body-md text-body-md text-on-surface-variant list-disc pl-5">
+<li>Escalate asset delivery with the external agency immediately.</li>
+<li>Consider shifting engineering resources to technical debt while waiting.</li>
+<li>Schedule a brief sync with Marketing tomorrow morning.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Fixed Bottom Section: Prompts & Input -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-md border-t border-border z-50">
+<div class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-4 flex flex-col gap-4">
+<!-- Suggested Prompts Pills -->
+<div class="w-full overflow-x-auto hide-scrollbar pb-2">
+<div class="flex gap-2 min-w-max">
+<button class="border border-border bg-surface rounded-full px-4 py-2 font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-low transition-colors">
+                        What changed this week?
+                    </button>
+<button class="border border-border bg-surface rounded-full px-4 py-2 font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-low transition-colors">
+                        Prepare tomorrow's meeting
+                    </button>
+<button class="border border-border bg-surface rounded-full px-4 py-2 font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-low transition-colors">
+                        List overdue tasks
+                    </button>
+</div>
+</div>
+<!-- Input Area -->
+<div class="relative flex items-center">
+<button class="absolute left-3 p-2 text-outline hover:text-primary transition-colors flex items-center justify-center rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+</button>
+<input class="w-full bg-surface-container-low border border-border rounded-full py-4 pl-14 pr-24 font-body-md text-body-md text-on-surface placeholder-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-shadow" placeholder="Ask Vysera about this workspace..." type="text"/>
+<div class="absolute right-2 flex items-center gap-1">
+<button class="p-2 text-outline hover:text-primary transition-colors flex items-center justify-center rounded-full hover:bg-surface-container-low">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+</button>
+<button class="p-2 bg-primary text-on-primary rounded-full hover:bg-surface-tint transition-colors flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[18px]" data-icon="arrow_upward">arrow_upward</span>
+</button>
+</div>
+</div>
+<!-- Safe area padding for mobile -->
+<div class="pb-safe"></div>
+</div>
+</div>
+</body></html>

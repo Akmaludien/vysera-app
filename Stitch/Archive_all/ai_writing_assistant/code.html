@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Writing Assistant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "muted-text": "#64748B",
+                        "inverse-on-surface": "#eef0ff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "surface-container-low": "#f2f3ff",
+                        "primary-fixed": "#e2dfff",
+                        "surface-bright": "#faf8ff",
+                        "outline": "#777587",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-container": "#eaedff",
+                        "on-surface-variant": "#464555",
+                        "on-background": "#131b2e",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d2d9f4",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#0b1c30",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "border": "#E2E8F0",
+                        "outline-variant": "#c7c4d8",
+                        "on-surface": "#131b2e",
+                        "surface-tint": "#4d44e3",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "surface-container-high": "#e2e7ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#283044",
+                        "surface-container-highest": "#dae2fd",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "inverse-primary": "#c3c0ff",
+                        "secondary-fixed": "#d3e4fe",
+                        "tertiary": "#7e3000",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "on-secondary-container": "#54647a",
+                        "primary": "#3525cd",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#dae2fd",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "primary-container": "#4f46e5",
+                        "on-tertiary-fixed": "#351000",
+                        "secondary-container": "#d0e1fb",
+                        "on-primary-container": "#dad7ff",
+                        "on-primary-fixed": "#0f0069",
+                        "surface": "#faf8ff",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary": "#505f76",
+                        "tertiary-container": "#a44100",
+                        "on-tertiary-container": "#ffd2be",
+                        "background": "#faf8ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "48px",
+                        "margin-tablet": "24px",
+                        "unit": "4px",
+                        "gutter": "16px",
+                        "container-max-width": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "display": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bottom-sheet {
+            transform: translateY(100%);
+            animation: slideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+        }
+        @keyframes slideUp {
+            to { transform: translateY(0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-high h-full overflow-hidden flex flex-col font-body-md text-on-surface">
+<!-- Mock Background (The original editor content) -->
+<div class="flex-1 p-margin-mobile opacity-50 pointer-events-none">
+<div class="w-full h-8 bg-surface-container rounded-md mb-4 w-3/4"></div>
+<div class="w-full h-4 bg-surface-container rounded-md mb-2 w-full"></div>
+<div class="w-full h-4 bg-surface-container rounded-md mb-2 w-5/6"></div>
+<div class="w-full h-4 bg-surface-container rounded-md mb-2 w-4/5"></div>
+<div class="w-full h-4 bg-surface-container rounded-md mb-2 w-2/3"></div>
+</div>
+<!-- Backdrop Overlay -->
+<div class="fixed inset-0 bg-on-background/20 z-40 transition-opacity"></div>
+<!-- Bottom Sheet Container (60% height approx) -->
+<div class="fixed bottom-0 left-0 right-0 h-[618px] bg-surface-container-lowest rounded-t-[24px] z-50 flex flex-col shadow-[0_-4px_24px_rgba(0,0,0,0.05)] border-t border-border bottom-sheet max-w-container-max-width mx-auto">
+<!-- Drag Handle -->
+<div class="w-full flex justify-center pt-4 pb-2">
+<div class="w-12 h-1.5 bg-outline-variant rounded-full opacity-50"></div>
+</div>
+<!-- Header -->
+<div class="px-margin-mobile pb-4 flex justify-between items-center border-b border-border">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">AI Assistant</h2>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto px-margin-mobile py-6 flex flex-col gap-6">
+<!-- Actions Grid -->
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-3 uppercase">Quick Actions</p>
+<div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-border bg-surface-container-lowest hover:bg-surface-container hover:border-primary-fixed-dim transition-all group active:scale-95">
+<span class="material-symbols-outlined text-primary mb-2 group-hover:scale-110 transition-transform">edit_document</span>
+<span class="font-label-sm text-label-sm text-on-surface">Rewrite</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-border bg-surface-container-lowest hover:bg-surface-container hover:border-primary-fixed-dim transition-all group active:scale-95">
+<span class="material-symbols-outlined text-primary mb-2 group-hover:scale-110 transition-transform">short_text</span>
+<span class="font-label-sm text-label-sm text-on-surface">Summarize</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-border bg-surface-container-lowest hover:bg-surface-container hover:border-primary-fixed-dim transition-all group active:scale-95">
+<span class="material-symbols-outlined text-primary mb-2 group-hover:scale-110 transition-transform">expand_content</span>
+<span class="font-label-sm text-label-sm text-on-surface">Expand</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-primary bg-surface-container-low transition-all group active:scale-95 shadow-[inset_0_0_0_1px_rgba(53,37,205,0.2)]">
+<span class="material-symbols-outlined text-primary mb-2 group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">spellcheck</span>
+<span class="font-label-sm text-label-sm text-on-surface">Improve</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-border bg-surface-container-lowest hover:bg-surface-container hover:border-primary-fixed-dim transition-all group active:scale-95">
+<span class="material-symbols-outlined text-primary mb-2 group-hover:scale-110 transition-transform">translate</span>
+<span class="font-label-sm text-label-sm text-on-surface">Translate</span>
+</button>
+</div>
+</div>
+<!-- Preview Panel -->
+<div class="flex-1 flex flex-col">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-3 uppercase">Preview</p>
+<div class="flex flex-col md:flex-row gap-4 flex-1">
+<!-- Original -->
+<div class="flex-1 rounded-[16px] border border-border bg-surface flex flex-col overflow-hidden">
+<div class="px-4 py-2 border-b border-border bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm">
+                            Original
+                        </div>
+<div class="p-4 font-body-md text-body-md text-on-surface opacity-80 leading-relaxed overflow-y-auto">
+                            The meeting was somewhat productive but also a bit disorganized. We managed to cover most of the agenda points eventually, but it took longer than we originally thought it would take. We need to plan better next time.
+                        </div>
+</div>
+<!-- AI Version -->
+<div class="flex-1 rounded-[16px] border border-primary-fixed-dim bg-surface-bright flex flex-col overflow-hidden shadow-[inset_0_0_0_1px_rgba(226,223,255,0.5)]">
+<div class="px-4 py-2 border-b border-primary-fixed-dim bg-surface-container-low flex justify-between items-center">
+<span class="text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                                Improved Version
+                            </span>
+<div class="flex gap-1">
+<button class="p-1 rounded-md hover:bg-primary-fixed-dim transition-colors text-primary"><span class="material-symbols-outlined text-[18px]">content_copy</span></button>
+<button class="p-1 rounded-md hover:bg-primary-fixed-dim transition-colors text-primary"><span class="material-symbols-outlined text-[18px]">thumb_up</span></button>
+</div>
+</div>
+<div class="p-4 font-body-md text-body-md text-on-surface leading-relaxed overflow-y-auto">
+                            While the meeting achieved its primary goals by covering most agenda items, the discussion occasionally lacked structure, resulting in an extended duration. Implementing stricter time management and preparation strategies will ensure more efficient future sessions.
+                        </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="p-margin-mobile border-t border-border bg-surface-container-lowest flex justify-end gap-3 pb-safe">
+<button class="px-6 py-3 rounded-full border border-border text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container-low transition-colors bg-surface-container-lowest">
+                Discard
+            </button>
+<button class="px-8 py-3 rounded-full bg-primary text-on-primary font-label-sm text-label-sm hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-sm flex items-center gap-2 active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                Replace Original
+            </button>
+</div>
+</div>
+</body></html>

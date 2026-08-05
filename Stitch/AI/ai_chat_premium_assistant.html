@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - AI Chat</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb695",
+                    "surface": "#faf8ff",
+                    "border": "#E2E8F0",
+                    "primary-fixed": "#e2dfff",
+                    "on-tertiary-fixed-variant": "#7b2f00",
+                    "surface-dim": "#d2d9f4",
+                    "tertiary-fixed": "#ffdbcc",
+                    "surface-tint": "#4d44e3",
+                    "outline": "#777587",
+                    "muted-text": "#64748B",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "on-secondary-fixed": "#0b1c30",
+                    "on-secondary-container": "#54647a",
+                    "on-tertiary-container": "#ffd2be",
+                    "background": "#faf8ff",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#faf8ff",
+                    "on-error-container": "#93000a",
+                    "on-background": "#131b2e",
+                    "on-primary-fixed": "#0f0069",
+                    "surface-container-high": "#e2e7ff",
+                    "on-surface-variant": "#464555",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#d0e1fb",
+                    "primary": "#3525cd",
+                    "tertiary": "#7e3000",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#283044",
+                    "outline-variant": "#c7c4d8",
+                    "on-secondary": "#ffffff",
+                    "primary-container": "#4f46e5",
+                    "inverse-primary": "#c3c0ff",
+                    "inverse-on-surface": "#eef0ff",
+                    "surface-container-highest": "#dae2fd",
+                    "tertiary-container": "#a44100",
+                    "surface-container-low": "#f2f3ff",
+                    "on-primary-container": "#dad7ff",
+                    "on-tertiary-fixed": "#351000",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#131b2e",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#eaedff",
+                    "secondary-fixed": "#d3e4fe",
+                    "surface-variant": "#dae2fd",
+                    "secondary": "#505f76",
+                    "on-primary-fixed-variant": "#3323cc"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "margin-tablet": "24px",
+                    "gutter": "16px",
+                    "container-max-width": "1200px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px"
+            },
+            "fontFamily": {
+                    "display": ["Inter"],
+                    "display-mobile": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "display": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "display-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "400"}],
+                    "headline-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-sm": ["13px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Utilities for scrolling and animations */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        @keyframes pulse-opacity {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        .animate-pulse-fast {
+            animation: pulse-opacity 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased overflow-hidden w-full h-screen flex flex-col">
+<!-- Header Section -->
+<header class="h-16 w-full bg-surface-container-lowest border-b border-border flex items-center justify-between px-margin-mobile flex-shrink-0 z-40 sticky top-0">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-on-background active:scale-95">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-lg text-headline-lg text-on-background">AI Assistant</h1>
+<button class="flex items-center gap-1 px-3 py-1.5 rounded-full border border-border hover:bg-surface-container-low transition-colors active:scale-95">
+<span class="font-label-sm text-label-sm text-muted-text">GPT-5.5</span>
+<span class="material-symbols-outlined text-[16px] text-muted-text">expand_more</span>
+</button>
+</header>
+<!-- Context Indicator Banner -->
+<div class="w-full bg-surface-container-low border-b border-border px-margin-mobile py-2 flex items-center gap-2 flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: 'FILL' 1;">memory</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container">Current Context: Work &amp; Strategy Space</span>
+</div>
+<!-- Chat Canvas -->
+<main class="flex-1 overflow-y-auto px-margin-mobile py-6 flex flex-col gap-6 pb-[140px] no-scrollbar">
+<!-- User Message -->
+<div class="self-end max-w-[85%] bg-surface-container-highest border border-border rounded-xl rounded-tr-none px-4 py-3">
+<p class="font-body-md text-body-md text-on-background">Can you summarize my notes from the Q4 Planning meeting and create a task list for the engineering team?</p>
+</div>
+<!-- AI Response (Streaming Style) -->
+<div class="self-start max-w-[90%] bg-surface-container-lowest border border-border rounded-xl rounded-tl-none px-4 py-4 flex flex-col gap-4">
+<p class="font-body-md text-body-md text-on-background leading-relaxed">
+                I've reviewed your notes from the "Q4 Planning" space. The primary focus is launching the new mobile architecture by mid-November.
+                <br/><br/>
+                Here are the key takeaways:
+                <br/>
+                • Migrate to the new fluid grid system.<br/>
+                • Refactor shared navigation components.<br/>
+                • Implement offline-first caching for the strategy space.
+                <span class="inline-block w-1.5 h-4 bg-primary ml-1 align-middle animate-pulse-fast rounded-full"></span>
+</p>
+<!-- Proactive UI Suggestions inside AI response -->
+<div class="flex flex-wrap gap-2 pt-2 border-t border-border mt-1">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-border bg-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[14px] text-primary">add_task</span>
+<span class="font-label-sm text-label-sm text-primary">Create Task List</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-border bg-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">note_add</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Add Note</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-border bg-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">calendar_month</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Schedule</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Fixed Input Area (Above Nav) -->
+<div class="fixed bottom-[80px] w-full bg-background pt-2 pb-4 px-margin-mobile z-40 border-t border-border/50">
+<!-- Suggested Prompts (Horizontal Scroll) -->
+<div class="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-1 w-full">
+<button class="flex-shrink-0 px-4 py-1.5 rounded-full border border-border bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Summarize my last meeting</span>
+</button>
+<button class="flex-shrink-0 px-4 py-1.5 rounded-full border border-border bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Find notes on Q4</span>
+</button>
+<button class="flex-shrink-0 px-4 py-1.5 rounded-full border border-border bg-surface-container-lowest hover:bg-surface-container-low transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Draft an email to design</span>
+</button>
+</div>
+<!-- Input Pill -->
+<div class="flex items-center bg-surface-container-lowest border border-border rounded-full px-2 py-1.5 focus-within:border-primary focus-within:border-[2px] transition-all max-w-container-max-width mx-auto">
+<button class="w-9 h-9 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors flex-shrink-0">
+<span class="material-symbols-outlined">add</span>
+</button>
+<input class="flex-1 bg-transparent border-none outline-none font-body-md text-body-md px-2 placeholder:text-muted-text text-on-background focus:ring-0" placeholder="Ask Vysera..." type="text"/>
+<button class="w-9 h-9 flex items-center justify-center rounded-full text-primary hover:bg-surface-container-low transition-colors flex-shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+</div>
+</div>
+<!-- Navigation Shell: BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface h-20 border-t border-border">
+<!-- Nav Item 1: Today -->
+<button class="flex flex-col items-center justify-center text-on-secondary-container hover:bg-surface-container-low active:opacity-80 transition-opacity w-16 h-full rounded-xl gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">calendar_today</span>
+<span class="font-label-sm text-label-sm">Today</span>
+</button>
+<!-- Nav Item 2: Spaces -->
+<button class="flex flex-col items-center justify-center text-on-secondary-container hover:bg-surface-container-low active:opacity-80 transition-opacity w-16 h-full rounded-xl gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">grid_view</span>
+<span class="font-label-sm text-label-sm">Spaces</span>
+</button>
+<!-- Nav Item 3: Capture -->
+<button class="flex flex-col items-center justify-center text-on-secondary-container hover:bg-surface-container-low active:opacity-80 transition-opacity w-16 h-full rounded-xl gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">add</span>
+<span class="font-label-sm text-label-sm">Capture</span>
+</button>
+<!-- Nav Item 4: AI (ACTIVE) -->
+<button class="flex flex-col items-center justify-center text-primary font-bold hover:bg-surface-container-low active:opacity-80 transition-opacity w-16 h-full rounded-xl gap-1 relative">
+<div class="absolute inset-0 bg-primary/10 rounded-full scale-[0.85] -z-10"></div>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-sm text-label-sm">AI</span>
+</button>
+<!-- Nav Item 5: Settings -->
+<button class="flex flex-col items-center justify-center text-on-secondary-container hover:bg-surface-container-low active:opacity-80 transition-opacity w-16 h-full rounded-xl gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</button>
+</nav>
+</body></html>

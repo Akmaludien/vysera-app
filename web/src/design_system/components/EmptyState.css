@@ -1,0 +1,38 @@
+/* ==========================================================================
+   VYSERA EMPTY STATE COMPONENT v1.0
+   ========================================================================== */
+
+.vys-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-xl) var(--space-lg);
+  background-color: var(--color-surface-elevated);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-xxl);
+  gap: var(--space-md);
+  margin: var(--space-md) 0;
+  width: 100%;
+}
+
+.vys-empty-state__icon {
+  font-size: 44px;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+.vys-empty-state__title {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-headline-lg-size);
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.vys-empty-state__desc {
+  font-size: var(--font-body-md-size);
+  color: var(--color-muted);
+  max-width: 420px;
+  line-height: 1.5;
+}

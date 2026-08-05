@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Vysera - AI Chat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#3525cd",
+                        "on-background": "#131b2e",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "outline": "#777587",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "border": "#E2E8F0",
+                        "on-secondary-fixed": "#0b1c30",
+                        "on-primary-container": "#dad7ff",
+                        "surface-container-high": "#e2e7ff",
+                        "primary-container": "#4f46e5",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "muted-text": "#64748B",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "surface": "#faf8ff",
+                        "surface-variant": "#dae2fd",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#464555",
+                        "tertiary-container": "#a44100",
+                        "outline-variant": "#c7c4d8",
+                        "inverse-surface": "#283044",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#505f76",
+                        "background": "#faf8ff",
+                        "on-tertiary-fixed": "#351000",
+                        "secondary-container": "#d0e1fb",
+                        "inverse-on-surface": "#eef0ff",
+                        "primary-fixed": "#e2dfff",
+                        "on-surface": "#131b2e",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "on-secondary-container": "#54647a",
+                        "secondary-fixed": "#d3e4fe",
+                        "surface-container": "#eaedff",
+                        "on-primary-fixed": "#0f0069",
+                        "on-error": "#ffffff",
+                        "tertiary": "#7e3000",
+                        "on-tertiary-container": "#ffd2be",
+                        "surface-tint": "#4d44e3",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-container-low": "#f2f3ff",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "surface-bright": "#faf8ff",
+                        "surface-container-highest": "#dae2fd",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-dim": "#d2d9f4",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "container-max-width": "1200px",
+                        "gutter": "16px",
+                        "unit": "4px",
+                        "margin-tablet": "24px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "display-mobile": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Hide scrollbar for clean UI */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md h-screen flex flex-col antialiased selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface w-full top-0 sticky border-b border-border dark:border-outline-variant z-40">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-container-max-width mx-auto">
+<button class="text-primary dark:text-inverse-primary hover:bg-surface-container-low dark:hover:bg-on-surface-variant/10 transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile dark:text-on-surface flex-1 text-center truncate px-4">Q4 Strategy Sync</h1>
+<div class="flex items-center gap-1">
+<button aria-label="New Chat" class="text-on-surface-variant dark:text-outline hover:bg-surface-container-low dark:hover:bg-on-surface-variant/10 transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+</button>
+<button aria-label="More options" class="text-on-surface-variant dark:text-outline hover:bg-surface-container-low dark:hover:bg-on-surface-variant/10 transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Chat Area -->
+<main class="flex-1 overflow-y-auto px-margin-mobile md:px-margin-tablet lg:px-margin-desktop py-8 w-full max-w-container-max-width mx-auto hide-scrollbar space-y-8 pb-32">
+<!-- Timestamp -->
+<div class="text-center text-on-surface-variant text-label-sm font-label-sm uppercase tracking-wider mb-6">
+            Today, 9:41 AM
+        </div>
+<!-- User Message -->
+<div class="flex flex-col items-end gap-2">
+<div class="bg-primary-container text-on-primary-container px-6 py-4 rounded-t-xl rounded-bl-xl max-w-[85%] md:max-w-[70%] text-body-md">
+                Can you summarize the key objectives for the Q4 strategy based on our last sync? I need the high-level points for the board presentation.
+            </div>
+</div>
+<!-- AI Message -->
+<div class="flex flex-col items-start gap-3 w-full">
+<div class="flex items-center gap-3 ml-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center border border-border">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vysera AI</span>
+</div>
+<div class="bg-surface border border-border px-6 py-6 rounded-r-xl rounded-bl-xl w-full max-w-[95%] md:max-w-[85%] text-body-md text-on-surface space-y-6">
+<p>Based on the latest notes from the Q4 sync, here are the primary objectives for the board presentation:</p>
+<ul class="list-disc pl-5 space-y-2 text-on-surface-variant">
+<li><strong class="text-on-surface">Market Expansion:</strong> Launch in 3 new EMEA regions by Nov 15.</li>
+<li><strong class="text-on-surface">Product Optimization:</strong> Release v2.0 of the core platform to reduce latency by 40%.</li>
+<li><strong class="text-on-surface">Customer Retention:</strong> Implement the new loyalty tier system to decrease churn by 5% YoY.</li>
+</ul>
+<p>I've also generated a quick table summarizing the resource allocation for these initiatives:</p>
+<!-- Markdown Table -->
+<div class="overflow-x-auto rounded-lg border border-border bg-surface-container-lowest">
+<table class="w-full text-left text-sm whitespace-nowrap">
+<thead class="bg-surface-container-low border-b border-border text-on-surface">
+<tr>
+<th class="px-4 py-3 font-medium">Initiative</th>
+<th class="px-4 py-3 font-medium">Budget allocation</th>
+<th class="px-4 py-3 font-medium">Lead</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border text-on-surface-variant">
+<tr>
+<td class="px-4 py-3">EMEA Expansion</td>
+<td class="px-4 py-3 font-mono text-primary">35%</td>
+<td class="px-4 py-3">Sarah J.</td>
+</tr>
+<tr>
+<td class="px-4 py-3">Platform v2.0</td>
+<td class="px-4 py-3 font-mono text-primary">45%</td>
+<td class="px-4 py-3">David K.</td>
+</tr>
+<tr>
+<td class="px-4 py-3">Loyalty System</td>
+<td class="px-4 py-3 font-mono text-primary">20%</td>
+<td class="px-4 py-3">Elena M.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Message Actions -->
+<div class="flex gap-2 ml-12">
+<button aria-label="Copy" class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="content_copy">content_copy</span>
+</button>
+<button aria-label="Thumbs up" class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="thumb_up">thumb_up</span>
+</button>
+<button aria-label="Regenerate" class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="refresh">refresh</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Input Area -->
+<div class="fixed bottom-0 left-0 w-full bg-surface border-t border-border z-50">
+<div class="max-w-container-max-width mx-auto w-full px-margin-mobile md:px-margin-tablet pb-safe pt-2">
+<!-- Suggested Prompts -->
+<div class="flex overflow-x-auto gap-2 pb-3 hide-scrollbar">
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low border border-border text-label-sm font-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors">
+                    Draft a slide outline
+                </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low border border-border text-label-sm font-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors">
+                    Show risk factors
+                </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-low border border-border text-label-sm font-label-sm text-on-surface-variant hover:bg-surface-container-high transition-colors">
+                    Draft email to Sarah J.
+                </button>
+</div>
+<!-- Input Box -->
+<div class="flex items-end gap-2 mb-4 bg-surface-container-lowest border border-border rounded-xl p-2 focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-all">
+<button aria-label="Upload image or file" class="p-3 text-on-surface-variant hover:text-primary transition-colors flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="add_photo_alternate">add_photo_alternate</span>
+</button>
+<textarea class="w-full bg-transparent border-none focus:ring-0 resize-none py-3 text-body-md text-on-surface placeholder-outline min-h-[48px] max-h-32 hide-scrollbar" oninput="this.style.height = ''; this.style.height = this.scrollHeight + 'px'" placeholder="Ask Vysera anything..." rows="1"></textarea>
+<div class="flex items-center gap-1 flex-shrink-0">
+<button aria-label="Voice input" class="p-3 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+</button>
+<button aria-label="Send message" class="p-3 bg-primary text-on-primary rounded-lg hover:opacity-90 transition-opacity flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,33 @@
+/* ==========================================================================
+   VYSERA TASK MODAL (CREATE / EDIT) v1.0
+   ========================================================================== */
+
+.vys-task-modal {
+  width: 90%;
+  max-width: 580px;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xxl);
+  box-shadow: var(--shadow-bento);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.vys-subtask-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.vys-subtask-item__title {
+  flex: 1;
+  font-size: var(--font-body-md-size);
+}

@@ -1,0 +1,18 @@
+/* ==========================================================================
+   VYSERA CALENDAR MODAL (CREATE / EDIT) v1.0
+   ========================================================================== */
+
+.vys-calendar-modal {
+  width: 90%;
+  max-width: 580px;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xxl);
+  box-shadow: var(--shadow-bento);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-height: 90vh;
+  overflow-y: auto;
+}

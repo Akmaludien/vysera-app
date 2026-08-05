@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vysera - Modular Productivity System</title>
+
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Path Alias Resolution (Import Map) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "@/": "./src/"
+    }
+  }
+  </script>
+
+  <!-- Design System Tokens & Base Styles -->
+  <link rel="stylesheet" href="src/design_system/tokens.css">
+  
+  <!-- Component Styles -->
+  <link rel="stylesheet" href="src/design_system/components/Button.css">
+  <link rel="stylesheet" href="src/design_system/components/Card.css">
+  <link rel="stylesheet" href="src/design_system/components/Input.css">
+  <link rel="stylesheet" href="src/design_system/components/Badge.css">
+  <link rel="stylesheet" href="src/design_system/components/Sidebar.css">
+  <link rel="stylesheet" href="src/design_system/components/TopAppBar.css">
+  <link rel="stylesheet" href="src/design_system/components/QuickCaptureModal.css">
+  <link rel="stylesheet" href="src/design_system/components/SpaceModal.css">
+  <link rel="stylesheet" href="src/design_system/components/FileDetailModal.css">
+  <link rel="stylesheet" href="src/design_system/components/TaskModal.css">
+  <link rel="stylesheet" href="src/design_system/components/CalendarModal.css">
+  <link rel="stylesheet" href="src/design_system/components/Toast.css">
+  <link rel="stylesheet" href="src/design_system/components/ConfirmModal.css">
+  <link rel="stylesheet" href="src/design_system/components/Skeleton.css">
+  <link rel="stylesheet" href="src/design_system/components/EmptyState.css">
+  <link rel="stylesheet" href="src/presentation/views/NotesView.css">
+  <link rel="stylesheet" href="src/presentation/views/TasksView.css">
+  <link rel="stylesheet" href="src/presentation/views/CalendarView.css">
+  <link rel="stylesheet" href="src/presentation/views/TodayDashboardView.css">
+  <link rel="stylesheet" href="src/presentation/views/AiAssistantHubView.css">
+  <link rel="stylesheet" href="src/presentation/views/SettingsView.css">
+  <link rel="stylesheet" href="src/presentation/views/ProfileView.css">
+  <link rel="stylesheet" href="src/presentation/layouts/AppShell.css">
+</head>
+<body>
+  <div id="app-root"></div>
+
+  <!-- Application Entry (ES Modules) -->
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

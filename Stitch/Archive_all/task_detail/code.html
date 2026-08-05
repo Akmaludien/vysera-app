@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Vysera - Task Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#505f76",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "on-surface-variant": "#464555",
+                        "on-tertiary-fixed": "#351000",
+                        "surface-container": "#eaedff",
+                        "muted-text": "#64748B",
+                        "surface-container-high": "#e2e7ff",
+                        "outline-variant": "#c7c4d8",
+                        "background": "#faf8ff",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "surface": "#faf8ff",
+                        "on-secondary-container": "#54647a",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#d0e1fb",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#7e3000",
+                        "primary": "#3525cd",
+                        "on-background": "#131b2e",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#dae2fd",
+                        "outline": "#777587",
+                        "border": "#E2E8F0",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-bright": "#faf8ff",
+                        "surface-container-highest": "#dae2fd",
+                        "on-surface": "#131b2e",
+                        "surface-container-low": "#f2f3ff",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#283044",
+                        "tertiary-container": "#a44100",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-fixed": "#e2dfff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#0f0069",
+                        "primary-container": "#4f46e5",
+                        "on-tertiary-container": "#ffd2be",
+                        "on-primary-container": "#dad7ff",
+                        "surface-dim": "#d2d9f4",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdbcc",
+                        "secondary-fixed": "#d3e4fe",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "surface-tint": "#4d44e3",
+                        "on-secondary-fixed": "#0b1c30",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "inverse-on-surface": "#eef0ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-tablet": "24px",
+                        "margin-desktop": "48px",
+                        "gutter": "16px",
+                        "unit": "4px",
+                        "container-max-width": "1200px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "display": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- Top App Bar (Modified for Detail View) -->
+<header class="w-full top-0 sticky bg-surface z-40 border-b border-border flex items-center justify-between px-margin-mobile h-16 max-w-container-max-width mx-auto">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface truncate px-4">Task Detail</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<!-- Main Content Area -->
+<main class="w-full max-w-2xl mx-auto px-margin-mobile py-8 flex flex-col gap-8">
+<!-- Header Section -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="px-3 py-1 bg-surface-container-low text-on-surface-variant rounded-full font-label-sm text-label-sm uppercase border border-border">
+                    Todo
+                </span>
+<span class="px-3 py-1 bg-[#EEF2FF] text-primary rounded-full font-label-sm text-label-sm uppercase">
+                    High Priority
+                </span>
+</div>
+<h2 class="font-display-mobile text-display-mobile font-bold text-on-background">
+                Refine Brand Strategy for Q4
+            </h2>
+</section>
+<!-- Metadata Row -->
+<section class="flex flex-wrap gap-4 border-b border-border pb-6">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<span class="font-body-md text-body-md text-sm">Oct 28</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+<span class="font-body-md text-body-md text-sm">10:00 AM</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[18px]">work</span>
+<span class="font-body-md text-body-md text-sm font-medium">Work &amp; Strategy</span>
+</div>
+</section>
+<!-- Description -->
+<section>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Finalize the visual direction for the upcoming brand refresh, ensuring alignment with our core values of clarity and calm.
+            </p>
+</section>
+<!-- Subtasks -->
+<section class="bg-surface rounded-xl border border-border p-5 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-base">Subtasks</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2/5 Completed</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-1.5 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[40%] rounded-full"></div>
+</div>
+<!-- Task List -->
+<ul class="flex flex-col gap-3 mt-2">
+<li class="flex items-start gap-3">
+<button class="mt-0.5 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_box</span>
+</button>
+<span class="font-body-md text-body-md text-on-surface-variant line-through">Audit existing brand assets</span>
+</li>
+<li class="flex items-start gap-3">
+<button class="mt-0.5 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_box</span>
+</button>
+<span class="font-body-md text-body-md text-on-surface-variant line-through">Draft moodboards</span>
+</li>
+<li class="flex items-start gap-3">
+<button class="mt-0.5 text-outline">
+<span class="material-symbols-outlined">check_box_outline_blank</span>
+</button>
+<span class="font-body-md text-body-md text-on-surface">Finalize color palette</span>
+</li>
+<li class="flex items-start gap-3">
+<button class="mt-0.5 text-outline">
+<span class="material-symbols-outlined">check_box_outline_blank</span>
+</button>
+<span class="font-body-md text-body-md text-on-surface">Review typography</span>
+</li>
+<li class="flex items-start gap-3">
+<button class="mt-0.5 text-outline">
+<span class="material-symbols-outlined">check_box_outline_blank</span>
+</button>
+<span class="font-body-md text-body-md text-on-surface">Present to stakeholders</span>
+</li>
+</ul>
+</section>
+<!-- Attachments -->
+<section class="flex flex-col gap-3">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-base">Attachments</h3>
+<div class="flex overflow-x-auto gap-3 pb-2 no-scrollbar">
+<!-- Attachment Card -->
+<div class="flex-shrink-0 w-40 p-3 bg-surface rounded-xl border border-border flex flex-col gap-2 items-start justify-between cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 bg-error-container text-on-error-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-sm font-medium text-on-surface truncate w-32">brand_guide_v2.pdf</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">2.4 MB</p>
+</div>
+</div>
+<!-- Attachment Card -->
+<div class="flex-shrink-0 w-40 p-3 bg-surface rounded-xl border border-border flex flex-col gap-2 items-start justify-between cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-10 h-10 bg-secondary-container text-on-secondary-container rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">image</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-sm font-medium text-on-surface truncate w-32">moodboard_final.png</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">1.1 MB</p>
+</div>
+</div>
+<!-- Add Attachment -->
+<div class="flex-shrink-0 w-16 p-3 bg-surface-container-low rounded-xl border border-dashed border-outline-variant flex items-center justify-center cursor-pointer hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">add</span>
+</div>
+</div>
+</section>
+<!-- Tags -->
+<section class="flex flex-wrap gap-2">
+<span class="px-3 py-1.5 bg-[#F1F5F9] text-on-surface-variant rounded-full font-label-sm text-label-sm">#Work</span>
+<span class="px-3 py-1.5 bg-[#F1F5F9] text-on-surface-variant rounded-full font-label-sm text-label-sm">#Strategy</span>
+<span class="px-3 py-1.5 bg-[#F1F5F9] text-on-surface-variant rounded-full font-label-sm text-label-sm">#Q4</span>
+</section>
+</main>
+<!-- FAB (Suppressed on Detail Screen per mandate, but user specifically asked for it in prompt, so rendering as requested for AI Interaction) -->
+<button class="fixed bottom-20 right-4 w-14 h-14 bg-primary text-on-primary rounded-[20px] shadow-lg flex items-center justify-center active:scale-95 transition-transform z-50">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</button>
+</body></html>

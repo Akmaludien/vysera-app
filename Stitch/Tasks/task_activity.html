@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Task Activity - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#505f76",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "on-surface-variant": "#464555",
+                        "on-tertiary-fixed": "#351000",
+                        "surface-container": "#eaedff",
+                        "muted-text": "#64748B",
+                        "surface-container-high": "#e2e7ff",
+                        "outline-variant": "#c7c4d8",
+                        "background": "#faf8ff",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "surface": "#faf8ff",
+                        "on-secondary-container": "#54647a",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#d0e1fb",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#7e3000",
+                        "primary": "#3525cd",
+                        "on-background": "#131b2e",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#dae2fd",
+                        "outline": "#777587",
+                        "border": "#E2E8F0",
+                        "inverse-primary": "#c3c0ff",
+                        "surface-bright": "#faf8ff",
+                        "surface-container-highest": "#dae2fd",
+                        "on-surface": "#131b2e",
+                        "surface-container-low": "#f2f3ff",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#283044",
+                        "tertiary-container": "#a44100",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-fixed": "#e2dfff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#0f0069",
+                        "primary-container": "#4f46e5",
+                        "on-tertiary-container": "#ffd2be",
+                        "on-primary-container": "#dad7ff",
+                        "surface-dim": "#d2d9f4",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#ffdbcc",
+                        "secondary-fixed": "#d3e4fe",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "surface-tint": "#4d44e3",
+                        "on-secondary-fixed": "#0b1c30",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "inverse-on-surface": "#eef0ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-tablet": "24px",
+                        "margin-desktop": "48px",
+                        "gutter": "16px",
+                        "unit": "4px",
+                        "container-max-width": "1200px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "display": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen text-on-surface font-body-md pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface w-full top-0 sticky border-b border-border dark:border-outline-variant z-40">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full max-w-container-max-width mx-auto">
+<button aria-label="Menu" class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-display-mobile text-display-mobile font-bold text-primary dark:text-inverse-primary">Vysera</h1>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Tasks</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Focus</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Assistant</a>
+<a class="text-primary font-bold font-label-sm text-label-sm" href="#">Activity</a>
+</div>
+<button class="w-8 h-8 rounded-full overflow-hidden border border-border active:scale-95 transition-transform duration-200">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="A small, professional portrait photograph of Julian Vane, a well-groomed individual with a calm demeanor. Shot with soft studio lighting against a clean, neutral white background, fitting a high-end minimalist UI design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmRwgIGXNbNYoM7vEcTbCyRW8Ir3bOJf8No7cuJ6PpHsZcaqYRr0Ey0bJXKexYPBV4WC8RLSG6cbfBsoZ_R2hE3DfxGpmIIwn1LiqDxv9ZItl4-OEuizPzW-WmM7BhbMV5RKEJWXU6AaPf7h7i5Mg8_Ox2xeC1kYT6Xv54xUnNf2NT8VGi47VDxOFsbxctCGfYkOrqvH3qXewRfus2o1KbheNup824-pUe3_ZnS6uPVdWbtdsF8UZNug"/>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-[800px] mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12">
+<!-- Page Header -->
+<div class="mb-10">
+<h2 class="font-display-mobile text-display-mobile md:font-display md:text-display text-on-surface mb-2">Task Activity</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Timeline of updates and changes.</p>
+</div>
+<!-- Timeline Layout -->
+<div class="relative ml-2 md:ml-4">
+<!-- Vertical Line -->
+<div class="absolute top-4 bottom-0 left-[15px] w-px bg-border"></div>
+<!-- Activity Items -->
+<!-- Item 1: Task Created -->
+<div class="relative flex gap-6 mb-8 group">
+<div class="z-10 w-8 h-8 rounded-full bg-surface-container-lowest border border-border flex items-center justify-center shrink-0 mt-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant" data-icon="add_task">add_task</span>
+</div>
+<div class="flex-1 bg-surface-container-lowest border border-border rounded-xl p-5 hover:bg-surface-container-low transition-colors duration-200 cursor-default">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm uppercase text-muted-text tracking-wider">Task Created</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Oct 24, 09:00 AM</span>
+</div>
+<div class="flex items-center gap-3">
+<img alt="Julian Vane" class="w-6 h-6 rounded-full border border-border object-cover" data-alt="A small, professional portrait photograph of Julian Vane, a well-groomed individual with a calm demeanor. Shot with soft studio lighting against a clean, neutral white background, fitting a high-end minimalist UI design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAkNASrM29oxYcfCeDm6z7q6HkbZOfh47CNmTt7HcMIpjuU9UX7scsnq-M3Y5RvHqCChVHbVLIc7zbN0PXKdUjQqrz5RtM68U6C_VQeIawdVQFJ6DZS99MEhE2LIVmh_jkcTXa4acCDaXqtwBlXi8735JcS9Q4s2jGjDWc6XOOHU0PoCf8YQXKnVMSE8diDcOlpzEmEu9plQAfpMM019Yv03QS1jtNm_orP4CrR-Lp1sp7ZGE0yp0QYQ"/>
+<p class="font-body-md text-body-md text-on-surface">Created by <span class="font-medium text-primary">Julian Vane</span></p>
+</div>
+</div>
+</div>
+<!-- Item 2: AI Breakdown -->
+<div class="relative flex gap-6 mb-8 group">
+<div class="z-10 w-8 h-8 rounded-full bg-surface-container-low border border-border flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="flex-1 bg-surface-container-lowest border border-border rounded-xl p-5 hover:bg-surface-container-low transition-colors duration-200 cursor-default">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm uppercase text-primary tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="auto_awesome">auto_awesome</span>
+                            AI Breakdown
+                        </span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Oct 24, 09:05 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">AI Agent automatically suggested and generated <span class="font-medium text-primary">5 subtasks</span> based on the task description.</p>
+</div>
+</div>
+<!-- Item 3: Priority Changed -->
+<div class="relative flex gap-6 mb-8 group">
+<div class="z-10 w-8 h-8 rounded-full bg-surface-container-lowest border border-border flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container" data-icon="swap_vert">swap_vert</span>
+</div>
+<div class="flex-1 bg-surface-container-lowest border border-border rounded-xl p-5 hover:bg-surface-container-low transition-colors duration-200 cursor-default">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-2">
+<span class="font-label-sm text-label-sm uppercase text-muted-text tracking-wider">Priority Changed</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Oct 24, 10:30 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface flex items-center gap-2">
+                        Escalated from 
+                        <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container-highest border border-border text-sm text-on-surface-variant">Medium</span>
+<span class="material-symbols-outlined text-[14px] text-outline" data-icon="arrow_right_alt">arrow_right_alt</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-error-container border border-error-container text-sm text-on-error-container font-medium">High</span>
+</p>
+</div>
+</div>
+<!-- Item 4: Comment Added -->
+<div class="relative flex gap-6 group">
+<div class="z-10 w-8 h-8 rounded-full bg-surface-container-lowest border border-border flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-[16px] text-secondary" data-icon="chat_bubble">chat_bubble</span>
+</div>
+<div class="flex-1 bg-surface-container-lowest border border-border rounded-xl p-5 hover:bg-surface-container-low transition-colors duration-200 cursor-default">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-3">
+<span class="font-label-sm text-label-sm uppercase text-muted-text tracking-wider">Comment Added</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Oct 24, 11:15 AM</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-4 border border-border">
+<p class="font-body-md text-body-md text-on-surface italic text-on-surface-variant">"Let's make sure the color palette includes the new Indigo-Slate variations."</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-surface dark:bg-surface border-t border-border dark:border-outline-variant">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-5 py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="assignment">assignment</span>
+<span class="font-label-sm text-label-sm">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-5 py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="font-label-sm text-label-sm">Focus</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-5 py-1 hover:text-primary dark:hover:text-inverse-primary transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Assistant</span>
+</a>
+<!-- Active Item -->
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-primary-fixed rounded-full px-5 py-1 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-label-sm text-label-sm">Activity</span>
+</a>
+</nav>
+</body></html>

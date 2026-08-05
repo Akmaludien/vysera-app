@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edit Task - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#505f76",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-surface-variant": "#464555",
+                      "on-tertiary-fixed": "#351000",
+                      "surface-container": "#eaedff",
+                      "muted-text": "#64748B",
+                      "surface-container-high": "#e2e7ff",
+                      "outline-variant": "#c7c4d8",
+                      "background": "#faf8ff",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "surface": "#faf8ff",
+                      "on-secondary-container": "#54647a",
+                      "error-container": "#ffdad6",
+                      "on-tertiary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "secondary-container": "#d0e1fb",
+                      "on-error-container": "#93000a",
+                      "tertiary": "#7e3000",
+                      "primary": "#3525cd",
+                      "on-background": "#131b2e",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-variant": "#dae2fd",
+                      "outline": "#777587",
+                      "border": "#E2E8F0",
+                      "inverse-primary": "#c3c0ff",
+                      "surface-bright": "#faf8ff",
+                      "surface-container-highest": "#dae2fd",
+                      "on-surface": "#131b2e",
+                      "surface-container-low": "#f2f3ff",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#283044",
+                      "tertiary-container": "#a44100",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "primary-fixed": "#e2dfff",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed": "#0f0069",
+                      "primary-container": "#4f46e5",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-primary-container": "#dad7ff",
+                      "surface-dim": "#d2d9f4",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#ffdbcc",
+                      "secondary-fixed": "#d3e4fe",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "surface-tint": "#4d44e3",
+                      "on-secondary-fixed": "#0b1c30",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "inverse-on-surface": "#eef0ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "1rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-tablet": "24px",
+                      "margin-desktop": "48px",
+                      "gutter": "16px",
+                      "unit": "4px",
+                      "container-max-width": "1200px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Inter"],
+                      "display": ["Inter"],
+                      "display-mobile": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "label-sm": ["13px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "display": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "display-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "400"}],
+                      "headline-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom scrollbar for textareas */
+        textarea::-webkit-scrollbar {
+            width: 6px;
+        }
+        textarea::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        textarea::-webkit-scrollbar-thumb {
+            background-color: #E2E8F0;
+            border-radius: 20px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- Task-Focused TopAppBar (Navigation Suppressed) -->
+<header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-border w-full flex items-center justify-between px-margin-mobile h-16 max-w-container-max-width mx-auto">
+<button aria-label="Close" class="text-on-surface-variant hover:text-on-surface transition-colors p-2 -ml-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile truncate px-4">Edit Task</h1>
+<button class="text-primary hover:text-primary-container font-label-sm text-label-sm uppercase tracking-wider font-bold py-2 px-3 -mr-3 rounded-full active:scale-95 transition-all duration-200 bg-transparent hover:bg-surface-container-low">
+            Save
+        </button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-3xl mx-auto px-margin-mobile md:px-margin-tablet py-8 flex flex-col gap-10">
+<!-- Distraction-Free Editor Area -->
+<div class="flex flex-col gap-4">
+<input class="w-full bg-transparent border-none p-0 m-0 font-display-mobile text-display-mobile text-on-surface focus:ring-0 placeholder:text-outline-variant outline-none" placeholder="Task Title" type="text" value="Refine Brand Strategy for Q4"/>
+<textarea class="w-full bg-transparent border-none p-0 m-0 font-body-md text-body-md text-on-surface-variant focus:ring-0 focus:text-on-surface outline-none resize-none min-h-[120px] transition-colors" placeholder="Add notes, context, or detailed descriptions here...">Finalize the visual direction for the upcoming brand refresh. Need to align with the new product roadmap and ensure consistency across all marketing touchpoints before the all-hands meeting next Friday.</textarea>
+</div>
+<!-- Settings & Selectors (Bento Grid Style) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Priority Selector (Full Width in mobile, spanning 2 cols in larger screens if needed, but keeping it 1 col for bento feel) -->
+<div class="sm:col-span-2 bg-surface-container-lowest border border-border rounded-xl p-5 flex flex-col gap-4">
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[18px]">flag</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Priority Level</span>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-3 px-4 rounded-full border border-border bg-surface text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container-low transition-colors duration-200">
+                        Low
+                    </button>
+<button class="flex-1 py-3 px-4 rounded-full border border-border bg-surface text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container-low transition-colors duration-200">
+                        Medium
+                    </button>
+<!-- Active State -->
+<button class="flex-1 py-3 px-4 rounded-full border-2 border-primary bg-primary-container/10 text-primary font-label-sm text-label-sm font-bold flex items-center justify-center gap-2 transition-colors duration-200 shadow-[0_0_0_2px_rgba(79,70,229,0.1)]">
+<span class="material-symbols-outlined icon-fill text-[16px]">priority_high</span> High
+                    </button>
+</div>
+</div>
+<!-- Date & Time Card -->
+<button class="bg-surface-container-lowest border border-border rounded-xl p-5 flex flex-col justify-between items-start gap-4 hover:border-outline-variant hover:bg-surface-container-low transition-all text-left group">
+<div class="flex items-center gap-2 text-outline group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Schedule</span>
+</div>
+<div>
+<div class="font-body-md text-body-md text-on-surface font-medium">Oct 28</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-1">Reminder: 10:00 AM</div>
+</div>
+</button>
+<!-- Repeat Card -->
+<button class="bg-surface-container-lowest border border-border rounded-xl p-5 flex flex-col justify-between items-start gap-4 hover:border-outline-variant hover:bg-surface-container-low transition-all text-left group">
+<div class="flex items-center gap-2 text-outline group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">update</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Repeat</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface font-medium">Weekly</div>
+</button>
+<!-- Space/Category Card -->
+<button class="bg-surface-container-lowest border border-border rounded-xl p-5 flex flex-col justify-between items-start gap-4 hover:border-outline-variant hover:bg-surface-container-low transition-all text-left group">
+<div class="flex items-center gap-2 text-outline group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">folder_open</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Space</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md text-on-surface font-medium">Work &amp; Strategy</span>
+</div>
+</button>
+<!-- Tags Card -->
+<button class="bg-surface-container-lowest border border-border border-dashed rounded-xl p-5 flex flex-col justify-between items-start gap-4 hover:border-primary hover:bg-surface-container-low transition-all text-left group">
+<div class="flex items-center gap-2 text-outline group-hover:text-primary transition-colors">
+<span class="material-symbols-outlined">label</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Tags</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">add</span> Add tags...
+                </div>
+</button>
+<!-- Attachments (Full Width) -->
+<div class="sm:col-span-2 mt-2">
+<button class="w-full bg-surface-container-lowest border border-border border-dashed rounded-xl p-6 flex flex-col items-center justify-center gap-3 hover:border-primary hover:bg-surface-container-low transition-all group">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-outline group-hover:text-primary group-hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined text-2xl">attach_file</span>
+</div>
+<div class="text-center">
+<span class="font-body-md text-body-md text-on-surface block">Upload attachments</span>
+<span class="font-label-sm text-label-sm text-outline block mt-1">PDF, Images, or Documents</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Bottom spacing for mobile to ensure scroll clears floating elements if any -->
+<div class="h-12"></div>
+</main>
+<script>
+        // Simple auto-resize for textarea to maintain Distraction-Free feel
+        const tx = document.getElementsByTagName("textarea");
+        for (let i = 0; i < tx.length; i++) {
+            tx[i].setAttribute("style", "height:" + (tx[i].scrollHeight) + "px;overflow-y:hidden;");
+            tx[i].addEventListener("input", OnInput, false);
+        }
+
+        function OnInput() {
+            this.style.height = 0;
+            this.style.height = (this.scrollHeight) + "px";
+        }
+    </script>
+</body></html>

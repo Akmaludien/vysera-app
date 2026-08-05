@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Initial Setup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "primary": "#3525cd",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "tertiary-fixed": "#ffdbcc",
+                    "background": "#faf8ff",
+                    "surface-container-high": "#e2e7ff",
+                    "tertiary-container": "#a44100",
+                    "surface-tint": "#4d44e3",
+                    "on-tertiary": "#ffffff",
+                    "muted-text": "#64748B",
+                    "on-error-container": "#93000a",
+                    "on-background": "#131b2e",
+                    "surface-container-low": "#f2f3ff",
+                    "surface-bright": "#faf8ff",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "on-primary-container": "#dad7ff",
+                    "inverse-surface": "#283044",
+                    "secondary-container": "#d0e1fb",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#dae2fd",
+                    "on-tertiary-fixed-variant": "#7b2f00",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "primary-fixed": "#e2dfff",
+                    "surface-variant": "#dae2fd",
+                    "primary-container": "#4f46e5",
+                    "on-surface-variant": "#464555",
+                    "outline": "#777587",
+                    "on-surface": "#131b2e",
+                    "on-tertiary-fixed": "#351000",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#d2d9f4",
+                    "error": "#ba1a1a",
+                    "border": "#E2E8F0",
+                    "tertiary": "#7e3000",
+                    "surface": "#faf8ff",
+                    "on-secondary-container": "#54647a",
+                    "surface-container": "#eaedff",
+                    "secondary": "#505f76",
+                    "inverse-on-surface": "#eef0ff",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#c3c0ff",
+                    "outline-variant": "#c7c4d8",
+                    "tertiary-fixed-dim": "#ffb695",
+                    "on-secondary-fixed": "#0b1c30",
+                    "on-tertiary-container": "#ffd2be",
+                    "on-primary-fixed": "#0f0069"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "margin-tablet": "24px",
+                    "margin-mobile": "16px",
+                    "gutter": "16px",
+                    "margin-desktop": "48px",
+                    "container-max-width": "1200px"
+            },
+            "fontFamily": {
+                    "display-mobile": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "display": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "display-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-sm": [
+                            "13px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "500"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- Header -->
+<header class="w-full flex items-center justify-between px-margin-mobile md:px-margin-desktop py-4 sticky top-0 bg-background z-10">
+<button aria-label="Go back" class="p-2 -ml-2 rounded-full hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_back</span>
+</button>
+<div class="flex-1 max-w-[200px] mx-4">
+<div class="h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/3 rounded-full"></div>
+</div>
+<p class="font-label-sm text-label-sm text-muted-text text-center mt-2">Step 1 of 3</p>
+</div>
+<div class="w-10"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-2xl mx-auto px-margin-mobile md:px-margin-desktop pb-24 pt-8">
+<!-- Logo & Title -->
+<div class="mb-12 flex flex-col items-center md:items-start text-center md:text-left">
+<img alt="Vysera Logo" class="h-12 w-auto mb-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC42VYE4W0vMqifFR13WLSv0fpzwGoKki5dDe3RzL8vIhwHjDP1D7WEG5zblImWjZ6YM7Xidg9GIWQqXR7PdepJrKK2LfLlKkhyg6EOCQ0uDonM_ezzh4OR-gWTsfLRjAoDRfJ6YjVY0gNbrLz2FcDNiBGyCUZF2z7s0_G3L7fd_VMDvSUeQTfmYlK51H1AmJ3O4ajmCVATbTgojnrafQE55MaVD1JuVngyDOPQ5nDa8s-l9fDBcFG6xkkpIKzJPd0NrBI"/>
+<h1 class="font-display-mobile text-display-mobile md:font-display md:text-display font-semibold mb-3">Let's personalize your workspace</h1>
+<p class="font-body-md text-body-md text-muted-text max-w-md">A few quick preferences will help Vysera create your personal AI workspace.</p>
+</div>
+<!-- Form Sections -->
+<div class="space-y-8">
+<!-- Section 1 -->
+<div class="space-y-3">
+<label class="font-headline-lg text-headline-lg block" for="user-name">What should Vysera call you?</label>
+<input class="w-full bg-surface border border-border rounded-[16px] px-4 py-4 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow" id="user-name" placeholder="Enter your name" type="text"/>
+</div>
+<!-- Section 2 -->
+<div class="space-y-3">
+<label class="font-headline-lg text-headline-lg block" for="workspace-name">Default Workspace Name</label>
+<input class="w-full bg-surface border border-border rounded-[16px] px-4 py-4 font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow" id="workspace-name" placeholder="Personal Workspace" type="text"/>
+</div>
+<!-- Section 3 -->
+<div class="space-y-4 pt-4">
+<label class="font-headline-lg text-headline-lg block">Choose your primary focus</label>
+<div class="grid grid-cols-2 gap-4">
+<!-- Option 1: Selected -->
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="focus" type="radio" value="work"/>
+<div class="h-full bg-surface border-2 border-primary rounded-[16px] p-6 flex flex-col items-center justify-center text-center transition-all peer-hover:bg-surface-container-low">
+<span class="material-symbols-outlined text-primary mb-3 text-3xl">work</span>
+<span class="font-headline-lg text-headline-lg text-primary">Work</span>
+</div>
+</label>
+<!-- Option 2 -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="focus" type="radio" value="study"/>
+<div class="h-full bg-surface border border-border rounded-[16px] p-6 flex flex-col items-center justify-center text-center transition-all peer-hover:bg-surface-container-low peer-checked:border-2 peer-checked:border-primary peer-checked:bg-surface-container-low">
+<span class="material-symbols-outlined text-muted-text mb-3 text-3xl peer-checked:text-primary">menu_book</span>
+<span class="font-headline-lg text-headline-lg text-on-surface peer-checked:text-primary">Study</span>
+</div>
+</label>
+<!-- Option 3 -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="focus" type="radio" value="personal"/>
+<div class="h-full bg-surface border border-border rounded-[16px] p-6 flex flex-col items-center justify-center text-center transition-all peer-hover:bg-surface-container-low peer-checked:border-2 peer-checked:border-primary peer-checked:bg-surface-container-low">
+<span class="material-symbols-outlined text-muted-text mb-3 text-3xl peer-checked:text-primary">person</span>
+<span class="font-headline-lg text-headline-lg text-on-surface peer-checked:text-primary">Personal</span>
+</div>
+</label>
+<!-- Option 4 -->
+<label class="cursor-pointer">
+<input class="peer sr-only" name="focus" type="radio" value="mixed"/>
+<div class="h-full bg-surface border border-border rounded-[16px] p-6 flex flex-col items-center justify-center text-center transition-all peer-hover:bg-surface-container-low peer-checked:border-2 peer-checked:border-primary peer-checked:bg-surface-container-low">
+<span class="material-symbols-outlined text-muted-text mb-3 text-3xl peer-checked:text-primary">category</span>
+<span class="font-headline-lg text-headline-lg text-on-surface peer-checked:text-primary">Mixed</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Actions -->
+<div class="fixed bottom-0 left-0 w-full bg-background border-t border-border p-4 px-margin-mobile md:px-margin-desktop z-20 flex flex-col md:flex-row-reverse md:justify-start items-center gap-4">
+<button class="w-full md:w-auto bg-primary text-on-primary font-body-md text-body-md font-medium rounded-full py-3 px-8 hover:opacity-90 transition-opacity flex-shrink-0">
+            Continue
+        </button>
+<button class="w-full md:w-auto text-muted-text hover:text-on-surface font-body-md text-body-md font-medium py-3 px-8 transition-colors flex-shrink-0">
+            Skip for now
+        </button>
+</div>
+<script>
+        // Simple script to handle radio button visual state updates if needed beyond CSS peer
+        const radios = document.querySelectorAll('input[name="focus"]');
+        radios.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                // Reset all icons and texts to default
+                document.querySelectorAll('input[name="focus"] ~ div span.material-symbols-outlined').forEach(icon => {
+                    icon.classList.remove('text-primary');
+                    icon.classList.add('text-muted-text');
+                });
+                document.querySelectorAll('input[name="focus"] ~ div span:not(.material-symbols-outlined)').forEach(text => {
+                    text.classList.remove('text-primary');
+                    text.classList.add('text-on-surface');
+                });
+
+                // Set active for current
+                const activeContainer = e.target.nextElementSibling;
+                const activeIcon = activeContainer.querySelector('.material-symbols-outlined');
+                const activeText = activeContainer.querySelector('span:not(.material-symbols-outlined)');
+                
+                activeIcon.classList.remove('text-muted-text');
+                activeIcon.classList.add('text-primary');
+                
+                activeText.classList.remove('text-on-surface');
+                activeText.classList.add('text-primary');
+            });
+        });
+    </script>
+</body></html>

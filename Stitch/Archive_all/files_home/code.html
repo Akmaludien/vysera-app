@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Files Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#351000",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#283044",
+                      "secondary-container": "#d0e1fb",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-surface": "#131b2e",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f2f3ff",
+                      "tertiary": "#7e3000",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#c7c4d8",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#eaedff",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "on-background": "#131b2e",
+                      "tertiary-container": "#a44100",
+                      "surface-bright": "#faf8ff",
+                      "secondary": "#505f76",
+                      "tertiary-fixed": "#ffdbcc",
+                      "muted-text": "#64748B",
+                      "surface-dim": "#d2d9f4",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "primary-fixed": "#e2dfff",
+                      "on-primary-container": "#dad7ff",
+                      "outline": "#777587",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "primary": "#3525cd",
+                      "primary-container": "#4f46e5",
+                      "background": "#faf8ff",
+                      "on-secondary-container": "#54647a",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-high": "#e2e7ff",
+                      "secondary-fixed": "#d3e4fe",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#0b1c30",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#464555",
+                      "border": "#E2E8F0",
+                      "surface-variant": "#dae2fd",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "inverse-primary": "#c3c0ff",
+                      "inverse-on-surface": "#eef0ff",
+                      "on-primary-fixed": "#0f0069",
+                      "surface-tint": "#4d44e3",
+                      "surface-container-highest": "#dae2fd",
+                      "surface": "#faf8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "container-max-width": "1200px",
+                      "margin-tablet": "24px",
+                      "margin-mobile": "16px",
+                      "gutter": "16px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "display": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "display-mobile": ["Inter"]
+              },
+              "fontSize": {
+                      "display": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "label-sm": ["13px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "display-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "400"}]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased pb-32">
+<!-- Top App Bar - Mobile/Desktop Responsive -->
+<header class="sticky top-0 w-full z-40 bg-surface/90 backdrop-blur-md">
+<div class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface cursor-pointer md:hidden">menu</span>
+<h1 class="font-headline-lg text-headline-lg font-bold tracking-tight text-on-surface">Files</h1>
+</div>
+<!-- Desktop Nav Cluster -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Today</a>
+<a class="font-label-sm text-label-sm flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1" href="#">Spaces</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Capture</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">AI</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors rounded-full p-2 hover:bg-surface-variant">account_circle</span>
+</div>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop pt-6 flex flex-col gap-8 md:gap-12">
+<!-- Search Section -->
+<section class="w-full">
+<div class="relative w-full md:max-w-2xl mx-auto">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 bg-surface border border-border rounded-[16px] text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-0 focus:border-primary focus:border-2 transition-all font-body-md" placeholder="Search your files..." type="text"/>
+</div>
+</section>
+<!-- Category Pills (Horizontal Scroll) -->
+<section class="w-full overflow-x-auto no-scrollbar pb-2">
+<div class="flex gap-3 px-1">
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-primary-container text-primary font-label-sm text-label-sm transition-all active:scale-95 border border-transparent">All</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface text-secondary border border-border font-label-sm text-label-sm hover:bg-surface-variant transition-all active:scale-95">Documents</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface text-secondary border border-border font-label-sm text-label-sm hover:bg-surface-variant transition-all active:scale-95">Images</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface text-secondary border border-border font-label-sm text-label-sm hover:bg-surface-variant transition-all active:scale-95">PDFs</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface text-secondary border border-border font-label-sm text-label-sm hover:bg-surface-variant transition-all active:scale-95">Audio</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface text-secondary border border-border font-label-sm text-label-sm hover:bg-surface-variant transition-all active:scale-95">Video</button>
+</div>
+</section>
+<!-- AI Suggested Gallery -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">AI Suggested Files</h2>
+</div>
+<div class="flex overflow-x-auto gap-6 no-scrollbar pb-4 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0">
+<!-- Card 1 -->
+<div class="flex-shrink-0 w-72 bg-surface border border-border rounded-[16px] p-4 flex flex-col gap-3 group hover:border-primary/50 transition-colors cursor-pointer">
+<div class="w-full h-32 rounded-lg bg-surface-variant relative overflow-hidden flex items-center justify-center">
+<img class="object-cover w-full h-full opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A clean, minimalist 3D rendering of a generic financial chart and graphs with an upward trending line. High key lighting, modern white aesthetic, subtle cool blue accents, conveying professionalism and business growth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5tYPpXKE93oRw3WMVs78Siwds4dFhNzrfEbufhSBNXHb8CkL3dCTgQebUIicnDltZrQWXujgwUZ1nRazNehF8j3GmUkGNfJRILnt61Fze_EUrTJ7huLsu572K78F0LfmgvdoQDBb0piz0NFL6KyheJxUtZ1pliLYuqiUZCn5b8hHPLVBect3-WJMiJD8aTLS_8LhHEuGC6Bh9T_kel05rYZqvNtA8JroHUWvMeptZ2TqQ7O8qpXN25w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+<span class="material-symbols-outlined absolute top-2 right-2 text-white bg-black/30 rounded-full p-1 text-sm backdrop-blur-sm">insert_chart</span>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Q4_Financial_Projections.xlsx</h3>
+<p class="font-label-sm text-label-sm text-secondary truncate mt-1 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>
+                            Related to Q4 Planning
+                        </p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex-shrink-0 w-72 bg-surface border border-border rounded-[16px] p-4 flex flex-col gap-3 group hover:border-primary/50 transition-colors cursor-pointer">
+<div class="w-full h-32 rounded-lg bg-surface-variant relative overflow-hidden flex items-center justify-center">
+<img class="object-cover w-full h-full opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A serene, minimalist digital illustration of a stylized landscape. Soft pastel colors, predominantly light blues and greys, flat design style, conveying a sense of calm and clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9bhxQYvC2uU3XOX1S0od5ZqQ-Mr1XHq8zu6zpWJwVihS8vnDMNKP87N4BvRY3OZ1maW31CV0g4MzaaiMkGk57Qe2XsFQsT_0qMVyA1gnO6-HaGjI-IXluQJTiF1C8QpZo9afR1m_5YZXHfe-sGlspKcYPZDcCVz0WpCy1VaFkC9n9-Qb7KsZ0hHypTR65Je-N0yT1kqmDJL7y_xef62ePo3cKXJAGfJ6U0XoDxtPQ0c8RG5Pl47gLdg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+<span class="material-symbols-outlined absolute top-2 right-2 text-white bg-black/30 rounded-full p-1 text-sm backdrop-blur-sm">image</span>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Hero_Banner_Draft_v2.png</h3>
+<p class="font-label-sm text-label-sm text-secondary truncate mt-1 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>
+                            Recently viewed by Design Team
+                        </p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex-shrink-0 w-72 bg-surface border border-border rounded-[16px] p-4 flex flex-col gap-3 group hover:border-primary/50 transition-colors cursor-pointer">
+<div class="w-full h-32 rounded-lg bg-surface-variant relative overflow-hidden flex items-center justify-center">
+<div class="w-full h-full bg-surface-container-high flex flex-col p-4 gap-2">
+<div class="h-2 bg-outline-variant/30 rounded w-3/4"></div>
+<div class="h-2 bg-outline-variant/30 rounded w-full"></div>
+<div class="h-2 bg-outline-variant/30 rounded w-5/6"></div>
+</div>
+<span class="material-symbols-outlined absolute top-2 right-2 text-on-surface-variant bg-surface/80 rounded-full p-1 text-sm backdrop-blur-sm">description</span>
+</div>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Project_Alpha_Brief.docx</h3>
+<p class="font-label-sm text-label-sm text-secondary truncate mt-1 flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container inline-block"></span>
+                            Upcoming meeting prep
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Layout Grid for Recent Files & Storage -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Recent Files List -->
+<section class="lg:col-span-2 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Recent Files</h2>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors">View All</button>
+</div>
+<div class="flex flex-col gap-3">
+<!-- File Item 1 -->
+<div class="group flex items-center p-4 bg-surface border border-border rounded-[16px] hover:border-primary/30 hover:bg-surface-bright transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 mr-4 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div class="flex-grow min-w-0">
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Q3_Marketing_Report_Final.pdf</h3>
+<p class="font-label-sm text-label-sm text-muted-text mt-0.5">2.4 MB • Edited 2 mins ago</p>
+</div>
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- File Item 2 -->
+<div class="group flex items-center p-4 bg-surface border border-border rounded-[16px] hover:border-primary/30 hover:bg-surface-bright transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-secondary-container flex items-center justify-center text-secondary shrink-0 mr-4 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">image</span>
+</div>
+<div class="flex-grow min-w-0">
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold truncate">IMG_8492_Retouched.jpg</h3>
+<p class="font-label-sm text-label-sm text-muted-text mt-0.5">4.1 MB • Edited 15 mins ago</p>
+</div>
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- File Item 3 -->
+<div class="group flex items-center p-4 bg-surface border border-border rounded-[16px] hover:border-primary/30 hover:bg-surface-bright transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 mr-4 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex-grow min-w-0">
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Weekly_Standup_Notes.docx</h3>
+<p class="font-label-sm text-label-sm text-muted-text mt-0.5">18 KB • Edited 1 hour ago</p>
+</div>
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- File Item 4 -->
+<div class="group flex items-center p-4 bg-surface border border-border rounded-[16px] hover:border-primary/30 hover:bg-surface-bright transition-all cursor-pointer">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0 mr-4 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">folder_open</span>
+</div>
+<div class="flex-grow min-w-0">
+<h3 class="font-label-sm text-label-sm text-on-surface font-semibold truncate">Design_Assets_2024</h3>
+<p class="font-label-sm text-label-sm text-muted-text mt-0.5">14 items • Edited Yesterday</p>
+</div>
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Storage Widget -->
+<section class="lg:col-span-1">
+<div class="bg-surface border border-border rounded-[16px] p-6 flex flex-col gap-6 sticky top-24">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-3xl">cloud</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Storage</h2>
+</div>
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-headline-lg text-headline-lg text-on-surface">85% <span class="font-body-md text-body-md text-secondary ml-1">used</span></span>
+<span class="font-label-sm text-label-sm text-muted-text">85 GB / 100 GB</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000 ease-out" style="width: 85%;"></div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-label-sm text-secondary">Documents</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">42 GB</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary">Media</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">28 GB</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-surface-variant"></span>
+<span class="font-label-sm text-label-sm text-secondary">Other</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">15 GB</span>
+</div>
+</div>
+<button class="w-full py-3 mt-2 border border-border rounded-full text-primary font-label-sm text-label-sm hover:bg-surface-variant transition-colors">Manage Storage</button>
+</div>
+</section>
+</div>
+</main>
+<!-- Floating Action Button (FAB) -->
+<button aria-label="Upload File" class="fixed bottom-24 right-4 md:right-8 w-14 h-14 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-[0_4px_14px_0_rgba(79,70,229,0.39)] hover:bg-primary-container hover:scale-105 transition-all z-50 group md:bottom-8">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-90 transition-transform duration-300">add</span>
+</button>
+<!-- Bottom Navigation Bar - Mobile Only -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 bg-surface px-unit border-t border-border/50 shadow-[0_-4px_16px_rgba(0,0,0,0.02)]">
+<a class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">today</span>
+<span class="font-label-sm text-[11px] font-medium tracking-wide">Today</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1.5 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="font-label-sm text-[11px] font-medium tracking-wide">Spaces</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">add</span>
+<span class="font-label-sm text-[11px] font-medium tracking-wide">Capture</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">auto_awesome</span>
+<span class="font-label-sm text-[11px] font-medium tracking-wide">AI</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined mb-1 text-[24px]">settings</span>
+<span class="font-label-sm text-[11px] font-medium tracking-wide">Settings</span>
+</a>
+</nav>
+</body></html>

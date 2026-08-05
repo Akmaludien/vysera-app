@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Loading State - Vysera</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration from Design System -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#c7c4d8",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "background": "#faf8ff",
+                    "border": "#E2E8F0",
+                    "secondary": "#505f76",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "surface": "#faf8ff",
+                    "on-tertiary-container": "#ffd2be",
+                    "on-tertiary-fixed-variant": "#7b2f00",
+                    "on-primary-fixed": "#0f0069",
+                    "surface-container-low": "#f2f3ff",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "inverse-primary": "#c3c0ff",
+                    "on-error": "#ffffff",
+                    "on-surface": "#131b2e",
+                    "surface-container-highest": "#dae2fd",
+                    "tertiary-fixed": "#ffdbcc",
+                    "on-secondary-container": "#54647a",
+                    "inverse-on-surface": "#eef0ff",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#4d44e3",
+                    "surface-container": "#eaedff",
+                    "on-surface-variant": "#464555",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#d0e1fb",
+                    "muted-text": "#64748B",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#e2dfff",
+                    "surface-bright": "#faf8ff",
+                    "surface-container-high": "#e2e7ff",
+                    "on-primary": "#ffffff",
+                    "on-background": "#131b2e",
+                    "tertiary-fixed-dim": "#ffb695",
+                    "tertiary": "#7e3000",
+                    "surface-dim": "#d2d9f4",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#4f46e5",
+                    "inverse-surface": "#283044",
+                    "on-tertiary-fixed": "#351000",
+                    "tertiary-container": "#a44100",
+                    "outline": "#777587",
+                    "secondary-fixed": "#d3e4fe",
+                    "surface-variant": "#dae2fd",
+                    "primary": "#3525cd",
+                    "on-secondary-fixed": "#0b1c30",
+                    "on-primary-container": "#dad7ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-tablet": "24px",
+                    "gutter": "16px",
+                    "unit": "4px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "container-max-width": "1200px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "display-mobile": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ],
+                    "display": [
+                            "Inter"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "13px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "500"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom Pulse Animation for Logo */
+        @keyframes subtle-pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.05);
+                opacity: 0.8;
+            }
+        }
+        .animate-subtle-pulse {
+            animation: subtle-pulse 3s ease-in-out infinite;
+        }
+
+        /* Material 3 Circular Loading Indicator Animation */
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+        @keyframes dash {
+            0% { stroke-dasharray: 1, 200; stroke-dashoffset: 0; }
+            50% { stroke-dasharray: 90, 200; stroke-dashoffset: -35px; }
+            100% { stroke-dasharray: 90, 200; stroke-dashoffset: -124px; }
+        }
+        .circular-loader {
+            animation: spin 2s linear infinite;
+        }
+        .circular-loader-path {
+            stroke: currentColor;
+            stroke-dasharray: 1, 200;
+            stroke-dashoffset: 0;
+            stroke-linecap: round;
+            animation: dash 1.5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface min-h-screen flex flex-col items-center justify-between p-margin-mobile md:p-margin-desktop font-body-md overflow-hidden antialiased">
+<!-- Top Space for Balance -->
+<div class="h-16 md:h-24 w-full flex-shrink-0"></div>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col items-center justify-center w-full max-w-container-max-width mx-auto text-center z-10 px-gutter">
+<!-- Logo and Loading Container -->
+<div class="relative flex flex-col items-center justify-center mb-12">
+<!-- Circular Loading Indicator (Material 3 Style) -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<svg class="circular-loader w-40 h-40 text-primary opacity-20" viewbox="25 25 50 50">
+<circle class="circular-loader-path" cx="50" cy="50" fill="none" r="20" stroke-width="2"></circle>
+</svg>
+</div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<svg class="circular-loader w-48 h-48 text-primary-fixed-dim opacity-40" style="animation-direction: reverse; animation-duration: 3s;" viewbox="25 25 50 50">
+<circle class="circular-loader-path" cx="50" cy="50" fill="none" r="24" stroke-width="1"></circle>
+</svg>
+</div>
+<!-- Logo -->
+<div class="w-32 h-32 md:w-40 md:h-40 rounded-[24px] overflow-hidden bg-surface flex items-center justify-center relative z-10 shadow-sm border border-border animate-subtle-pulse">
+<img alt="Vysera Logo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWibfOAPRbc7o5u71rzAuDC2SuENQnH1DpGS5D2KIRbFr2Zpvi25OdyAMSvoM_LKBv3quDGzi-6hcQJeS1m0w7dgAy3-zSHlcfRRl9b30Q9NcoaUhf0maQtYh-VctkdW4vHwX1EhuL3117B11PUGB-_DvfMot0bQm5mVAxwQrmEkOMOU61lNL03L6EFhBO08JwGDtxh-Yk5LdolHhmNNrpGhxOofjDyewtAgz7Zn0tRwbYB9m1Ha5WnBQsY5TWSfS9PKM"/>
+</div>
+</div>
+<!-- Typography -->
+<div class="max-w-lg space-y-6">
+<h1 class="font-display-mobile md:font-display text-display-mobile md:text-display text-on-surface tracking-tight">
+                Preparing your workspace...
+            </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mx-auto leading-relaxed">
+                Vysera is organizing your workspace and loading your AI experience.
+            </p>
+</div>
+</main>
+<!-- Bottom Status Text -->
+<footer class="w-full text-center pb-8 flex-shrink-0 z-10">
+<p class="font-label-sm text-label-sm text-muted-text uppercase tracking-widest">
+            Please wait a moment...
+        </p>
+</footer>
+</body></html>

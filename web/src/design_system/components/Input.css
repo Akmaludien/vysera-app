@@ -1,0 +1,65 @@
+/* ==========================================================================
+   VYSERA FORM & INPUT SYSTEM v1.0
+   ========================================================================== */
+
+.vys-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  width: 100%;
+}
+
+.vys-field__label {
+  font-size: var(--font-label-sm-size);
+  font-weight: var(--font-label-sm-weight);
+  color: var(--color-on-surface);
+  letter-spacing: var(--font-label-sm-ls);
+}
+
+.vys-field__wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.vys-input {
+  width: 100%;
+  padding: 10px 16px;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-body-md-size);
+  color: var(--color-on-surface);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full); /* Full pill radius for input elements */
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.vys-input::placeholder {
+  color: var(--color-muted-light);
+}
+
+.vys-input:hover {
+  border-color: var(--color-border-strong);
+}
+
+.vys-input:focus {
+  border-color: var(--color-primary);
+  background-color: var(--color-surface-elevated);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.vys-input--icon-leading {
+  padding-left: 44px;
+}
+
+.vys-field__icon-leading {
+  position: absolute;
+  left: 14px;
+  color: var(--color-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}

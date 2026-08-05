@@ -1,0 +1,123 @@
+/* ==========================================================================
+   VYSERA NOTES ENGINE UI v1.0
+   ========================================================================== */
+
+.vys-notes-container {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: var(--space-lg);
+  min-height: calc(100vh - 140px);
+}
+
+@media (max-width: 768px) {
+  .vys-notes-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.vys-notes-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.vys-notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  max-height: calc(100vh - 260px);
+  padding-right: 4px;
+}
+
+.vys-note-card {
+  padding: 14px;
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.vys-note-card:hover {
+  border-color: var(--color-border-strong);
+  transform: translateY(-1px);
+}
+
+.vys-note-card--active {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+.vys-note-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.vys-note-card__title {
+  font-weight: 600;
+  font-size: var(--font-body-md-size);
+  color: var(--color-on-surface);
+}
+
+.vys-note-card__snippet {
+  font-size: var(--font-label-sm-size);
+  color: var(--color-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.vys-note-editor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xxl);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.vys-note-editor__title-input {
+  font-family: var(--font-family-display);
+  font-size: 24px;
+  font-weight: 700;
+  border: none;
+  background: transparent;
+  color: var(--color-on-surface);
+  outline: none;
+  width: 100%;
+}
+
+.vys-note-editor__content-input {
+  width: 100%;
+  min-height: 320px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-md);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-body-md-size);
+  line-height: 1.6;
+  color: var(--color-on-surface);
+  background-color: var(--color-surface);
+  outline: none;
+  resize: vertical;
+}
+
+.vys-note-editor__content-input:focus {
+  border-color: var(--color-primary);
+}
+
+.vys-attachments-box {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

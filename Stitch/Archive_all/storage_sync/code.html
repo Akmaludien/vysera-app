@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Storage &amp; Sync</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#351000",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#283044",
+                      "secondary-container": "#d0e1fb",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-surface": "#131b2e",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f2f3ff",
+                      "tertiary": "#7e3000",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#c7c4d8",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#eaedff",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "on-background": "#131b2e",
+                      "tertiary-container": "#a44100",
+                      "surface-bright": "#faf8ff",
+                      "secondary": "#505f76",
+                      "tertiary-fixed": "#ffdbcc",
+                      "muted-text": "#64748B",
+                      "surface-dim": "#d2d9f4",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "primary-fixed": "#e2dfff",
+                      "on-primary-container": "#dad7ff",
+                      "outline": "#777587",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "primary": "#3525cd",
+                      "primary-container": "#4f46e5",
+                      "background": "#faf8ff",
+                      "on-secondary-container": "#54647a",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-high": "#e2e7ff",
+                      "secondary-fixed": "#d3e4fe",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#0b1c30",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#464555",
+                      "border": "#E2E8F0",
+                      "surface-variant": "#dae2fd",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "inverse-primary": "#c3c0ff",
+                      "inverse-on-surface": "#eef0ff",
+                      "on-primary-fixed": "#0f0069",
+                      "surface-tint": "#4d44e3",
+                      "surface-container-highest": "#dae2fd",
+                      "surface": "#faf8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "container-max-width": "1200px",
+                      "margin-tablet": "24px",
+                      "margin-mobile": "16px",
+                      "gutter": "16px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "display": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "display-mobile": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Custom Switch Styles for M3 look */
+        .toggle-switch {
+            position: relative;
+            display: inline-block;
+            width: 52px;
+            height: 32px;
+        }
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #E2E8F0; /* Slate 200 */
+            transition: .3s;
+            border-radius: 32px;
+            border: 2px solid #94A3B8; /* Slate 400 for outline */
+        }
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 24px;
+            width: 24px;
+            left: 2px;
+            bottom: 2px;
+            background-color: #64748B; /* Slate 500 */
+            transition: .3s;
+            border-radius: 50%;
+        }
+        input:checked + .slider {
+            background-color: #3525cd; /* Primary */
+            border-color: #3525cd;
+        }
+        input:checked + .slider:before {
+            transform: translateX(20px);
+            background-color: #ffffff;
+            height: 28px;
+            width: 28px;
+            left: -1px;
+            bottom: 0px;
+        }
+        input:focus + .slider {
+            box-shadow: 0 0 1px #3525cd;
+        }
+
+        /* Hide scrollbar for cleaner look */
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md font-sans antialiased pb-32">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full bg-surface z-50 border-b border-border transition-colors duration-200 ease-in-out flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full z-50">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-primary/5 rounded-full text-on-surface-variant transition-colors duration-200 ease-in-out">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-lg text-headline-lg font-semibold text-on-surface md:font-display md:text-display">Storage &amp; Sync</h1>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-24 px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto space-y-12 pb-24">
+<!-- Storage Usage Section -->
+<section class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg font-semibold text-on-surface">Storage Usage</h2>
+<div class="bg-surface-container-lowest border border-border rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-8">
+<!-- Circular Chart Representation -->
+<div class="relative w-48 h-48 flex-shrink-0">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 36 36">
+<!-- Background Circle -->
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3"></path>
+<!-- Documents -->
+<path class="text-primary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="45, 100" stroke-width="3"></path>
+<!-- Media -->
+<path class="text-secondary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="25, 100" stroke-dashoffset="-45" stroke-width="3"></path>
+<!-- System -->
+<path class="text-tertiary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="15, 100" stroke-dashoffset="-70" stroke-width="3"></path>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-headline-lg text-headline-lg font-semibold text-on-surface">85%</span>
+<span class="font-label-sm text-label-sm text-muted-text uppercase tracking-widest mt-1">Used</span>
+</div>
+</div>
+<!-- Legend & Details -->
+<div class="flex-grow w-full space-y-4">
+<div class="flex justify-between items-center pb-4 border-b border-border">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<span class="font-body-md text-body-md text-on-surface">Documents</span>
+</div>
+<span class="font-body-md text-body-md text-muted-text">45 GB</span>
+</div>
+<div class="flex justify-between items-center pb-4 border-b border-border">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-secondary"></div>
+<span class="font-body-md text-body-md text-on-surface">Media &amp; Images</span>
+</div>
+<span class="font-body-md text-body-md text-muted-text">25 GB</span>
+</div>
+<div class="flex justify-between items-center pb-4 border-b border-border">
+<div class="flex items-center gap-3">
+<div class="w-3 h-3 rounded-full bg-tertiary"></div>
+<span class="font-body-md text-body-md text-on-surface">System &amp; Cache</span>
+</div>
+<span class="font-body-md text-body-md text-muted-text">15 GB</span>
+</div>
+<div class="flex justify-between items-center pt-2">
+<span class="font-body-md text-body-md text-on-surface font-semibold">Total Available</span>
+<span class="font-body-md text-body-md text-primary font-semibold">100 GB</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Cloud Sync Section -->
+<section class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg font-semibold text-on-surface">Cloud Sync Providers</h2>
+<div class="bg-surface-container-lowest border border-border rounded-xl flex flex-col">
+<!-- Google Drive -->
+<div class="p-6 flex items-center justify-between border-b border-border hover:bg-surface-container-low transition-colors duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-primary">
+<span class="material-symbols-outlined" data-icon="cloud">cloud</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Google Drive</h3>
+<p class="font-label-sm text-label-sm text-muted-text">Last synced 2 hours ago</p>
+</div>
+</div>
+<label class="toggle-switch">
+<input checked="" type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+<!-- OneDrive -->
+<div class="p-6 flex items-center justify-between border-b border-border hover:bg-surface-container-low transition-colors duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-secondary">
+<span class="material-symbols-outlined" data-icon="cloud_sync">cloud_sync</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">OneDrive</h3>
+<p class="font-label-sm text-label-sm text-muted-text">Not connected</p>
+</div>
+</div>
+<label class="toggle-switch">
+<input type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+<!-- Dropbox -->
+<div class="p-6 flex items-center justify-between hover:bg-surface-container-low transition-colors duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container flex items-center justify-center rounded-full text-secondary">
+<span class="material-symbols-outlined" data-icon="folder_zip">folder_zip</span>
+</div>
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Dropbox</h3>
+<p class="font-label-sm text-label-sm text-muted-text">Not connected</p>
+</div>
+</div>
+<label class="toggle-switch">
+<input type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+</div>
+</section>
+<!-- Offline & Quality Section -->
+<section class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg font-semibold text-on-surface">Offline &amp; Quality Preferences</h2>
+<div class="bg-surface-container-lowest border border-border rounded-xl flex flex-col p-6 space-y-8">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Sync over WiFi only</h3>
+<p class="font-label-sm text-label-sm text-muted-text mt-1">Save cellular data by pausing sync</p>
+</div>
+<label class="toggle-switch">
+<input checked="" type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+<div class="h-px bg-border w-full"></div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Auto Backup</h3>
+<p class="font-label-sm text-label-sm text-muted-text mt-1">Daily backup of essential settings</p>
+</div>
+<label class="toggle-switch">
+<input checked="" type="checkbox"/>
+<span class="slider"></span>
+</label>
+</div>
+<div class="h-px bg-border w-full"></div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Upload Quality</h3>
+<p class="font-label-sm text-label-sm text-muted-text mt-1">Choose resolution for uploaded media</p>
+</div>
+<select class="bg-surface border border-border text-on-surface font-body-md text-body-md rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent min-w-[200px]">
+<option value="original">Original Quality (Large)</option>
+<option selected="" value="optimized">Storage Saver (Recommended)</option>
+<option value="low">Fast Sync (Low Res)</option>
+</select>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Action Area -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-md border-t border-border p-4 md:p-6 flex justify-center z-40">
+<button class="bg-primary hover:bg-primary-container text-on-primary font-body-md text-body-md font-semibold py-4 px-12 rounded-full w-full max-w-sm transition-colors duration-200 active:scale-95 shadow-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="sync">sync</span>
+            Sync Now
+        </button>
+</div>
+<!-- Bottom Navigation (Hidden as per settings context rule, keeping structure commented for reference if needed globally, but suppressed here to prioritize canvas) -->
+<!-- Suppressed: Settings page is a task-focused/destination page where global nav is hidden -->
+</body></html>

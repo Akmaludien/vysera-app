@@ -1,0 +1,47 @@
+/* ==========================================================================
+   VYSERA BADGE & CHIP SYSTEM v1.0
+   ========================================================================== */
+
+.vys-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-label-sm-size);
+  font-weight: var(--font-label-sm-weight);
+  letter-spacing: var(--font-label-sm-ls);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.vys-badge--primary {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.vys-badge--teal {
+  background-color: rgba(13, 148, 136, 0.12);
+  color: var(--color-accent-teal);
+}
+
+.vys-badge--amber {
+  background-color: rgba(217, 119, 6, 0.12);
+  color: var(--color-accent-amber);
+}
+
+.vys-badge--rose {
+  background-color: rgba(225, 29, 72, 0.12);
+  color: var(--color-accent-rose);
+}
+
+.vys-badge--emerald {
+  background-color: rgba(5, 150, 105, 0.12);
+  color: var(--color-accent-emerald);
+}
+
+.vys-badge--muted {
+  background-color: var(--color-border);
+  color: var(--color-muted);
+}

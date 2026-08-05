@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Appearance &amp; Personalization - Vysera</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#505f76",
+                        "border": "#E2E8F0",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "error": "#ba1a1a",
+                        "on-background": "#131b2e",
+                        "surface-container-low": "#f2f3ff",
+                        "primary-container": "#4f46e5",
+                        "surface-container": "#eaedff",
+                        "outline-variant": "#c7c4d8",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#faf8ff",
+                        "surface-variant": "#dae2fd",
+                        "background": "#faf8ff",
+                        "primary": "#3525cd",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#54647a",
+                        "inverse-on-surface": "#eef0ff",
+                        "on-primary-fixed": "#0f0069",
+                        "inverse-primary": "#c3c0ff",
+                        "muted-text": "#64748B",
+                        "on-surface-variant": "#464555",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "surface": "#faf8ff",
+                        "surface-container-highest": "#dae2fd",
+                        "surface-dim": "#d2d9f4",
+                        "inverse-surface": "#283044",
+                        "on-surface": "#131b2e",
+                        "surface-tint": "#4d44e3",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-secondary-fixed": "#0b1c30",
+                        "secondary-fixed": "#d3e4fe",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#7e3000",
+                        "secondary-container": "#d0e1fb",
+                        "surface-container-high": "#e2e7ff",
+                        "on-tertiary-fixed": "#351000",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "primary-fixed": "#e2dfff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#dad7ff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#ffd2be",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "outline": "#777587",
+                        "tertiary-container": "#a44100",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-tablet": "24px",
+                        "gutter": "16px",
+                        "container-max-width": "1200px",
+                        "margin-desktop": "48px",
+                        "unit": "4px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "display-mobile": ["Inter"],
+                        "display": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+        
+        /* Custom Toggle Switch Styles */
+        .toggle-checkbox:checked { right: 0; border-color: #4f46e5; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #4f46e5; }
+        .toggle-checkbox:checked + .toggle-label:after { transform: translateX(100%); border-color: white; }
+        .toggle-label { width: 44px; height: 24px; background-color: #E2E8F0; border-radius: 9999px; position: relative; cursor: pointer; transition: background-color .2s; }
+        .toggle-label:after { content: ''; position: absolute; top: 2px; left: 2px; width: 20px; height: 20px; background-color: white; border-radius: 50%; transition: transform .2s; }
+        
+        /* Range Slider Styles */
+        input[type=range] { -webkit-appearance: none; width: 100%; background: transparent; }
+        input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 24px; width: 24px; border-radius: 50%; background: #ffffff; border: 2px solid #4f46e5; cursor: pointer; margin-top: -10px; }
+        input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; background: #E2E8F0; border-radius: 2px; }
+        input[type=range]:focus::-webkit-slider-runnable-track { background: #E2E8F0; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col md:flex-row antialiased">
+<!-- Mobile TopAppBar -->
+<header class="md:hidden flex items-center justify-between px-margin-mobile h-16 w-full z-50 bg-background/80 backdrop-blur-md fixed top-0 border-b border-outline-variant flat no shadows transition-colors duration-200 ease-in-out">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A small circular avatar portrait of a modern professional, soft neutral lighting, light mode aesthetic, clean and minimal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVumU-OiVfaAQy6cDnlT15ytRicU7yJ3C688JhRLLMfzohllivTDcEZ1nlx07gFa1NeWyZNt7PIiAPG2iI2YA41GiI_T41UqBzwJBanULDE1peSInI9MKbBh8jxEXAD4_DrfhtcjlRTA4fIY9Qkx3uib02pCakkOcmRJLLzgQ7szE0kCvoZq0cIDS_NyWbTjrc0BYMCBgcgWBJEEgzS6xIS9FT7bF1xSi58ny-MuC1PdhO7baRBNxKJA"/>
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary">Vysera</span>
+</div>
+<button class="p-2 hover:bg-secondary-container/50 rounded-full text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">auto_awesome</span>
+</button>
+</header>
+<!-- Desktop NavigationDrawer -->
+<nav class="hidden md:flex flex-col h-full py-8 px-4 w-80 rounded-r-xl border-r border-outline-variant bg-surface flat no shadows fixed left-0 top-0 z-40">
+<div class="flex items-center gap-3 mb-8 px-4">
+<img class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-alt="A small circular avatar portrait of a modern professional, soft neutral lighting, light mode aesthetic, clean and minimal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuANm56mXVIbWjsJFRhOOFK_CCD92u8p-Elap4Um7KRS8GD066dxKNR5VHkOsxcYx3ubplnmNSihoAuIoC6jEGPAD6F-YQQDJcXXircC6DgfEyDXujMMT9X3nvmT9hhcr0XAZndln_wcJw2EL5WlOhAJs-u-i8nkBDtyGrmXaoiiHDJ2E_HXbNmWYeJYDEsQqS1nL47ycd9HcUYQ66D6d6Bmurwc6jYNLXz0wTF2h2n5dz58_Z4aaab_sA"/>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Julian Vane</h2>
+<p class="font-label-sm text-label-sm text-muted-text">Deep Work Mode</p>
+<p class="text-xs text-outline mt-1">Vysera OS v1.0</p>
+</div>
+</div>
+<ul class="flex flex-col gap-2 flex-grow">
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">person</span>
+                    Personal Space
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">work</span>
+                    Work Workspace
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+                    System Health
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">archive</span>
+                    Archive
+                </a>
+</li>
+</ul>
+<div class="mt-auto">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-container font-medium hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined">file_export</span>
+                Settings
+            </a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-grow pt-20 md:pt-8 px-margin-mobile md:px-margin-desktop md:ml-80 pb-24 md:pb-8 max-w-container-max-width mx-auto w-full overflow-y-auto">
+<header class="mb-12">
+<h1 class="font-display-mobile md:font-display text-display-mobile md:text-display text-on-background mb-2">Appearance</h1>
+<p class="font-body-md text-body-md text-muted-text">Personalize your Vysera interface.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Preview & High-Level Settings -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<!-- Preview Card -->
+<section class="bg-surface border border-border rounded-2xl p-6">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase mb-4 tracking-wider">Live Preview</h3>
+<div class="bg-surface-container-low border border-border rounded-xl p-4 shadow-sm h-48 flex flex-col relative overflow-hidden transition-all duration-300" id="preview-container">
+<!-- Simulated App Header -->
+<div class="flex justify-between items-center mb-6">
+<div class="w-8 h-8 bg-primary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container text-sm">spa</span>
+</div>
+<div class="flex gap-2">
+<div class="w-4 h-4 rounded-full bg-outline-variant"></div>
+<div class="w-4 h-4 rounded-full bg-outline-variant"></div>
+</div>
+</div>
+<!-- Simulated Content -->
+<div class="space-y-3">
+<div class="h-4 bg-outline-variant rounded w-3/4 opacity-50"></div>
+<div class="h-4 bg-outline-variant rounded w-1/2 opacity-50"></div>
+</div>
+<!-- Simulated Button -->
+<div class="mt-auto self-end px-4 py-2 bg-primary text-on-primary rounded-full text-xs font-medium transition-colors duration-300" id="preview-btn">
+                            Action
+                        </div>
+</div>
+</section>
+<!-- Theme Selection (Bento-style) -->
+<section class="bg-surface border border-border rounded-2xl p-6">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase mb-4 tracking-wider">Theme Mode</h3>
+<div class="grid grid-cols-3 gap-3">
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-primary bg-primary-container/10 text-primary transition-all">
+<span class="material-symbols-outlined mb-2 icon-fill">computer</span>
+<span class="font-body-md text-body-md text-sm">System</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-border bg-surface text-on-surface-variant hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined mb-2">light_mode</span>
+<span class="font-body-md text-body-md text-sm">Light</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 rounded-xl border border-border bg-inverse-surface text-inverse-on-surface transition-all">
+<span class="material-symbols-outlined mb-2 text-inverse-on-surface">dark_mode</span>
+<span class="font-body-md text-body-md text-sm">Dark</span>
+</button>
+</div>
+</section>
+<!-- Accent Color -->
+<section class="bg-surface border border-border rounded-2xl p-6">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase mb-4 tracking-wider">Accent Color</h3>
+<div class="flex flex-wrap gap-4">
+<!-- Indigo (Selected) -->
+<button class="w-12 h-12 rounded-full bg-[#4f46e5] flex items-center justify-center ring-2 ring-offset-2 ring-[#4f46e5] transition-all">
+<span class="material-symbols-outlined text-white text-lg">check</span>
+</button>
+<!-- Emerald -->
+<button class="w-12 h-12 rounded-full bg-[#10b981] flex items-center justify-center hover:scale-110 transition-transform"></button>
+<!-- Rose -->
+<button class="w-12 h-12 rounded-full bg-[#f43f5e] flex items-center justify-center hover:scale-110 transition-transform"></button>
+<!-- Amber -->
+<button class="w-12 h-12 rounded-full bg-[#f59e0b] flex items-center justify-center hover:scale-110 transition-transform"></button>
+<!-- Slate -->
+<button class="w-12 h-12 rounded-full bg-[#64748b] flex items-center justify-center hover:scale-110 transition-transform"></button>
+</div>
+<div class="mt-6 flex items-center justify-between">
+<div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Dynamic Color</p>
+<p class="font-label-sm text-label-sm text-muted-text mt-1">Extract accent from wallpaper.</p>
+</div>
+<div class="relative inline-block w-11 mr-2 align-middle select-none">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-outline-variant appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200" id="toggle-dynamic" name="toggle-dynamic" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-outline-variant cursor-pointer" for="toggle-dynamic"></label>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Layout & Interactions -->
+<div class="lg:col-span-7 flex flex-col gap-8">
+<!-- Typography -->
+<section class="bg-surface border border-border rounded-2xl p-6">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase mb-6 tracking-wider">Typography</h3>
+<div class="mb-8">
+<div class="flex justify-between items-center mb-4">
+<span class="font-body-md text-body-md text-sm text-on-surface-variant">A</span>
+<span class="font-body-md text-body-md text-on-surface">Default</span>
+<span class="font-headline-lg text-headline-lg text-on-surface">A</span>
+</div>
+<input class="w-full" max="5" min="1" type="range" value="3"/>
+</div>
+<div class="p-4 bg-surface-container-low rounded-xl border border-border">
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                            The quick brown fox jumps over the lazy dog. This text will adjust based on your font size selection, ensuring optimal readability across the entire operating system interface.
+                        </p>
+</div>
+</section>
+<!-- Home Layout -->
+<section class="bg-surface border border-border rounded-2xl p-6">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase mb-4 tracking-wider">Home Layout</h3>
+<div class="grid grid-cols-2 gap-4">
+<!-- Grid Option -->
+<div class="border-2 border-primary bg-primary-container/5 rounded-xl p-4 cursor-pointer flex flex-col gap-3 relative">
+<div class="absolute top-2 right-2 w-5 h-5 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[12px]">check</span>
+</div>
+<div class="grid grid-cols-2 gap-2 mb-2">
+<div class="h-16 bg-surface border border-border rounded-lg"></div>
+<div class="h-16 bg-surface border border-border rounded-lg"></div>
+<div class="h-16 bg-surface border border-border rounded-lg"></div>
+<div class="h-16 bg-surface border border-border rounded-lg"></div>
+</div>
+<p class="font-body-md text-body-md text-center font-medium text-primary">Grid View</p>
+</div>
+<!-- List Option -->
+<div class="border border-border hover:border-outline-variant bg-surface rounded-xl p-4 cursor-pointer flex flex-col gap-3 transition-colors">
+<div class="flex flex-col gap-2 mb-2">
+<div class="h-8 bg-surface-container-low border border-border rounded-lg"></div>
+<div class="h-8 bg-surface-container-low border border-border rounded-lg"></div>
+<div class="h-8 bg-surface-container-low border border-border rounded-lg"></div>
+<div class="h-8 bg-surface-container-low border border-border rounded-lg"></div>
+</div>
+<p class="font-body-md text-body-md text-center font-medium text-on-surface-variant">List View</p>
+</div>
+</div>
+</section>
+<!-- Motion & Animation -->
+<section class="bg-surface border border-border rounded-2xl p-6">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase mb-6 tracking-wider">Motion &amp; Effects</h3>
+<ul class="flex flex-col">
+<li class="flex items-center justify-between py-4 border-b border-border">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">animation</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Enable Animations</p>
+<p class="font-label-sm text-label-sm text-muted-text mt-1">Interface transitions and micro-interactions.</p>
+</div>
+</div>
+<div class="relative inline-block w-11 mr-2 align-middle select-none">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-outline-variant appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200" id="toggle-anim" name="toggle-anim" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-outline-variant cursor-pointer" for="toggle-anim"></label>
+</div>
+</li>
+<li class="flex items-center justify-between py-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">speed</span>
+<div>
+<p class="font-body-md text-body-md text-on-surface font-medium">Reduce Motion</p>
+<p class="font-label-sm text-label-sm text-muted-text mt-1">Minimize complex visual effects for comfort.</p>
+</div>
+</div>
+<div class="relative inline-block w-11 mr-2 align-middle select-none">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-outline-variant appearance-none cursor-pointer z-10 top-0 left-0 transition-all duration-200" id="toggle-reduce" name="toggle-reduce" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-outline-variant cursor-pointer" for="toggle-reduce"></label>
+</div>
+</li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+<!-- Mobile BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe pt-2 bg-surface border-t border-outline-variant flat no shadows">
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text px-4 py-1 scale-95 active:scale-90 transition-transform duration-150 hover:text-primary" href="#">
+<span class="material-symbols-outlined">center_focus_strong</span>
+<span class="font-label-sm text-label-sm">Focus</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text px-4 py-1 scale-95 active:scale-90 transition-transform duration-150 hover:text-primary" href="#">
+<span class="material-symbols-outlined">wb_sunny</span>
+<span class="font-label-sm text-label-sm">Briefing</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text px-4 py-1 scale-95 active:scale-90 transition-transform duration-150 hover:text-primary" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-label-sm text-label-sm">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text px-4 py-1 scale-95 active:scale-90 transition-transform duration-150 hover:text-primary" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-label-sm text-label-sm">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary bg-primary-container/20 rounded-xl px-4 py-1 scale-95 active:scale-90 transition-transform duration-150 hover:text-primary" href="#">
+<span class="material-symbols-outlined icon-fill">file_export</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</a>
+</nav>
+<script>
+        // Simple script to handle toggle visuals if needed for demo purposes, 
+        // though CSS handles the checkbox state styling cleanly.
+    </script>
+</body></html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Configuration - Vysera OS</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#505f76",
+                    "border": "#E2E8F0",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "error": "#ba1a1a",
+                    "on-background": "#131b2e",
+                    "surface-container-low": "#f2f3ff",
+                    "primary-container": "#4f46e5",
+                    "surface-container": "#eaedff",
+                    "outline-variant": "#c7c4d8",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#faf8ff",
+                    "surface-variant": "#dae2fd",
+                    "background": "#faf8ff",
+                    "primary": "#3525cd",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "on-tertiary-fixed-variant": "#7b2f00",
+                    "error-container": "#ffdad6",
+                    "on-secondary-container": "#54647a",
+                    "inverse-on-surface": "#eef0ff",
+                    "on-primary-fixed": "#0f0069",
+                    "inverse-primary": "#c3c0ff",
+                    "muted-text": "#64748B",
+                    "on-surface-variant": "#464555",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "surface": "#faf8ff",
+                    "surface-container-highest": "#dae2fd",
+                    "surface-dim": "#d2d9f4",
+                    "inverse-surface": "#283044",
+                    "on-surface": "#131b2e",
+                    "surface-tint": "#4d44e3",
+                    "tertiary-fixed": "#ffdbcc",
+                    "on-secondary-fixed": "#0b1c30",
+                    "secondary-fixed": "#d3e4fe",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#7e3000",
+                    "secondary-container": "#d0e1fb",
+                    "surface-container-high": "#e2e7ff",
+                    "on-tertiary-fixed": "#351000",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "primary-fixed": "#e2dfff",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#dad7ff",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#ffd2be",
+                    "tertiary-fixed-dim": "#ffb695",
+                    "outline": "#777587",
+                    "tertiary-container": "#a44100",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-tablet": "24px",
+                    "gutter": "16px",
+                    "container-max-width": "1200px",
+                    "margin-desktop": "48px",
+                    "unit": "4px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "display-mobile": [
+                            "Inter"
+                    ],
+                    "display": [
+                            "Inter"
+                    ],
+                    "label-sm": [
+                            "Inter"
+                    ],
+                    "headline-lg": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "display-mobile": [
+                            "28px",
+                            {
+                                    "lineHeight": "36px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "13px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-lg": [
+                            "20px",
+                            {
+                                    "lineHeight": "28px",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+        },
+        },
+      }
+    </script>
+<style>
+        /* Base styles for material symbols */
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom range slider styling for cross-browser consistency */
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #3525cd; /* primary */
+            cursor: pointer;
+            margin-top: -8px;
+            box-shadow: 0 0 0 4px #ffffff;
+            border: 1px solid #E2E8F0;
+        }
+        
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #dae2fd; /* surface-variant */
+            border-radius: 4px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- 
+      Sub-page Header: 
+      Suppresses the global BottomNav and NavigationDrawer due to "Task-Focused" intent.
+      Provides a clear back navigation path. 
+    -->
+<header class="flex items-center px-margin-mobile md:px-margin-desktop h-16 w-full sticky top-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
+<button aria-label="Go back" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-variant transition-colors group mr-2">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-background">AI Configuration</h1>
+</header>
+<main class="max-w-container-max-width mx-auto px-margin-mobile md:px-margin-desktop py-8 md:py-12 flex flex-col gap-8 pb-32">
+<!-- Engine Configuration Card -->
+<section class="bg-surface-container-lowest border border-border rounded-xl p-6 md:p-8 flex flex-col gap-6">
+<div class="flex flex-col gap-1 mb-2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Core Intelligence</h2>
+<p class="font-body-md text-body-md text-muted-text">Select your primary processing engine and model tier.</p>
+</div>
+<!-- AI Provider -->
+<div class="flex items-center justify-between py-4 border-b border-border hover:bg-surface/50 transition-colors -mx-6 px-6 cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center border border-border">
+<span class="material-symbols-outlined text-primary">memory</span>
+</div>
+<span class="font-body-md text-body-md font-medium text-on-surface">AI Provider</span>
+</div>
+<div class="flex items-center gap-3 text-muted-text">
+<span class="font-body-md text-body-md">Vysera Ultra</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<!-- Default Model -->
+<div class="flex items-center justify-between py-4 hover:bg-surface/50 transition-colors -mx-6 px-6 cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center border border-border">
+<span class="material-symbols-outlined text-primary">model_training</span>
+</div>
+<span class="font-body-md text-body-md font-medium text-on-surface">Default Model</span>
+</div>
+<div class="flex items-center gap-3 text-muted-text">
+<span class="font-body-md text-body-md">Vysera 1.5</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Behavior & Personality Card -->
+<section class="bg-surface-container-lowest border border-border rounded-xl p-6 md:p-8 flex flex-col gap-8">
+<div class="flex flex-col gap-1 mb-2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Behavior</h2>
+<p class="font-body-md text-body-md text-muted-text">Tune the personality, creativity, and tone of responses.</p>
+</div>
+<!-- Temperature Slider -->
+<div class="flex flex-col gap-6">
+<div class="flex justify-between items-end">
+<div class="flex flex-col gap-1">
+<span class="font-body-md text-body-md font-medium text-on-surface">Temperature</span>
+<span class="font-label-sm text-label-sm text-muted-text">Controls randomness. Lower is more focused.</span>
+</div>
+<span class="font-body-md text-body-md font-medium text-primary bg-primary-fixed px-3 py-1 rounded-full">0.7</span>
+</div>
+<div class="px-2">
+<input class="w-full appearance-none bg-transparent" id="temp-slider" max="1" min="0" step="0.1" type="range" value="0.7"/>
+<div class="flex justify-between font-label-sm text-label-sm text-muted-text mt-4">
+<span>Precise</span>
+<span>Balanced</span>
+<span>Creative</span>
+</div>
+</div>
+</div>
+<hr class="border-border"/>
+<!-- Response Style -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-body-md text-body-md font-medium text-on-surface">Response Style</span>
+<span class="font-label-sm text-label-sm text-muted-text">Default structural format for generated text.</span>
+</div>
+<div class="flex flex-wrap gap-3 mt-2">
+<button class="px-5 py-2.5 rounded-full border border-border bg-surface text-on-surface hover:bg-surface-variant transition-all font-label-sm text-label-sm flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-size: 18px;">short_text</span>
+                        Concise
+                    </button>
+<!-- Active State -->
+<button class="px-5 py-2.5 rounded-full border border-primary bg-primary-container text-on-primary-container transition-all font-label-sm text-label-sm flex items-center gap-2 shadow-[0_0_0_2px_rgba(79,70,229,0.1)]">
+<span class="material-symbols-outlined" data-weight="fill" style="font-size: 18px;">work</span>
+                        Professional
+                    </button>
+<button class="px-5 py-2.5 rounded-full border border-border bg-surface text-on-surface hover:bg-surface-variant transition-all font-label-sm text-label-sm flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-size: 18px;">auto_awesome</span>
+                        Creative
+                    </button>
+</div>
+</div>
+</section>
+<!-- Context & Localization Card -->
+<section class="bg-surface-container-lowest border border-border rounded-xl p-6 md:p-8 flex flex-col gap-6">
+<div class="flex flex-col gap-1 mb-2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Context &amp; Localization</h2>
+<p class="font-body-md text-body-md text-muted-text">Manage regional settings and what the AI knows about you.</p>
+</div>
+<!-- Language -->
+<div class="flex items-center justify-between py-4 border-b border-border hover:bg-surface/50 transition-colors -mx-6 px-6 cursor-pointer">
+<div class="flex flex-col gap-1">
+<span class="font-body-md text-body-md font-medium text-on-surface">Language</span>
+</div>
+<div class="flex items-center gap-3 text-muted-text">
+<span class="font-body-md text-body-md">English (US)</span>
+<span class="material-symbols-outlined text-outline-variant">chevron_right</span>
+</div>
+</div>
+<!-- Memory Toggle -->
+<div class="flex items-center justify-between py-4 border-b border-border -mx-6 px-6">
+<div class="flex flex-col gap-1 pr-4">
+<span class="font-body-md text-body-md font-medium text-on-surface">Memory</span>
+<span class="font-label-sm text-label-sm text-muted-text">Allow AI to remember details, preferences, and facts across sessions.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-border after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Workspace Context Toggle -->
+<div class="flex items-center justify-between py-4 border-b border-border -mx-6 px-6">
+<div class="flex flex-col gap-1 pr-4">
+<span class="font-body-md text-body-md font-medium text-on-surface">Workspace Context</span>
+<span class="font-label-sm text-label-sm text-muted-text">Grant intelligence access to your active documents, calendar, and system state.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-border after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Prompt Suggestions Toggle -->
+<div class="flex items-center justify-between py-4 -mx-6 px-6">
+<div class="flex flex-col gap-1 pr-4">
+<span class="font-body-md text-body-md font-medium text-on-surface">Prompt Suggestions</span>
+<span class="font-label-sm text-label-sm text-muted-text">Show predictive interaction chips based on your typing habits.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-12 h-6 bg-surface-variant rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:border-border after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</section>
+<!-- Advanced / Danger Zone -->
+<section class="mt-4 flex flex-col gap-3">
+<h3 class="font-label-sm text-label-sm text-muted-text uppercase tracking-widest px-2">Advanced</h3>
+<div class="bg-surface-container-lowest border border-border rounded-xl flex flex-col overflow-hidden">
+<button class="flex items-center justify-between p-6 border-b border-border hover:bg-surface-container-low transition-colors text-left w-full group">
+<div class="flex flex-col gap-1">
+<span class="font-body-md text-body-md font-medium text-on-surface group-hover:text-primary transition-colors">Reset AI Memory</span>
+<span class="font-label-sm text-label-sm text-muted-text">Erase all learned personalization details. This action cannot be undone.</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">refresh</span>
+</button>
+<button class="flex items-center justify-between p-6 hover:bg-error-container/20 transition-colors text-left w-full group">
+<div class="flex flex-col gap-1">
+<span class="font-body-md text-body-md font-medium text-error">Clear Chat History</span>
+<span class="font-label-sm text-label-sm text-error/80">Permanently delete all previous conversational logs and threads.</span>
+</div>
+<span class="material-symbols-outlined text-error">delete_forever</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Lightweight interaction script for UI feedback -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tempSlider = document.getElementById('temp-slider');
+            const tempValueDisplay = tempSlider.parentElement.previousElementSibling.querySelector('.bg-primary-fixed');
+            
+            tempSlider.addEventListener('input', (e) => {
+                tempValueDisplay.textContent = parseFloat(e.target.value).toFixed(1);
+            });
+        });
+    </script>
+</body></html>

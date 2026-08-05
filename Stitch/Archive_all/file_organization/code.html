@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - File Organization</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-fixed": "#351000",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#283044",
+                      "secondary-container": "#d0e1fb",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "on-surface": "#131b2e",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#f2f3ff",
+                      "tertiary": "#7e3000",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#c7c4d8",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#eaedff",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "on-background": "#131b2e",
+                      "tertiary-container": "#a44100",
+                      "surface-bright": "#faf8ff",
+                      "secondary": "#505f76",
+                      "tertiary-fixed": "#ffdbcc",
+                      "muted-text": "#64748B",
+                      "surface-dim": "#d2d9f4",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "primary-fixed": "#e2dfff",
+                      "on-primary-container": "#dad7ff",
+                      "outline": "#777587",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "on-tertiary-container": "#ffd2be",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "primary": "#3525cd",
+                      "primary-container": "#4f46e5",
+                      "background": "#faf8ff",
+                      "on-secondary-container": "#54647a",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-high": "#e2e7ff",
+                      "secondary-fixed": "#d3e4fe",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary-fixed": "#0b1c30",
+                      "error-container": "#ffdad6",
+                      "on-surface-variant": "#464555",
+                      "border": "#E2E8F0",
+                      "surface-variant": "#dae2fd",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "inverse-primary": "#c3c0ff",
+                      "inverse-on-surface": "#eef0ff",
+                      "on-primary-fixed": "#0f0069",
+                      "surface-tint": "#4d44e3",
+                      "surface-container-highest": "#dae2fd",
+                      "surface": "#faf8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "48px",
+                      "container-max-width": "1200px",
+                      "margin-tablet": "24px",
+                      "margin-mobile": "16px",
+                      "gutter": "16px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "display": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "display-mobile": ["Inter"]
+              },
+              "fontSize": {
+                      "display": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "label-sm": ["13px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "display-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen font-body-md text-body-md overflow-x-hidden pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface text-primary border-b border-border transition-colors duration-200 ease-in-out flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full z-50">
+<div class="flex items-center">
+<button aria-label="Go back" class="material-symbols-outlined mr-4 text-on-surface hover:bg-primary/5 p-2 rounded-full transition-colors duration-200">arrow_back</button>
+<h1 class="font-headline-lg text-headline-lg font-semibold text-on-surface">Organization</h1>
+</div>
+<button aria-label="More options" class="material-symbols-outlined text-on-surface hover:bg-primary/5 p-2 rounded-full transition-colors duration-200">more_vert</button>
+</header>
+<main class="mt-16 pt-8 px-margin-mobile md:px-margin-desktop max-w-container-max-width mx-auto flex flex-col gap-12">
+<!-- Smart Collections -->
+<section>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Smart Collections</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Collection Card 1 -->
+<button class="bg-surface-container-lowest border border-border rounded-xl p-6 flex flex-col items-start gap-4 hover:bg-surface-container-low transition-colors duration-200 text-left group w-full">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">description</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface mb-1">Meeting Docs</h3>
+<p class="font-body-md text-body-md text-muted-text text-sm">24 items</p>
+</div>
+</button>
+<!-- Collection Card 2 -->
+<button class="bg-surface-container-lowest border border-border rounded-xl p-6 flex flex-col items-start gap-4 hover:bg-surface-container-low transition-colors duration-200 text-left group w-full">
+<span class="material-symbols-outlined text-tertiary-container group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface mb-1">Invoices</h3>
+<p class="font-body-md text-body-md text-muted-text text-sm">12 items</p>
+</div>
+</button>
+<!-- Collection Card 3 -->
+<button class="bg-surface-container-lowest border border-border rounded-xl p-6 flex flex-col items-start gap-4 hover:bg-surface-container-low transition-colors duration-200 text-left group w-full">
+<span class="material-symbols-outlined text-secondary group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">biotech</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface mb-1">Research</h3>
+<p class="font-body-md text-body-md text-muted-text text-sm">8 items</p>
+</div>
+</button>
+<!-- Collection Card 4 -->
+<button class="bg-surface-container-lowest border border-border rounded-xl p-6 flex flex-col items-start gap-4 hover:bg-surface-container-low transition-colors duration-200 text-left group w-full">
+<span class="material-symbols-outlined text-primary-container group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface mb-1">Study</h3>
+<p class="font-body-md text-body-md text-muted-text text-sm">45 items</p>
+</div>
+</button>
+</div>
+</section>
+<!-- AI Suggestions -->
+<section>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                AI Suggestions
+            </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- AI Card 1 -->
+<div class="bg-surface-container-low border border-primary/20 rounded-xl p-6 relative overflow-hidden group hover:border-primary/40 transition-colors duration-300">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="relative z-10 flex justify-between items-start">
+<div class="flex flex-col gap-2">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Organize Automatically</h3>
+<p class="font-body-md text-body-md text-muted-text text-sm max-w-[200px]">Let AI sort your unsorted files into appropriate smart collections.</p>
+</div>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-4 py-2 rounded-full hover:bg-primary/90 transition-colors">Run</button>
+</div>
+</div>
+<!-- AI Card 2 -->
+<div class="bg-surface-container-low border border-primary/20 rounded-xl p-6 relative overflow-hidden group hover:border-primary/40 transition-colors duration-300">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="relative z-10 flex justify-between items-start">
+<div class="flex flex-col gap-2">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface">Merge Duplicates</h3>
+<p class="font-body-md text-body-md text-muted-text text-sm max-w-[200px]">Found 3 potential duplicate files. Review and merge to save space.</p>
+</div>
+<button class="bg-surface text-primary border border-border font-label-sm text-label-sm px-4 py-2 rounded-full hover:bg-primary/5 transition-colors">Review</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Folders List -->
+<section>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Folders</h2>
+<div class="bg-surface-container-lowest border border-border rounded-xl flex flex-col">
+<button class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors border-b border-border last:border-b-0 w-full text-left">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">folder</span>
+<span class="font-body-md text-body-md text-on-surface">Personal Projects</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-body-md text-body-md text-muted-text text-sm">18 items</span>
+<span class="material-symbols-outlined text-muted-text text-sm">chevron_right</span>
+</div>
+</button>
+<button class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors border-b border-border last:border-b-0 w-full text-left">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">folder</span>
+<span class="font-body-md text-body-md text-on-surface">Work 2024</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-body-md text-body-md text-muted-text text-sm">42 items</span>
+<span class="material-symbols-outlined text-muted-text text-sm">chevron_right</span>
+</div>
+</button>
+<button class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors border-b border-border last:border-b-0 w-full text-left">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">folder</span>
+<span class="font-body-md text-body-md text-on-surface">Tax Returns</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-body-md text-body-md text-muted-text text-sm">5 items</span>
+<span class="material-symbols-outlined text-muted-text text-sm">chevron_right</span>
+</div>
+</button>
+<button class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors border-b border-border last:border-b-0 w-full text-left">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">folder</span>
+<span class="font-body-md text-body-md text-on-surface">Travel Plans</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-body-md text-body-md text-muted-text text-sm">11 items</span>
+<span class="material-symbols-outlined text-muted-text text-sm">chevron_right</span>
+</div>
+</button>
+</div>
+</section>
+<!-- Standard Items -->
+<section>
+<div class="bg-surface-container-lowest border border-border rounded-xl flex flex-col mt-4">
+<button class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors border-b border-border last:border-b-0 w-full text-left">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-muted-text">archive</span>
+<span class="font-body-md text-body-md text-on-surface">Archive</span>
+</div>
+<span class="material-symbols-outlined text-muted-text text-sm">chevron_right</span>
+</button>
+<button class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors border-b border-border last:border-b-0 w-full text-left">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-error">delete</span>
+<span class="font-body-md text-body-md text-error">Trash</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-body-md text-body-md text-error text-sm">2 items</span>
+<span class="material-symbols-outlined text-muted-text text-sm">chevron_right</span>
+</div>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 bg-surface px-unit border-t border-border">
+<button class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary transition-transform duration-150 active:scale-95">
+<span class="material-symbols-outlined">today</span>
+<span class="font-label-sm text-label-sm">Today</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 transition-transform duration-150 active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="font-label-sm text-label-sm">Spaces</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary transition-transform duration-150 active:scale-95">
+<span class="material-symbols-outlined">add</span>
+<span class="font-label-sm text-label-sm">Capture</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary transition-transform duration-150 active:scale-95">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-sm text-label-sm">AI</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary px-4 py-1 hover:text-primary transition-transform duration-150 active:scale-95">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</button>
+</nav>
+</body></html>

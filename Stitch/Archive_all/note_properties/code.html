@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vysera - Note Properties</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "muted-text": "#64748B",
+                        "inverse-on-surface": "#eef0ff",
+                        "secondary-fixed-dim": "#b7c8e1",
+                        "surface-container-low": "#f2f3ff",
+                        "primary-fixed": "#e2dfff",
+                        "surface-bright": "#faf8ff",
+                        "outline": "#777587",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-container": "#eaedff",
+                        "on-surface-variant": "#464555",
+                        "on-background": "#131b2e",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d2d9f4",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#0b1c30",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "border": "#E2E8F0",
+                        "outline-variant": "#c7c4d8",
+                        "on-surface": "#131b2e",
+                        "surface-tint": "#4d44e3",
+                        "on-secondary-fixed-variant": "#38485d",
+                        "surface-container-high": "#e2e7ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#283044",
+                        "surface-container-highest": "#dae2fd",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "inverse-primary": "#c3c0ff",
+                        "secondary-fixed": "#d3e4fe",
+                        "tertiary": "#7e3000",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "on-secondary-container": "#54647a",
+                        "primary": "#3525cd",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#dae2fd",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "primary-container": "#4f46e5",
+                        "on-tertiary-fixed": "#351000",
+                        "secondary-container": "#d0e1fb",
+                        "on-primary-container": "#dad7ff",
+                        "on-primary-fixed": "#0f0069",
+                        "surface": "#faf8ff",
+                        "tertiary-fixed": "#ffdbcc",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary": "#505f76",
+                        "tertiary-container": "#a44100",
+                        "on-tertiary-container": "#ffd2be",
+                        "background": "#faf8ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "48px",
+                        "margin-tablet": "24px",
+                        "unit": "4px",
+                        "gutter": "16px",
+                        "container-max-width": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "display-mobile": ["Inter"],
+                        "display": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Custom styles for Material 3 Switch micro-interactions */
+        .m3-switch-thumb { transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1), width 0.2s cubic-bezier(0.2, 0, 0, 1); }
+        .m3-switch:active .m3-switch-thumb-off { width: 1.5rem; }
+        .m3-switch:active .m3-switch-thumb-on { width: 1.75rem; transform: translateX(-0.25rem); }
+        
+        /* Hide scrollbar for clean aesthetic */
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md text-body-md min-h-screen flex flex-col antialiased pb-12">
+<!-- Header: Custom Contextual Header (Task-focused screen, nav suppressed) -->
+<header class="sticky top-0 z-10 bg-surface/90 backdrop-blur-md border-b border-border px-margin-mobile py-4 flex items-center justify-between">
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-center tracking-tight">Note Properties</h1>
+<button aria-label="Close" class="w-10 h-10 flex items-center justify-end text-on-surface hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">close</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-margin-mobile pt-8 flex flex-col gap-8 max-w-md mx-auto w-full">
+<!-- Section: Location & Organization -->
+<section class="bg-surface-container-lowest border border-border rounded-[16px] overflow-hidden">
+<!-- Space Selection -->
+<div class="flex items-center justify-between p-5 cursor-pointer hover:bg-surface-container-low transition-colors active:bg-surface-container group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-muted-text" style="font-variation-settings: 'FILL' 0;">folder_open</span>
+<span class="font-body-md text-body-md text-on-surface">Space</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-on-surface-variant font-body-md text-body-md group-hover:text-primary transition-colors">Work</span>
+<span class="material-symbols-outlined text-muted-text" style="font-variation-settings: 'FILL' 0;">chevron_right</span>
+</div>
+</div>
+<div class="h-[1px] w-full bg-border"></div>
+<!-- Tags Input Area -->
+<div class="p-5">
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-3">
+<span class="material-symbols-outlined text-muted-text" style="font-variation-settings: 'FILL' 0;">sell</span>
+<span class="font-body-md text-body-md text-on-surface">Tags</span>
+</label>
+<div class="flex flex-wrap gap-2 items-center">
+<div class="inline-flex items-center gap-1 bg-surface-container px-3 py-1.5 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Project Alpha</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] cursor-pointer hover:text-error" style="font-variation-settings: 'FILL' 0;">close</span>
+</div>
+<div class="inline-flex items-center gap-1 bg-surface-container px-3 py-1.5 rounded-full">
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Ideas</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] cursor-pointer hover:text-error" style="font-variation-settings: 'FILL' 0;">close</span>
+</div>
+<input class="bg-transparent border-none focus:ring-0 p-0 font-body-md text-body-md text-on-surface placeholder:text-outline w-24" placeholder="Add a tag..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Customization (Color) -->
+<section class="bg-surface-container-lowest border border-border rounded-[16px] p-5">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-muted-text" style="font-variation-settings: 'FILL' 0;">palette</span>
+<span class="font-body-md text-body-md text-on-surface">Note Color</span>
+</div>
+<div class="flex justify-between items-center px-1">
+<!-- Default (No Color) -->
+<button class="w-8 h-8 rounded-full border-2 border-border bg-surface flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary">
+<span class="material-symbols-outlined text-[16px] text-muted-text">block</span>
+</button>
+<!-- Indigo (Active) -->
+<button class="w-8 h-8 rounded-full bg-primary ring-2 ring-offset-2 ring-primary focus:outline-none relative flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-on-primary">check</span>
+</button>
+<!-- Slate -->
+<button class="w-8 h-8 rounded-full bg-secondary hover:scale-110 transition-transform focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"></button>
+<!-- Teal/Green (simulated via hex for demo as per prompt 'Teal, etc.' but using theme constraint strictly might mean using tertiary or error, sticking to theme colors) -->
+<button class="w-8 h-8 rounded-full bg-tertiary-container hover:scale-110 transition-transform focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"></button>
+<!-- Orange/Warm -->
+<button class="w-8 h-8 rounded-full bg-tertiary hover:scale-110 transition-transform focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"></button>
+<!-- Purple -->
+<button class="w-8 h-8 rounded-full bg-on-primary-fixed-variant hover:scale-110 transition-transform focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary"></button>
+</div>
+</div>
+</section>
+<!-- Section: Actions -->
+<section class="bg-surface-container-lowest border border-border rounded-[16px] overflow-hidden">
+<!-- Favorite Toggle -->
+<div class="flex items-center justify-between p-5 m3-switch cursor-pointer" onclick="toggleSwitch(this, 'off')">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-muted-text" style="font-variation-settings: 'FILL' 0;">favorite</span>
+<span class="font-body-md text-body-md text-on-surface">Favorite</span>
+</div>
+<!-- Off Switch -->
+<div class="w-14 h-8 bg-surface-container-highest border-2 border-outline rounded-full flex items-center px-1 transition-colors duration-200" data-state="off">
+<div class="w-4 h-4 bg-outline rounded-full m3-switch-thumb m3-switch-thumb-off"></div>
+</div>
+</div>
+<div class="h-[1px] w-full bg-border"></div>
+<!-- Pin Toggle -->
+<div class="flex items-center justify-between p-5 m3-switch cursor-pointer" onclick="toggleSwitch(this, 'on')">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-muted-text" style="font-variation-settings: 'FILL' 0;">keep</span>
+<span class="font-body-md text-body-md text-on-surface">Pin Note</span>
+</div>
+<!-- On Switch -->
+<div class="w-14 h-8 bg-primary rounded-full flex items-center justify-end px-1 transition-colors duration-200 border-2 border-transparent" data-state="on">
+<div class="w-6 h-6 bg-on-primary rounded-full m3-switch-thumb m3-switch-thumb-on"></div>
+</div>
+</div>
+</section>
+<!-- Section: Timeline Metadata -->
+<section class="flex flex-col items-center justify-center pt-4 pb-8">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Timeline</p>
+<p class="font-body-md text-body-md text-muted-text text-[14px]">Created: Oct 24, 2023, 09:41 AM</p>
+<p class="font-body-md text-body-md text-muted-text text-[14px]">Last Edited: Just now</p>
+</section>
+</main>
+<script>
+        // Simple script to handle visual toggle of Material 3 switches for demonstration
+        function toggleSwitch(element, currentState) {
+            const track = element.querySelector('div[data-state]');
+            const thumb = track.querySelector('div');
+            
+            if (track.getAttribute('data-state') === 'off') {
+                // Turn On
+                track.setAttribute('data-state', 'on');
+                track.className = 'w-14 h-8 bg-primary rounded-full flex items-center justify-end px-1 transition-colors duration-200 border-2 border-transparent';
+                thumb.className = 'w-6 h-6 bg-on-primary rounded-full m3-switch-thumb m3-switch-thumb-on';
+            } else {
+                // Turn Off
+                track.setAttribute('data-state', 'off');
+                track.className = 'w-14 h-8 bg-surface-container-highest border-2 border-outline rounded-full flex items-center px-1 transition-colors duration-200';
+                thumb.className = 'w-4 h-4 bg-outline rounded-full m3-switch-thumb m3-switch-thumb-off';
+            }
+        }
+    </script>
+</body></html>

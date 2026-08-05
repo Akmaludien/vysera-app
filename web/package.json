@@ -1,0 +1,17 @@
+{
+  "name": "vysera-web",
+  "version": "1.0.0",
+  "description": "Vysera Modular Productivity System - Web Client (Flutter Ready Architecture)",
+  "type": "module",
+  "scripts": {
+    "start": "npx servor web 8080 --reload",
+    "lint": "eslint \"web/src/**/*.js\"",
+    "lint:fix": "eslint \"web/src/**/*.js\" --fix",
+    "format": "prettier --write \"web/**/*.{js,css,html,json}\"",
+    "format:check": "prettier --check \"web/**/*.{js,css,html,json}\""
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  }
+}

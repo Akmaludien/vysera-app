@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>Vysera - Notification Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#faf8ff",
+                      "secondary-fixed": "#d3e4fe",
+                      "on-tertiary-fixed-variant": "#7b2f00",
+                      "muted-text": "#64748B",
+                      "on-error-container": "#93000a",
+                      "outline": "#777587",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#0f0069",
+                      "on-secondary-container": "#54647a",
+                      "primary": "#3525cd",
+                      "inverse-primary": "#c3c0ff",
+                      "on-primary-fixed-variant": "#3323cc",
+                      "secondary-container": "#d0e1fb",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-high": "#e2e7ff",
+                      "on-surface-variant": "#464555",
+                      "on-primary-container": "#dad7ff",
+                      "surface-tint": "#4d44e3",
+                      "on-primary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "primary-fixed": "#e2dfff",
+                      "surface-container": "#eaedff",
+                      "surface": "#faf8ff",
+                      "on-tertiary-fixed": "#351000",
+                      "inverse-surface": "#283044",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#ffd2be",
+                      "surface-container-highest": "#dae2fd",
+                      "secondary-fixed-dim": "#b7c8e1",
+                      "primary-fixed-dim": "#c3c0ff",
+                      "secondary": "#505f76",
+                      "error-container": "#ffdad6",
+                      "on-surface": "#131b2e",
+                      "surface-variant": "#dae2fd",
+                      "tertiary": "#7e3000",
+                      "on-secondary-fixed": "#0b1c30",
+                      "on-background": "#131b2e",
+                      "tertiary-fixed-dim": "#ffb695",
+                      "inverse-on-surface": "#eef0ff",
+                      "tertiary-fixed": "#ffdbcc",
+                      "primary-container": "#4f46e5",
+                      "on-secondary-fixed-variant": "#38485d",
+                      "surface-dim": "#d2d9f4",
+                      "outline-variant": "#c7c4d8",
+                      "surface-container-low": "#f2f3ff",
+                      "surface-bright": "#faf8ff",
+                      "border": "#E2E8F0",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#a44100"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "unit": "4px",
+                      "margin-desktop": "48px",
+                      "gutter": "16px",
+                      "margin-tablet": "24px",
+                      "container-max-width": "1200px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "display-mobile": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 16px);
+        }
+        .pt-safe {
+            padding-top: env(safe-area-inset-top, 0px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased pt-safe pb-safe min-h-screen flex flex-col md:flex-row font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar (Mobile & Tablet) / Replaced by NavigationDrawer on Desktop potentially, but strictly following JSON rules for structural layout -->
+<header class="flex items-center justify-between px-margin-mobile h-16 w-full z-50 bg-background/80 backdrop-blur-md fixed top-0 w-full border-b border-outline-variant dark:border-outline md:hidden">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A small, circular profile picture of a young professional in a light, modern studio setting. The lighting is soft and high-key, emphasizing a clean, minimal aesthetic. The subject is wearing neutral-toned clothing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAClB5pbk-dxyvgyy0vlkDOuf7ho7AoPZp9C0baB8Jmk5dZESJAZN2ckRaDEonVQT4NyZNtawxQfb-JpMIwv69iYmd9g8o1C-2hIc-Fn2AGzDuJo1ms1kbe32QIggxSXQPy2o9KM2CRI-k96S6no7G43pxpO0dfU-CGWexHUQFYwgFb-3KakI_tCXW3XzIBktlCRIAYxa8VUmpBpk3Zp9sChHNQb2oE1PpocheiUnLVFe3GzNQHIY3mYw"/>
+<span class="font-headline-lg-mobile text-headline-lg-mobile dark:text-on-background font-headline-lg-mobile font-bold text-primary dark:text-inverse-primary">Notifications</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant dark:text-surface-variant hover:bg-secondary-container/50 dark:hover:bg-on-secondary-container/10 transition-colors duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</button>
+</header>
+<!-- NavigationDrawer (Desktop) -->
+<aside class="hidden md:flex flex-col h-full py-8 px-4 w-80 rounded-r-xl border-r border-outline-variant dark:border-outline bg-surface dark:bg-surface fixed left-0 top-0 z-40 overflow-y-auto">
+<div class="flex items-center gap-4 mb-8 px-4">
+<img alt="User profile avatar" class="w-12 h-12 rounded-full object-cover border border-outline-variant" data-alt="A small, circular profile picture of a young professional in a light, modern studio setting. The lighting is soft and high-key, emphasizing a clean, minimal aesthetic. The subject is wearing neutral-toned clothing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt3dY3_005yBgpHkZv2O9Zh96uKsDHvkQ6nh_fWm2n_V31YAy54GXznJspxg4SVDJX3f7JQUHVahn5R7j_tzX4N_JCBnZx4Qu5es5oS2bTIGYo1Gw0nyOt2QnoukC_32-jQxKWaLGSwSpB5VJ7_BcKqT7jMe4q5EoEk3PE_fm0shlYF3U_ktP7j4V_A9P62wC11zUz0xOFDByrYPgEaJ2Ce9OwixxN87vEIwrZfHSQmJPnpNdWluHlFA"/>
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Julian Vane</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Deep Work Mode</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+                Personal Space
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+                Work Workspace
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined" data-icon="monitoring">monitoring</span>
+                System Health
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:bg-surface-container-high transition-colors tap-highlight-transparent font-body-md text-body-md" href="#">
+<span class="material-symbols-outlined" data-icon="archive">archive</span>
+                Archive
+            </a>
+</nav>
+<div class="mt-auto px-4">
+<p class="font-label-sm text-label-sm text-outline">Vysera OS v1.0</p>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto md:ml-80 pt-20 md:pt-12 px-margin-mobile md:px-margin-desktop pb-24 md:pb-12 min-h-screen">
+<!-- Desktop Header Substitute (Since TopAppBar is hidden on md+) -->
+<div class="hidden md:flex items-center justify-between mb-8">
+<h1 class="font-display text-display text-on-background">Notifications</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant bg-surface border border-border hover:bg-surface-container-low transition-colors duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</button>
+</div>
+<!-- Search & Filters Section -->
+<section class="mb-8 flex flex-col gap-4">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full bg-surface border border-border rounded-full py-3 pl-12 pr-4 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="Search notifications..." type="text"/>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-2 pb-2">
+<button class="px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm whitespace-nowrap transition-colors border border-transparent">All</button>
+<button class="px-4 py-1.5 rounded-full bg-surface text-on-surface-variant border border-border hover:bg-surface-container-low font-label-sm text-label-sm whitespace-nowrap transition-colors">Unread</button>
+<button class="px-4 py-1.5 rounded-full bg-surface text-on-surface-variant border border-border hover:bg-surface-container-low font-label-sm text-label-sm whitespace-nowrap transition-colors">AI</button>
+<button class="px-4 py-1.5 rounded-full bg-surface text-on-surface-variant border border-border hover:bg-surface-container-low font-label-sm text-label-sm whitespace-nowrap transition-colors">Tasks</button>
+<button class="px-4 py-1.5 rounded-full bg-surface text-on-surface-variant border border-border hover:bg-surface-container-low font-label-sm text-label-sm whitespace-nowrap transition-colors">Calendar</button>
+</div>
+</section>
+<!-- Notification List -->
+<section class="flex flex-col gap-8">
+<!-- Today Group -->
+<div class="flex flex-col gap-4">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-background/80 px-2">Today</h3>
+<!-- Notification Card: AI Insight (Unread) -->
+<div class="bg-surface rounded-2xl border border-border p-5 flex gap-4 relative overflow-hidden group cursor-pointer hover:border-primary/50 transition-colors">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="smart_toy" data-weight="fill" style="font-variation-settings: 'FILL' 1;">smart_toy</span>
+</div>
+<div class="flex-1 flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">AI Insight</span>
+<span class="font-label-sm text-label-sm text-outline">10:45 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Project Alpha is ahead of schedule. Would you like to adjust tomorrow's focus?</p>
+<div class="flex gap-2 mt-2">
+<button class="px-4 py-1.5 rounded-full bg-surface border border-primary text-primary font-label-sm text-label-sm hover:bg-primary-container/20 transition-colors">Adjust Focus</button>
+<button class="px-4 py-1.5 rounded-full bg-surface border border-border text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container-low transition-colors">Dismiss</button>
+</div>
+</div>
+</div>
+<!-- Notification Card: Reminder -->
+<div class="bg-surface rounded-2xl border border-border p-5 flex gap-4 cursor-pointer hover:bg-surface-container-lowest transition-colors">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="alarm">alarm</span>
+</div>
+<div class="flex-1 flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Reminder</span>
+<span class="font-label-sm text-label-sm text-outline">9:00 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Call Sarah about Q4 Budget</p>
+</div>
+</div>
+</div>
+<!-- Yesterday Group -->
+<div class="flex flex-col gap-4">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-background/80 px-2">Yesterday</h3>
+<!-- Notification Card: Task Due -->
+<div class="bg-surface rounded-2xl border border-border p-5 flex gap-4 cursor-pointer hover:bg-surface-container-lowest transition-colors opacity-75 hover:opacity-100">
+<div class="w-10 h-10 rounded-full bg-error-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error" data-icon="assignment">assignment</span>
+</div>
+<div class="flex-1 flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-error uppercase tracking-wider">Task Due</span>
+<span class="font-label-sm text-label-sm text-outline">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Submit Marketing Report</p>
+</div>
+</div>
+<!-- Notification Card: Standard Info -->
+<div class="bg-surface rounded-2xl border border-border p-5 flex gap-4 cursor-pointer hover:bg-surface-container-lowest transition-colors opacity-75 hover:opacity-100">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="mail">mail</span>
+</div>
+<div class="flex-1 flex flex-col gap-1">
+<div class="flex justify-between items-start">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Update</span>
+<span class="font-label-sm text-label-sm text-outline">Yesterday</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface">Weekly summary is ready for review.</p>
+</div>
+</div>
+</div>
+<!-- Earlier Group -->
+<div class="flex flex-col gap-4">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-background/80 px-2">Earlier</h3>
+<div class="text-center py-8">
+<span class="material-symbols-outlined text-outline text-4xl mb-2" data-icon="inbox">inbox</span>
+<p class="font-body-md text-body-md text-outline">No more notifications</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-safe pt-2 bg-surface dark:bg-surface border-t border-outline-variant dark:border-outline md:hidden">
+<!-- Not actively selected, as this is Notification Center, closest intent is Activity, so highlighting Activity -->
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-inverse-primary scale-95 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="font-label-sm text-label-sm">Focus</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-inverse-primary scale-95 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="wb_sunny">wb_sunny</span>
+<span class="font-label-sm text-label-sm">Briefing</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary dark:text-inverse-primary bg-primary-container/20 rounded-xl px-4 py-1 hover:text-primary dark:hover:text-inverse-primary scale-95 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="notifications" data-weight="fill" style="font-variation-settings: 'FILL' 1;">notifications</span>
+<span class="font-label-sm text-label-sm">Activity</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-inverse-primary scale-95 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span class="font-label-sm text-label-sm">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-muted-text dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-inverse-primary scale-95 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="settings_gear">file_export</span>
+<span class="font-label-sm text-label-sm">Settings</span>
+</a>
+</nav>
+</body></html>

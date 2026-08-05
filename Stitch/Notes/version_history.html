@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Version History - Vysera</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config from Design System -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "muted-text": "#64748B",
+                    "inverse-on-surface": "#eef0ff",
+                    "secondary-fixed-dim": "#b7c8e1",
+                    "surface-container-low": "#f2f3ff",
+                    "primary-fixed": "#e2dfff",
+                    "surface-bright": "#faf8ff",
+                    "outline": "#777587",
+                    "on-primary-fixed-variant": "#3323cc",
+                    "surface-container": "#eaedff",
+                    "on-surface-variant": "#464555",
+                    "on-background": "#131b2e",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d2d9f4",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#0b1c30",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "border": "#E2E8F0",
+                    "outline-variant": "#c7c4d8",
+                    "on-surface": "#131b2e",
+                    "surface-tint": "#4d44e3",
+                    "on-secondary-fixed-variant": "#38485d",
+                    "surface-container-high": "#e2e7ff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#283044",
+                    "surface-container-highest": "#dae2fd",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "inverse-primary": "#c3c0ff",
+                    "secondary-fixed": "#d3e4fe",
+                    "tertiary": "#7e3000",
+                    "on-tertiary-fixed-variant": "#7b2f00",
+                    "on-secondary-container": "#54647a",
+                    "primary": "#3525cd",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#dae2fd",
+                    "tertiary-fixed-dim": "#ffb695",
+                    "primary-container": "#4f46e5",
+                    "on-tertiary-fixed": "#351000",
+                    "secondary-container": "#d0e1fb",
+                    "on-primary-container": "#dad7ff",
+                    "on-primary-fixed": "#0f0069",
+                    "surface": "#faf8ff",
+                    "tertiary-fixed": "#ffdbcc",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary": "#505f76",
+                    "tertiary-container": "#a44100",
+                    "on-tertiary-container": "#ffd2be",
+                    "background": "#faf8ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "48px",
+                    "margin-tablet": "24px",
+                    "unit": "4px",
+                    "gutter": "16px",
+                    "container-max-width": "1200px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter", "sans-serif"],
+                    "label-sm": ["Inter", "sans-serif"],
+                    "display-mobile": ["Inter", "sans-serif"],
+                    "display": ["Inter", "sans-serif"],
+                    "body-md": ["Inter", "sans-serif"]
+            },
+            "fontSize": {
+                    "headline-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-sm": ["13px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "400"}],
+                    "display": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Base typography application to body for consistency */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- 
+      TopAppBar (Sub-page Variation)
+      Nav Shell logic: This is a sub-page with a "Back" action, representing a linear task focus. 
+      Therefore, the BottomNavBar is intentionally suppressed, and the TopAppBar acts as a sub-header.
+    -->
+<header class="w-full top-0 left-0 bg-background border-b border-border z-40 sticky">
+<div class="flex items-center px-margin-mobile py-4 w-full max-w-container-max-width mx-auto gap-4">
+<!-- Back Button -->
+<button aria-label="Go back" class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-surface-container-low transition-colors duration-200 text-on-surface">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<!-- Headline -->
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface flex-grow">
+                Version History
+            </h1>
+<!-- Empty placeholder to balance the back button flex layout if needed, though flex-grow on h1 handles it well here. -->
+<div class="w-10"></div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow w-full max-w-[800px] mx-auto px-margin-mobile md:px-margin-tablet py-8 md:py-12">
+<!-- Timeline Container -->
+<div class="relative w-full">
+<!-- Continuous Vertical Line -->
+<div class="absolute left-[15px] md:left-[23px] top-6 bottom-0 w-px bg-border"></div>
+<!-- Timeline Item 1: Latest -->
+<div class="flex gap-4 md:gap-6 relative mb-8 group">
+<!-- Marker -->
+<div class="flex-shrink-0 w-8 md:w-12 flex justify-center pt-5 relative z-10">
+<div class="w-3 h-3 rounded-full bg-primary ring-4 ring-background shadow-sm"></div>
+</div>
+<!-- Content Card -->
+<div class="flex-grow">
+<div class="bg-surface-container-lowest border border-border rounded-xl p-5 md:p-6 transition-colors duration-200 hover:bg-surface-bright">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Current Version</span>
+<span class="font-label-sm text-label-sm text-muted-text ml-auto">Today, 10:45 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+                            Added market research section and integrated real-time analytics widgets to the dashboard overview.
+                        </p>
+<div class="flex flex-wrap items-center gap-3">
+<button class="px-5 py-2 font-label-sm text-label-sm text-muted-text cursor-not-allowed uppercase tracking-wider bg-surface-container-low rounded-full" disabled="">
+                                Restored
+                            </button>
+<button class="px-5 py-2 font-label-sm text-label-sm text-on-surface border border-border hover:bg-surface-container-low hover:border-outline-variant transition-colors duration-200 rounded-full uppercase tracking-wider">
+                                Compare
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="flex gap-4 md:gap-6 relative mb-8 group">
+<!-- Marker -->
+<div class="flex-shrink-0 w-8 md:w-12 flex justify-center pt-5 relative z-10">
+<div class="w-2.5 h-2.5 rounded-full bg-outline-variant ring-4 ring-background group-hover:bg-primary-fixed-dim transition-colors duration-200"></div>
+</div>
+<!-- Content Card -->
+<div class="flex-grow">
+<div class="bg-surface-container-lowest border border-border rounded-xl p-5 md:p-6 transition-colors duration-200 hover:border-outline-variant">
+<div class="flex items-center gap-2 mb-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Yesterday, 3:20 PM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+                            Revised financial projections for Q3 and adjusted the layout of the user retention charts for better readability.
+                        </p>
+<div class="flex flex-wrap items-center gap-3">
+<button class="px-5 py-2 font-label-sm text-label-sm text-primary hover:bg-surface-container-low transition-colors duration-200 rounded-full uppercase tracking-wider">
+                                Restore
+                            </button>
+<button class="px-5 py-2 font-label-sm text-label-sm text-on-surface border border-border hover:bg-surface-container-low hover:border-outline-variant transition-colors duration-200 rounded-full uppercase tracking-wider">
+                                Compare
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="flex gap-4 md:gap-6 relative group">
+<!-- Marker -->
+<div class="flex-shrink-0 w-8 md:w-12 flex justify-center pt-5 relative z-10">
+<div class="w-2.5 h-2.5 rounded-full bg-outline-variant ring-4 ring-background group-hover:bg-primary-fixed-dim transition-colors duration-200"></div>
+</div>
+<!-- Content Card -->
+<div class="flex-grow">
+<div class="bg-surface-container-lowest border border-border rounded-xl p-5 md:p-6 transition-colors duration-200 hover:border-outline-variant">
+<div class="flex items-center gap-2 mb-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Oct 12, 9:00 AM</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6">
+                            Initial draft creation. Established core document structure and imported baseline user data set.
+                        </p>
+<div class="flex flex-wrap items-center gap-3">
+<button class="px-5 py-2 font-label-sm text-label-sm text-primary hover:bg-surface-container-low transition-colors duration-200 rounded-full uppercase tracking-wider">
+                                Restore
+                            </button>
+<button class="px-5 py-2 font-label-sm text-label-sm text-on-surface border border-border hover:bg-surface-container-low hover:border-outline-variant transition-colors duration-200 rounded-full uppercase tracking-wider">
+                                Compare
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
