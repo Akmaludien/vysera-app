@@ -1,5 +1,7 @@
 # Vysera - Next Steps Checklist (To Review Tomorrow Morning)
 
+> ⚠️ **ARCHIVED (Historical Reference)** — Dokumen ini berasal dari fase *Design Audit & Flutter Scaffold* (Oktober 2024), sebelum migrasi ke struktur root `lib/` dan adopsi sistem Work Package (Phase 22+). Untuk acuan terkini gunakan [MASTER_ROADMAP.md](MASTER_ROADMAP.md) (`v1.4`) dan [EXECUTION_PLAN.md](EXECUTION_PLAN.md) (`v2.1`).
+
 ## ✅ Completed Tonight (Automated Work)
 
 ### Documentation Generated

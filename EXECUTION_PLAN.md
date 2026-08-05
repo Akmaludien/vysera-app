@@ -1,6 +1,6 @@
 # EXECUTION PLAN VYSERA (Execution Roadmap — Multi-Agent SOP)
 
-> **Document Version**: v2.0  \
+> **Document Version**: v2.1  \
 > **Single Source of Truth**: Standard Operating Procedure (SOP) Workflow & Eksekusi Kolaborasi Multi-Agent  \
 > **Karakter Proyek**: Personal AI Workspace & Second Brain (Solo User, Offline-First, Local Ownership, BYO Key, Non-SaaS, Non-Multi-User)  \
 > **Prinsip Refactor**: Fokus pada peningkatan *execution strategy* — tidak mengubah scope produk maupun penomoran Phase 1–170.
@@ -56,15 +56,15 @@ Dokumen ini melengkapi dokumen utama proyek dan membentuk hirarki acuan berikut:
 
 ## 🤖 3. Struktur Tim AI Agent — Permanent Ownership Roles
 
-Tim AI dibagi menjadi **5 peran permanen** (tidak berubah per-phase). Setiap peran memiliki *permanent ownership* atas sekelompok direktori/file tertentu; ini adalah fondasi utama untuk meminimalkan *merge conflict*.
+Tim AI dibagi menjadi **5 peran permanen** (tidak berubah per-phase). Setiap peran memiliki *permanent ownership* atas sekelompok direktori/file tertentu; ini adalah fondasi utama untuk meminimalkan *merge conflict*. Peran bersifat **generik** (tidak terikat pada model AI tertentu); pemetaan ke agen/model konkret dikelola oleh Technical Lead saat sprint.
 
-| Role | Model / Agent | Peran Utama | Permanent Ownership (Utama) | Coding |
-| :--- | :--- | :--- | :--- | :---: |
-| **Technical Lead** | GPT-5 | Product Architect, Sprint Planner, Code Reviewer, Merge Orchestrator, Phase Approver | `lib/core/contracts/` (desain kontrak), `MASTER_ROADMAP.md`, keputusan arsitektur lintas-modul | ❌ Non-coding (review only) |
-| **Flutter Feature Engineer** | Hermes CLI #1 | UI Components, Screens, Widgets, Riverpod Feature State | `lib/features/**`, `lib/presentation/**`, `test/features/**` | ✅ |
-| **Core Platform Engineer** | Hermes CLI #2 | Core Domain, AI Engine, Local DB, Plugin Runtime, IPC Bus, Settings/Search Core | `lib/core/**` (kecuali `contracts/`), `test/core/**` | ✅ |
-| **Shared Component Engineer** | Hermes CLI #1 & #2 (co-owner) | Shared UI primitives & shared utilities | `lib/shared/**`, `test/shared/**` | ✅ |
-| **Independent Feature Engineer** | Antigravity | Dokumentasi, QA, arsitektur audit, model/feature pendukung mandiri | `docs/**`, `Documentation/**`, `test/support/**`, `lib/features/settings/models` & `widgets` (independen) | ✅ (independen) |
+| Role | Peran Utama | Permanent Ownership (Utama) | Coding |
+| :--- | :--- | :--- | :---: |
+| **Technical Lead** | Product Architect, Sprint Planner, Code Reviewer, Merge Orchestrator, Phase Approver | `lib/core/contracts/` (desain kontrak), `MASTER_ROADMAP.md`, keputusan arsitektur lintas-modul | ❌ Non-coding (review only) |
+| **Flutter Feature Engineer** | UI Components, Screens, Widgets, Riverpod Feature State | `lib/features/**`, `lib/presentation/**`, `test/features/**` | ✅ |
+| **Core Platform Engineer** | Core Domain, AI Engine, Local DB, Plugin Runtime, IPC Bus, Settings/Search Core | `lib/core/**` (kecuali `contracts/`), `test/core/**` | ✅ |
+| **Shared Component Engineer** | Shared UI primitives & shared utilities | `lib/shared/**`, `test/shared/**` | ✅ |
+| **Independent Feature Engineer** | Dokumentasi, QA, arsitektur audit, model/feature pendukung mandiri | `docs/**`, `Documentation/**`, `test/support/**`, `lib/features/settings/models` & `widgets` (independen) | ✅ (independen) |
 
 > [!IMPORTANT]
 > **Permanent Ownership ≠ Exclusive Ownership.** Agen lain diizinkan menyentuh file di luar domain utamanya **hanya jika** file tersebut menjadi *dependency* Work Package-nya, dengan wajib mematuhi Merge Strategy (Bagian 11). Yang **DILARANG** adalah dua agen mengedit file yang sama secara paralel dalam satu waktu.
@@ -73,27 +73,27 @@ Tim AI dibagi menjadi **5 peran permanen** (tidak berubah per-phase). Setiap per
 
 ## 📋 4. Tanggung Jawab Permanen Masing-Masing Role
 
-### 1. Technical Lead (GPT-5) — Non-Coding
+### 1. Technical Lead — Non-Coding
 - Merancang arsitektur makro & kontrak interface bersama (`lib/core/contracts/`).
 - Menerjemahkan Phase pada `MASTER_ROADMAP.md` menjadi Work Packages (WP) atomic.
 - Menyusun prompt presisi untuk tiap role; memutuskan urutan merge.
 - Melakukan code review, approve/reject WP & Phase, mengunci roadmap.
 
-### 2. Flutter Feature Engineer (Hermes CLI #1)
+### 2. Flutter Feature Engineer
 - Membangun UI Page, Widget, Form, Modal, Animasi sesuai M3 Design System.
 - Mengelola Riverpod state tingkat fitur; menulis widget/feature test di `test/features/`.
 - Menjamin responsivitas Desktop & Mobile.
 
-### 3. Core Platform Engineer (Hermes CLI #2)
+### 3. Core Platform Engineer
 - Membangun logika inti di `lib/core/` (domain, data, AI, DB, plugin, IPC, settings/search core).
 - Menjamin Offline-First, thread-safe, BYO Key compliant, Clean Architecture.
 - Menulis core unit/integration test di `test/core/`.
 
-### 4. Shared Component Engineer (Hermes #1 & #2 — co-owner)
+### 4. Shared Component Engineer (co-owner)
 - Membangun shared UI primitives (`lib/shared/widgets`, `layouts`, `navigation`, `feedback`, `dialogs`) dan shared utils.
 - Menjamin shared components bebas dependency fitur (tidak mengimpor `lib/features/`).
 
-### 5. Independent Feature Engineer (Antigravity)
+### 5. Independent Feature Engineer
 - Memelihara dokumen (`docs/`, `Documentation/`), audit kepatuhan arsitektur, QA checklist.
 - Membangun model/komponen pendukung yang **mandiri** (tidak bergantung pada fitur lain) — contoh nyata: model & widget settings independen pada WP22-C.
 
@@ -256,9 +256,9 @@ flowchart TD
 
 ## ✍️ 10. Prompt Guideline per Role
 
-### 🔹 Flutter Feature Engineer (Hermes CLI #1)
+### 🔹 Flutter Feature Engineer
 ```text
-Kamu adalah Flutter Feature Engineer (Hermes CLI #1).
+Kamu adalah Flutter Feature Engineer.
 Tugasmu: Eksekusi [WPXX-A: Nama Work Package].
 Primary Ownership: `lib/features/**`, `lib/presentation/**`, `test/features/**`.
 Persyaratan:
@@ -268,9 +268,9 @@ Persyaratan:
 4. Jalankan `flutter analyze` dan pastikan 0 error sebelum melaporkan selesai.
 ```
 
-### 🔹 Core Platform Engineer (Hermes CLI #2)
+### 🔹 Core Platform Engineer
 ```text
-Kamu adalah Core Platform Engineer (Hermes CLI #2).
+Kamu adalah Core Platform Engineer.
 Tugasmu: Eksekusi [WPXX-B: Nama Work Package].
 Primary Ownership: `lib/core/**` (kecuali `contracts/`), `test/core/**`.
 Persyaratan:
@@ -280,7 +280,7 @@ Persyaratan:
 4. Sertakan unit test di `test/core/**`.
 ```
 
-### 🔹 Shared Component Engineer (Hermes #1 & #2)
+### 🔹 Shared Component Engineer
 ```text
 Kamu adalah Shared Component Engineer.
 Tugasmu: Eksekusi [WPXX-C: Nama Work Package Shared].
@@ -291,9 +291,9 @@ Persyaratan:
 3. Jalankan `flutter analyze` dan test sebelum selesai.
 ```
 
-### 🔹 Independent Feature Engineer (Antigravity)
+### 🔹 Independent Feature Engineer
 ```text
-Kamu adalah Independent Feature Engineer (Antigravity).
+Kamu adalah Independent Feature Engineer.
 Tugasmu: Eksekusi [WPXX-C/D: Audit, Dokumentasi, atau Komponen Independen].
 Primary Ownership: `docs/**`, `Documentation/**`, `test/support/**`, dan model/widget mandiri.
 Persyaratan:
@@ -331,7 +331,18 @@ Technical Lead mengatur urutan merge **tetap** sebagai berikut untuk meminimalka
 
 ---
 
-## ✅ 12. Definition of Done (DoD)
+## ✅ 12. Definition of Ready (DoR) & Definition of Done (DoD)
+
+### 12.0 Definition of Ready (DoR) — WP siap dikerjakan
+Sebuah Work Package hanya boleh **mulai dikerjakan** (memasuki Langkah 4: Parallel Development) bila seluruh kondisi berikut terpenuhi:
+
+- [ ] **Kontrak interface** yang menjadi dependency WP sudah di-commit di `lib/core/contracts/` oleh Technical Lead.
+- [ ] **File scope** WP sudah didefinisikan eksplisit (daftar direktori/file) dan **tidak ada irisan** dengan WP lain dalam phase yang sama.
+- [ ] **Dependency analysis** (Langkah 2) selesai: seluruh dependensi antar-WP teridentifikasi dan tidak ada dependensi melingkar.
+- [ ] **Kriteria sukses** WP ditulis dalam bentuk terukur (deliverable + acceptance check).
+- [ ] **Estimasi kapasitas** sesuai *Sprint Capacity Guideline* (Bagian 14) — WP tidak melebihi kapasitas satu sprint.
+- [ ] **Risk assessment** awal dilakukan (lihat *Risk Classification*, Bagian 15); WP berisiko tinggi wajib mendapat review Technical Lead sebelum mulai.
+- [ ] Role penanggung jawab sudah ditunjuk dan menyatakan siap.
 
 ### 12.1 DoD Work Package (WP)
 - [ ] 100% spesifikasi WP terimplementasi sesuai target deliverable.
@@ -361,13 +372,108 @@ Sebelum kode disetujui, wajib melewati **4 Pilar Quality Gate**:
 
 ---
 
-<!-- CONTINUE -->
+## ⏱️ 14. Sprint Capacity Guideline
 
+Panduan kapasitas ini menjaga agar tiap sprint dapat diselesaikan dalam satu siklus tanpa *overload* agen dan tanpa menurunkan kualitas.
 
+### 14.1 Prinsip Kapasitas
+- **Satu fase = satu sprint** (kecuali fase besar yang dipecah Technical Lead menjadi beberapa sprint).
+- **Satu role mengerjakan maksimal 2 WP paralel per sprint** — lebih dari itu berisiko *context switching* dan penurunan kualitas.
+- **Satu WP idealnya selesai dalam 1–3 hari kerja agen**; WP yang diperkirakan >5 hari wajib dipecah menjadi sub-WP.
 
+### 14.2 Estimasi Berdasarkan Jenis Perubahan
 
+| Jenis Perubahan | Estimasi | Contoh |
+| :--- | :---: | :--- |
+| Dokumentasi / audit / checklist | 0.5–1 hari | WP22-C (QA & docs) |
+| Core module (domain + data + usecase) | 2–3 hari | WP22-B (Settings Core) |
+| Feature UI (screen + provider + widget) | 2–3 hari | WP22-A (Settings Screen) |
+| Shared component | 1–2 hari | Shared primitives baru |
+| Integrasi lintas-modul | 1–2 hari | Wiring core ↔ feature |
 
+### 14.3 Aturan Penyesuaian
+- Jika kapasitas sprint tidak mencukupi, Technical Lead **memindahkan WP** ke sprint berikutnya (tidak menambah beban sprint berjalan).
+- Setiap role wajib melaporkan *remaining work* saat Integration (Langkah 5) agar Technical Lead dapat menilai kelayakan Phase Lock.
 
+---
 
+## ⚠️ 15. Risk Classification
 
+Klasifikasi risiko membantu Technical Lead memprioritaskan review dan menentukan urutan merge.
 
+| Level | Kriteria | Contoh | Tindakan |
+| :---: | :--- | :--- | :--- |
+| 🟢 **Low** | Perubahan lokal, tidak menyentuh file milik role lain, tanpa migrasi data | Widget UI baru, dokumentasi | Review normal; boleh paralel penuh. |
+| 🟡 **Medium** | Menyentuh boundary antar-layer (core↔feature), menambah dependency `pubspec.yaml`, atau mengubah API internal modul | Repository baru, provider baru | Wajib lewat kontrak interface; review Technical Lead sebelum merge. |
+| 🔴 **High** | Migrasi data/skema, breaking change API publik, perubahan arsitektur, atau menyentuh file milik role lain | Migrasi DB Isar, perubahan `SettingsEntity` | **Wajib stop & escalation** ke Technical Lead; dibuatkan kontrak/migrasi khusus; tidak boleh paralel dengan WP lain pada file yang sama. |
+
+> **Aturan**: Semua WP 🟡 dan 🔴 wajib disebutkan pada saat *Dependency Analysis* (Langkah 2) dan mendapat persetujuan Technical Lead sebelum masuk Parallel Development (Langkah 4).
+
+---
+
+## 🔍 16. Kapan Role Spesialis Digunakan
+
+### ✅ Core Platform Engineer — Dibutuhkan untuk:
+- AI runtime engine, plugin runtime, local DB, IPC bus, settings/search core.
+- Refactoring algoritma berat, optimasi performa inti.
+
+### ✅ Independent Feature Engineer — Dibutuhkan untuk:
+- Dokumentasi, audit kepatuhan arsitektur, QA checklist, komponen/model mandiri.
+- Verifikasi `flutter analyze` & test suite sebelum phase lock.
+
+### ❌ Yang TIDAK BOLEH:
+- Flutter Feature Engineer mengerjakan core logic (`lib/core/`) tanpa koordinasi Core Platform Engineer.
+- Core Platform Engineer membuat UI (`lib/features/`) tanpa koordinasi Flutter Feature Engineer.
+- Shared Component Engineer membuat komponen yang mengimpor `lib/features/`.
+
+---
+
+## 🕵️ 17. Kapan Independent Feature Engineer Melakukan Audit
+
+1. **Audit Rutin WP**: Memeriksa kepatuhan *Permanent Ownership* dan kelengkapan test setiap WP selesai.
+2. **Pre-Lock Phase Audit**: Audit menyeluruh terhadap seluruh WP dalam satu phase sebelum Technical Lead mengunci phase.
+3. **Architecture Shift Audit**: Dilakukan jika ada penambahan dependensi baru pada `pubspec.yaml` atau perombakan struktur direktori.
+
+---
+
+## 📋 18. Checklist Sebelum Phase Dinyatakan LOCKED
+
+- [ ] Seluruh Work Package (WP) di dalam phase telah diselesaikan.
+- [ ] Command `flutter analyze` mengembalikan **No issues found!**.
+- [ ] Command `flutter test` lulus **100%** tanpa failure.
+- [ ] Tidak ada pelanggaran batas arsitektur (misal: UI memanggil langsung query DB tanpa Repository Layer).
+- [ ] Tidak ada irisan file antar WP (audit ownership clean).
+- [ ] Implementation report per WP tersedia di `docs/`.
+- [ ] Independent Feature Engineer memberikan konfirmasi kelayakan dokumentasi & arsitektur.
+- [ ] Technical Lead menyetujui penutupan phase dan mengunci roadmap.
+
+---
+
+## 🚀 19. Checklist Sebelum Masuk Phase Berikutnya
+
+- [ ] Phase sebelumnya telah berstatus `🔒 Locked` di `MASTER_ROADMAP.md`.
+- [ ] Kebutuhan fungsional phase baru telah diselaraskan dengan PRD.
+- [ ] **Dependency Analysis** (Langkah 2) telah dilakukan: peta dependency & kontrak interface teridentifikasi.
+- [ ] Breakdown Work Package (WP) baru telah dibuat oleh Technical Lead **berdasarkan file ownership**.
+- [ ] Kontrak interface untuk phase baru sudah di-commit di `lib/core/contracts/`.
+- [ ] Lingkungan pengujian (`flutter clean && flutter pub get`) bersih.
+
+---
+
+## 📝 20. Changelog Dokumen
+
+| Versi | Tanggal | Penulis / Role | Perubahan Utama |
+| :---: | :---: | :---: | :--- |
+| **v1.0** | 2026-08-05 | Independent Feature Engineer | Rilis perdana `EXECUTION_PLAN.md` sebagai SOP Resmi Kolaborasi Multi-Agent. |
+| **v1.1** | 2026-08-05 | Independent Feature Engineer | **CTO Review Revisions**: struktur folder aktual, Technical Lead non-coding, Primary Ownership, Work Package Workflow, AI Agent Decision Matrix, kewajiban WP Phase 22+. |
+| **v2.0** | 2026-08-05 | Technical Lead & Independent Feature Engineer | **Execution Strategy Refactor (Roadmap)**: <br>1. **8-Langkah Workflow Standar** (Planning → Dependency Analysis → Work Package → Parallel Development → Integration → Verification → Review → Phase Lock). <br>2. **Permanent Ownership Roles**: Technical Lead, Flutter Feature Engineer, Core Platform Engineer, Shared Component Engineer, Independent Feature Engineer. <br>3. **File Ownership Map** berdasar struktur repo aktual (`lib/core`, `lib/features`, `lib/shared`, `lib/presentation`, `test/`). <br>4. **Merge Strategy formal** (Contracts → Core → Shared → Feature → Docs) + aturan merge window & conflict escalation. <br>5. **Quality Gate** 4 pilar + gate anti-irisan file WP. <br>6. **DoD** dipecah menjadi DoD WP & DoD Phase. <br>7. **Dependency mapping** dipertegas (Features → Contracts via DI; Shared bebas fitur). <br>8. **WP breakdown berbasis ownership** (contoh Phase 22: A/B/C/D tanpa irisan file). <br>9. **Tidak mengubah** scope produk, kelompok phase, maupun penomoran Phase 1–170. |
+| **v2.1** | 2026-08-05 | Technical Lead & Independent Feature Engineer | **Konsistensi Fondasi (Audit Sync)**: <br>1. **Penghapusan ketergantungan nama model AI** — seluruh role menjadi generik (Technical Lead, Flutter Feature Engineer, Core Platform Engineer, Shared Component Engineer, Independent Feature Engineer). <br>2. **Penambahan Definition of Ready (DoR)** — prasyarat WP sebelum masuk Parallel Development. <br>3. **Penambahan Sprint Capacity Guideline** (Bagian 14) — kapasitas per role per sprint. <br>4. **Penambahan Risk Classification** (Bagian 15) — level risiko Low/Medium/High + tindakan. <br>5. **Penomoran ulang bagian** 14–21 agar konsisten setelah penambahan. <br>6. **Sinkronisasi terminologi** dengan `MASTER_ROADMAP.md` & dokumen lain (role generik, workflow 8-langkah). |
+
+---
+
+## 🔖 21. Versioning
+
+- **Current Version**: `v2.1`
+- **Status Dokumen**: `APPROVED & ACTIVE (Execution Strategy Refactor + Audit Sync)`
+- **Penanggung Jawab Perubahan**: Technical Lead (struktur/strategi) & Independent Feature Engineer (dokumentasi).
+- **Scope Integrity**: Penomoran Phase 1–170 dan scope produk **tidak berubah** dari v1.1.

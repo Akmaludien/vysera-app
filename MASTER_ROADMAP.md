@@ -1,51 +1,60 @@
 # MASTER ROADMAP VYSERA (Project Bible & Single Source of Truth)
 
+> **Document Version**: v1.4  
 > **Single Source of Truth & Project Bible**  
-> Dokumen ini adalah acuan resmi tunggal untuk seluruh perencanaan strategis, evolusi kapabilitas produk (*product capabilities evolution*), dan status progres pengembangan **Vysera** (Phase 1–170). Dokumen ini berfokus pada target, deliverable, dependency, dan penguncian status phase. Seluruh prosedur teknis eksekusi, workflow Multi-Agent, aturan Primary Ownership, dan Work Package diatur secara terpisah dalam `EXECUTION_PLAN.md`.
+> Dokumen ini adalah acuan resmi tunggal untuk seluruh perencanaan strategis, evolusi kapabilitas produk (*product capabilities evolution*), dan status progres pengembangan **Vysera** (Phase 1–170). Dokumen ini berfokus pada target, deliverable, dependency, dan penguncian status phase. Seluruh prosedur teknis eksekusi, workflow Multi-Agent, aturan Primary Ownership, dan Work Package diatur secara terpisah dalam `EXECUTION_PLAN.md v2.1`.
 
 ---
 
 ## 🏛️ Project Governance & Document Relationship
 
-Untuk menjaga kejelasan tata kelola dan mencegah tumpang tindih informasi, proyek Vysera dikelola melalui **tiga dokumen acuan resmi** dengan fungsi terpisah yang saling melengkapi:
+Untuk menjaga kejelasan tata kelola dan mencegah tumpang tindih informasi, proyek Vysera dikelola melalui **empat dokumen acuan resmi** dengan fungsi yang terpisah dan tidak tumpang tindih:
 
 ```
 +-----------------------------------------------------------------------+
 |                    PRD (Product Requirement Document)                  |
-|          Mengatur: Spesifikasi Fitur, UX Flow, & User Value           |
+|          Mengatur: Spesifikasi fitur, UX flow, & user value           |
 +-----------------------------------+-----------------------------------+
                                     |
                                     v
 +-----------------------------------------------------------------------+
-|              MASTER_ROADMAP.md (Single Source of Truth Progress)      |
-|          Mengatur: Strategic Goals, Phase Capabilities, Status Phase  |
+|              MASTER_ROADMAP.md v1.4 (Single Source of Truth)          |
+|          Mengatur: Strategic goals, phase milestones, progress lock   |
 +-----------------------------------+-----------------------------------+
                                     |
                                     v
 +-----------------------------------------------------------------------+
-|             EXECUTION_PLAN.md (Single Source of Truth Execution Workflow)|
-|          Mengatur: SOP Multi-Agent, Work Package, File Ownership, QA   |
+|              EXECUTION_PLAN.md v2.1 (Single Source of Truth SOP)     |
+|          Mengatur: Workflow, role ownership, WP, merge, quality gate  |
 +-----------------------------------+-----------------------------------+
+                                    |
+                                    v
++-----------------------------------------------------------------------+
+|    MASTER_IMPLEMENTATION_PLAN.md (Panduan Sprint Phase 23–170)       |
+|    Mengatur: WP breakdown, dependency, deliverables, acceptance       |
+|    criteria, exit criteria, risiko, & rekomendasi eksekusi paralel   |
++-----------------------------------------------------------------------+
 ```
 
 ### Detail Hubungan Dokumen:
 1. **PRD (Product Requirement Document)**: Acuan konseptual untuk spesifikasi fitur, nilai bagi pengguna (*user value*), dan kebutuhan antarmuka.
-2. **`MASTER_ROADMAP.md`**: **Single Source of Truth** untuk arah strategis produk, urutan fase (Phase 1–170), deliverable utama, dependency antar-fase, persentase progres proyek, dan penguncian status phase (`🔒 Locked`). Roadmap tidak mengatur alur teknis harian maupun pembagian berkas.
-3. **`EXECUTION_PLAN.md`**: **Single Source of Truth** untuk Prosedur Operasional Standar (SOP) eksekusi teknis, workflow kolaborasi Multi-Agent, aturan *Primary Ownership*, pembagian *Work Package* (WP), serta Quality Gate.
+2. **`MASTER_ROADMAP.md`**: **Single Source of Truth** untuk arah strategis produk, urutan fase (Phase 1–170), deliverable utama, dependency antar-fase, persentase progres proyek, dan penguncian status phase (`🔒 Locked`).
+3. **`EXECUTION_PLAN.md v2.1`**: **Single Source of Truth** untuk SOP eksekusi teknis, workflow kolaborasi multi-agent, aturan *Primary Ownership*, pembagian *Work Package* (WP), serta Quality Gate.
+4. **`Documentation/MASTER_IMPLEMENTATION_PLAN.md`**: Panduan sprint implementasi per-phase (Phase 23–170), mencakup WP breakdown, dependency, deliverables, acceptance criteria, exit criteria, dan rekomendasi eksekusi paralel.
 
-> ℹ️ **Referensi Silang Teknis**: Seluruh implementasi teknis wajib mengacu pada `EXECUTION_PLAN.md v1.1`. `MASTER_ROADMAP.md` hanya mengatur *apa* yang dibangun dan *kapan* status phase dikunci.
+> ℹ️ **Referensi Silang Teknis**: Seluruh implementasi teknis wajib mengacu pada `EXECUTION_PLAN.md v2.1`. `MASTER_ROADMAP.md` hanya mengatur *apa* yang dibangun dan *kapan* status phase dikunci.
 
 ---
 
 ## 🤖 AI Team Structure Overview
 
-Pengerjaan proyek Vysera dikerjakan oleh tim AI multi-agent dengan pembagian peran ringkas sebagai berikut (detail lengkap di `EXECUTION_PLAN.md`):
+Pengerjaan proyek Vysera dikerjakan oleh tim AI multi-agent dengan pembagian **peran permanen generik** (detail lengkap di `EXECUTION_PLAN.md`):
 
-- **GPT (GPT-5)**: Product Architect & Technical Lead *(Non-coding: Planning, Contract Design, Code Review, Phase Approval, Roadmap Management)*.
-- **Hermes CLI #1 (Claude Sonnet 4.6)**: Flutter Feature Team *(Presentation Layer, UI Components, Riverpod State di `lib/features/`, `lib/presentation/`)*.
-- **Hermes CLI #2 (DeepSeek V4 Flash)**: AI/Core Runtime Team *(Core Domain, AI Engine, Local DB, Plugin Engine, IPC Bus di `lib/core/`)*.
-- **Antigravity (Gemini Flash)**: Planning, QA, Documentation & Architecture Auditor *(Maintainer Dokumen, Audit Primary Ownership, QA Automation)*.
-- **Codex CLI (GPT-5.5)** *(Opsional)*: On-demand Quality Engineer *(Deep Bug Audit, Refactoring Algoritma Kompleks, Profiling CPU/Memori)*.
+- **Technical Lead**: Product Architect & Technical Lead *(Non-coding: Planning, Contract Design, Code Review, Phase Approval, Roadmap Management)*.
+- **Flutter Feature Engineer**: Presentation Layer, UI Components, Riverpod State di `lib/features/`, `lib/presentation/`.
+- **Core Platform Engineer**: Core Domain, AI Engine, Local DB, Plugin Engine, IPC Bus di `lib/core/`.
+- **Shared Component Engineer**: Shared UI primitives & shared utilities di `lib/shared/`.
+- **Independent Feature Engineer**: Planning, QA, Documentation & Architecture Auditor *(Maintainer Dokumen, Audit Primary Ownership, QA Automation)*.
 
 ---
 
@@ -319,6 +328,8 @@ Progress Bar: [██████░░░░░░░░░░░░░░░�
 
 ## ✅ Definition of Done (DoD)
 
+DoD di tingkat **phase** berikut adalah gate penguncian (`🔒 Locked`). Untuk DoD tingkat **Work Package** dan **Definition of Ready (DoR)**, lihat `EXECUTION_PLAN.md v2.1` (Bagian 12).
+
 Sebuah phase dinyatakan **Selesai (Completed)** dan berhak dikunci (`🔒 Locked`) apabila telah memenuhi seluruh kriteria berikut:
 
 1. 💻 **Implementasi Selesai**: Seluruh fitur, fungsi, antarmuka, dan struktur kode terkait phase tersebut telah dibangun sepenuhnya sesuai deliverables.
@@ -327,6 +338,8 @@ Sebuah phase dinyatakan **Selesai (Completed)** dan berhak dikunci (`🔒 Locked
 4. 🔍 **Review & Audit Selesai**: Hasil pekerjaan telah diaudit dan diverifikasi tanpa adanya kelemahan arsitektur atau regresi.
 5. 🔄 **Roadmap Diperbarui**: Dokumen `MASTER_ROADMAP.md` telah disinkronkan (status phase, persentase progress, progress bar, dan changelog).
 6. 🔒 **Phase Dikunci**: Status phase dalam roadmap diubah menjadi `[x] Completed` dan diberi label `🔒 Locked`.
+
+> **Prasyarat (DoR)**: Sebelum suatu phase mulai dikerjakan, seluruh Work Package-nya harus memenuhi *Definition of Ready* (kontrak interface siap, file scope tanpa irisan, dependency analysis selesai, estimasi kapasitas sesuai) sebagaimana diatur `EXECUTION_PLAN.md v2.1` Bagian 12.0.
 
 ---
 
@@ -343,6 +356,13 @@ Sebuah phase dinyatakan **Selesai (Completed)** dan berhak dikunci (`🔒 Locked
 
 ## 📜 Roadmap Changelog
 
+- **v1.4** *(2026-08-05)*:  
+  - **Konsistensi Fondasi (Audit Sync)**.
+  - Menyelaraskan **AI Team Structure** menjadi **peran permanen generik** (Technical Lead, Flutter Feature Engineer, Core Platform Engineer, Shared Component Engineer, Independent Feature Engineer) — menghapus ketergantungan pada nama model AI tertentu.
+  - Memperbarui referensi silang teknis dari `EXECUTION_PLAN.md v1.1` → `v2.1`.
+  - Sinkronisasi terminologi (workflow 8-langkah, quality gate, DoR/DoD) dengan `EXECUTION_PLAN.md v2.1`.
+  - Menambahkan Definisi Ready (DoR), Sprint Capacity Guideline, dan Risk Classification sebagai rujukan fase.
+  - **Tidak mengubah** scope produk, arsitektur, maupun penomoran Phase 1–170.
 - **v1.3** *(2026-08-05)*:  
   - Sinkronisasi resmi dengan `EXECUTION_PLAN.md v1.1` pasca CTO Review.
   - Menambahkan bagian **Project Governance & Document Relationship** di awal dokumen.
@@ -363,7 +383,7 @@ Sebuah phase dinyatakan **Selesai (Completed)** dan berhak dikunci (`🔒 Locked
 
 ## 🚀 Future Ideas (Not Part of MVP Roadmap)
 
-> **Catatan**: Fitur-fitur di bawah ini adalah ide pengembangan masa depan di luar cakupan Master Roadmap Phase 1-170 saat ini. Fitur ini tidak boleh dikerjakan sebelum Phase 170 selesai penuh.
+> **Catatan**: Fitur-fitur di bawah ini adalah ide pengembangan masa depan di luar cakupan Master Roadmap Phase 1–170 saat ini. Fitur ini tidak boleh dikerjakan sebelum Phase 170 selesai penuh.
 
 - 🎙️ **Personal Voice Assistant**: Interaksi suara langsung dengan AI Workspace (STT & TTS lokal).
 - 👁️ **Vision & Advanced OCR**: Analisis gambar langsung dari clipboard dan ekstraksi dokumen fisik via OCR tingkat tinggi.

@@ -3,7 +3,7 @@
 > **Document Version**: v1.0  
 > **Target Scope**: Local Workspace Backup & Recovery Architecture  
 > **Security Grade**: AES-256 Encrypted Local Storage  
-> **Primary Ownership**: Antigravity (QA & Architecture Auditor)
+> **Primary Ownership**: Independent Feature Engineer
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Work Package**: WP22-B (Core — Settings)  \
 > **Phase**: Phase 22 (Web Foundation / Settings Module Enhancement)  \
-> **Assigned Agent**: Hermes CLI #2 (Core)  \
+> **Assigned Role**: Core Platform Engineer  \
 > **Status**: COMPLETED — `flutter analyze` 0 issues, WP22-B tests 20/20 PASS  \
 > **Execution Date**: 2026-08-05
 

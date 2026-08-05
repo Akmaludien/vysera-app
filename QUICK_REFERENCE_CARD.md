@@ -1,5 +1,10 @@
 # Vysera - Quick Reference Card (All-in-One)
 
+> ⚠️ **ARCHIVED (Historical Reference)** — Konten di bawah ini berasal dari fase *Design Audit & Flutter Scaffold* (Oktober 2024) dan sebagian besar path/struktur sudah **tidak lagi berlaku** setelah migrasi ke root `lib/` (lihat `PHASE71_RECOVERY_REPORT.md`). Untuk acuan terkini, gunakan:
+> - 📋 [MASTER_ROADMAP.md](MASTER_ROADMAP.md) — Single Source of Truth phase & progres (`v1.4`)
+> - 🔄 [EXECUTION_PLAN.md](EXECUTION_PLAN.md) — Single Source of Truth workflow multi-agent (`v2.1`)
+> - 🧩 Struktur aktual: `lib/core/`, `lib/features/`, `lib/shared/`, `lib/presentation/`, `test/`
+
 ## 📍 File Locations
 
 ### Documentation
@@ -7,11 +12,12 @@
 - ✅ Next Steps Checklist: `NEXT_STEPS_CHECKLIST.md`
 - ✅ Completion Report: `COMPLETE_FLUTTER_SCAFFOLD_REPORT.md`
 
-### Flutter Project
-- ✅ Scaffold Root: `vysera_flutter/`
-- ✅ Entry Point: `lib/app.dart`
+### Flutter Project (Current Structure)
+- ✅ Project Root: `/d/projects/Vysera` (bukan `vysera_flutter/`)
+- ✅ Entry Point: `lib/main.dart` & `lib/app.dart`
 - ✅ Theme Config: `lib/core/theme/vysera_theme.dart`
-- ✅ Setup Wizard: `lib/features/setup_wizard/screens/setup_wizard_screen.dart`
+- ✅ Design Tokens: `lib/core/theme/tokens/` (`colors`, `typography`, `spacing`, `border_radius`)
+- ✅ Shared Components: `lib/shared/` (bukan `lib/core/components/`)
 
 ---
 
@@ -142,19 +148,20 @@ VyseraSuccessState(onConfirm: () => navigateToToday());
 # Install Flutter (if not already installed)
 flutter --version
 
-# Navigate to project
-cd D:/projects/Vysera/vysera_flutter
+# Navigate to project root (current structure)
+cd D:/projects/Vysera
 
 # Get dependencies
 flutter pub get
 
+# Analyze (quality gate)
+flutter analyze
+
+# Run tests
+flutter test
+
 # Run development server
 flutter run
-
-# Build for production
-flutter build apk --release
-# OR
-flutter build ios --release
 ```
 
 ---

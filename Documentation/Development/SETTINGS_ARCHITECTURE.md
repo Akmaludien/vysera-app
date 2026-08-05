@@ -3,7 +3,7 @@
 > **Module Version**: v1.0  
 > **Target Scope**: Phase 22 WP22-C (Settings Independent Support Module)  
 > **Clean Architecture Layer**: Presentation / Feature Support Layer  
-> **Primary Ownership**: Antigravity (QA & Architecture Auditor) & Hermes #1 (Feature UI)
+> **Primary Ownership**: Independent Feature Engineer & Flutter Feature Engineer
 
 ---
 
@@ -67,7 +67,7 @@ lib/features/settings/
 ## 🛡️ 4. Boundary & Merge Conflict Mitigation Rules
 
 Untuk mendukung eksekusi Work Package (WP) secara paralel oleh beberapa agen AI:
-1. **Core Settings Isolation**: `settings_screen.dart` dan `settings_providers.dart` dikelola oleh Hermes #1 / Core Team.
+1. **Core Settings Isolation**: `settings_screen.dart` dan `settings_providers.dart` dikelola oleh Flutter Feature Engineer / Core Platform Engineer.
 2. **Support Module Independence**: Modul di `lib/features/settings/models/` dan `lib/features/settings/widgets/` bersifat independen dan modular.
 3. **Zero Direct Coupling**: Support widgets tidak tergantung langsung pada concrete Repository implementation, melainkan berinteraksi melalui callback functions dan standard data models.
 
