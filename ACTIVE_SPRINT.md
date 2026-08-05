@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 20 |
-| **Phase** | Phase 66–75 — AI, Settings & Global Search Flutter Feature Migration (Wave 3 Completion) |
+| **Sprint** | Sprint 21 |
+| **Phase** | Phase 76–85 — Personal Local Database & Security Engine (Wave 4 Start) |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/66-ai-search` |
+| **Current Branch** | `phase/76-local-database` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Medium — Global Search Dialog & Web Parity Audit |
+| **Risk** | Heavy — Enkripsi data lokal AES-256 & migration safety |
 
 ---
 
 ## 🎯 Sprint Objective
 
-AIAssistantView (Live Token Counter & BYO Key Mode), SettingsScreen (BYO Keys & Plugin Management), GlobalSearchDialog, dan Web MVP Parity Lock.
+Isar Local Database schema (Spaces, Notes, Tasks, Files, Calendar), AES-256 local database encryption, dan Secure Key Storage service.
 
 ---
 
@@ -32,12 +32,11 @@ AIAssistantView (Live Token Counter & BYO Key Mode), SettingsScreen (BYO Keys & 
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP66-B** | Global Search Indexer & Settings Riverpod providers | Core Platform Engineer | `[ ] Planned` | Phase 61–65 `🔒 Locked` |
-| **WP66-A** | `SettingsScreen` dengan `BYOKeyInputTile` & `PluginManagementTile` | Flutter Feature Engineer | `[ ] Planned` | WP66-B Done |
-| **WP70-A** | `GlobalSearchDialog` dengan category filter chips | Flutter Feature Engineer | `[ ] Planned` | WP66-A Done |
-| **WP75-C** | Web MVP Parity Audit, `FEATURE_MIGRATION_AUDIT.md`, `PHASE66_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP70-A Done |
+| **WP76-B** | `LocalDatabaseService`, Isar schemas, AES-256 encryption manager | Core Platform Engineer | `[ ] Planned` | Wave 3 (Phase 75) `🔒 Locked` |
+| **WP76-A** | Database encryption settings UI, Key Backup & Reset wizard | Flutter Feature Engineer | `[ ] Planned` | WP76-B Done |
+| **WP85-C** | Database benchmark suite, `LOCAL_DATABASE_ARCHITECTURE.md`, `PHASE76_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP76-A Done |
 
-> **Merge Sequence**: WP66-B ➔ WP66-A ➔ WP70-A ➔ WP75-C
+> **Merge Sequence**: WP76-B ➔ WP76-A ➔ WP85-C
 
 ---
 
@@ -45,14 +44,13 @@ AIAssistantView (Live Token Counter & BYO Key Mode), SettingsScreen (BYO Keys & 
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE66_REPORT.md`) created
-- [ ] WP66-B merged to `phase/66-ai-search`
-- [ ] WP66-A merged to `phase/66-ai-search`
-- [ ] WP70-A merged to `phase/66-ai-search`
-- [ ] WP75-C merged to `phase/66-ai-search`
-- [ ] `phase/66-ai-search` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 66–75 & Wave 3 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 21 (Phase 76–85 Personal Database - Wave 4 Start)
+- [ ] Implementation Report (`docs/PHASE76_REPORT.md`) created
+- [ ] WP76-B merged to `phase/76-local-database`
+- [ ] WP76-A merged to `phase/76-local-database`
+- [ ] WP85-C merged to `phase/76-local-database`
+- [ ] `phase/76-local-database` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 76–85 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 22 (Phase 86–100 AI Integration)
 
 ---
 
@@ -60,10 +58,10 @@ AIAssistantView (Live Token Counter & BYO Key Mode), SettingsScreen (BYO Keys & 
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP66-A & WP70-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP66-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP75-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 66–75 & Wave 3 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP76-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP76-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP85-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 76–85 di-lock |
 
 ---
 
@@ -77,8 +75,8 @@ AIAssistantView (Live Token Counter & BYO Key Mode), SettingsScreen (BYO Keys & 
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 61–65 (Calendar & Files Flutter Migration) Resmi `🔒 Locked` — Sprint 19 Selesai |
-| 2026-08-05 | Sprint 20 (Phase 66–75 AI, Settings & Global Search Migration) Resmi Dimulai |
+| 2026-08-05 | Wave 3 (Phase 41–75 Flutter Feature Migration & Parity Lock) Resmi `🔒 Locked` — Sprint 20 Selesai |
+| 2026-08-05 | Sprint 21 (Wave 4: Phase 76–85 Personal Local Database & Security Engine) Resmi Dimulai |
 
 ---
 
@@ -86,24 +84,23 @@ AIAssistantView (Live Token Counter & BYO Key Mode), SettingsScreen (BYO Keys & 
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 61–65 Merged & `🔒 Locked` | `[x]` |
-| WP66-B merged to `phase/66-ai-search` | `[ ]` |
-| WP66-A merged to `phase/66-ai-search` | `[ ]` |
-| WP70-A merged to `phase/66-ai-search` | `[ ]` |
-| WP75-C merged to `phase/66-ai-search` | `[ ]` |
-| `phase/66-ai-search` merged to `main` | `[ ]` |
-| Phase 66–75 & Wave 3 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Wave 3 (Phase 41–75) Merged & `🔒 Locked` | `[x]` |
+| WP76-B merged to `phase/76-local-database` | `[ ]` |
+| WP76-A merged to `phase/76-local-database` | `[ ]` |
+| WP85-C merged to `phase/76-local-database` | `[ ]` |
+| `phase/76-local-database` merged to `main` | `[ ]` |
+| Phase 76–85 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 21 — Phase 76–85: Personal Local Database & Security Engine (Wave 4 Start)**
+**Sprint 22 — Phase 86–100: AI Runtime Deep Integration & Tool Calling**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 76–85 |
-| **Focus** | Local Database (Isar/SQLite), AES-256 local encryption, Secure Storage |
+| **Phase** | Phase 86–100 |
+| **Focus** | LLM Tool Calling Engine, Plugin Invocation via LLM, Memory/Context Manager |
 | **Primary Roles** | Core Platform Engineer & Technical Lead |
-| **Branch** | `phase/76-local-database` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 66–75 & Wave 3 `🔒 Locked` |
+| **Branch** | `phase/86-ai-tool-calling` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 76–85 `🔒 Locked` |
