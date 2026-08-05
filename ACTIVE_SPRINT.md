@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 24 |
-| **Phase** | Phase 116–125 — Advanced Productivity Features |
+| **Sprint** | Sprint 25 |
+| **Phase** | Phase 126–135 — File Intelligence & Attachment AI Engine |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/116-productivity` |
+| **Current Branch** | `phase/126-file-intelligence` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Low — Habit Tracker & Focus Mode timer UI |
+| **Risk** | Low — File parser & attachment preview |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Habit Tracker, Routine Manager, Focus Mode (Pomodoro Timer & Distraction Blocker), dan Daily/Weekly Review screen.
+Document Parser (Text, MD, PDF), Attachment AI Summarizer, dan Internal File Previewer UI.
 
 ---
 
@@ -32,11 +32,11 @@ Habit Tracker, Routine Manager, Focus Mode (Pomodoro Timer & Distraction Blocker
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP116-B** | `HabitTrackerNotifier`, `FocusModeState`, Pomodoro timer logic | Core Platform Engineer | `[ ] Planned` | Phase 101–115 `🔒 Locked` |
-| **WP116-A** | `HabitTrackerScreen`, `FocusModeDialog`, Pomodoro Ring Timer | Flutter Feature Engineer | `[ ] Planned` | WP116-B Done |
-| **WP125-C** | Productivity test suite, `ADVANCED_PRODUCTIVITY_ARCHITECTURE.md`, `PHASE116_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP116-A Done |
+| **WP126-B** | `DocumentParserEngine`, `FileAttachmentAIService`, PDF metadata parser | Core Platform Engineer | `[ ] Planned` | Phase 116–125 `🔒 Locked` |
+| **WP126-A** | `FilePreviewDialog`, `AttachmentAISummaryWidget` | Flutter Feature Engineer | `[ ] Planned` | WP126-B Done |
+| **WP135-C** | File intelligence test suite, `FILE_INTELLIGENCE_ARCHITECTURE.md`, `PHASE126_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP126-A Done |
 
-> **Merge Sequence**: WP116-B ➔ WP116-A ➔ WP125-C
+> **Merge Sequence**: WP126-B ➔ WP126-A ➔ WP135-C
 
 ---
 
@@ -44,13 +44,13 @@ Habit Tracker, Routine Manager, Focus Mode (Pomodoro Timer & Distraction Blocker
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE116_REPORT.md`) created
-- [ ] WP116-B merged to `phase/116-productivity`
-- [ ] WP116-A merged to `phase/116-productivity`
-- [ ] WP125-C merged to `phase/116-productivity`
-- [ ] `phase/116-productivity` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 116–125 `[x] Completed 🔒`
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 25 (Phase 126–135 File Intelligence)
+- [ ] Implementation Report (`docs/PHASE126_REPORT.md`) created
+- [ ] WP126-B merged to `phase/126-file-intelligence`
+- [ ] WP126-A merged to `phase/126-file-intelligence`
+- [ ] WP135-C merged to `phase/126-file-intelligence`
+- [ ] `phase/126-file-intelligence` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 126–135 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 26 (Phase 136–145 Automation Engine)
 
 ---
 
@@ -58,10 +58,10 @@ Habit Tracker, Routine Manager, Focus Mode (Pomodoro Timer & Distraction Blocker
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP116-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP116-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP125-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 116–125 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP126-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP126-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP135-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 126–135 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Habit Tracker, Routine Manager, Focus Mode (Pomodoro Timer & Distraction Blocker
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 101–115 (Workspace Intelligence & Local Semantic Search) Resmi `🔒 Locked` — 🎉 TWO-THIRDS (67.65%) MILESTONE ACHIEVED! |
-| 2026-08-05 | Sprint 24 (Phase 116–125 Advanced Productivity Features) Resmi Dimulai |
+| 2026-08-05 | Phase 116–125 (Advanced Productivity Features) Resmi `🔒 Locked` — Sprint 24 Selesai |
+| 2026-08-05 | Sprint 25 (Phase 126–135 File Intelligence & Attachment Engine) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Habit Tracker, Routine Manager, Focus Mode (Pomodoro Timer & Distraction Blocker
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 101–115 Merged & `🔒 Locked` (67.65% Milestone) | `[x]` |
-| WP116-B merged to `phase/116-productivity` | `[ ]` |
-| WP116-A merged to `phase/116-productivity` | `[ ]` |
-| WP125-C merged to `phase/116-productivity` | `[ ]` |
-| `phase/116-productivity` merged to `main` | `[ ]` |
-| Phase 116–125 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Phase 116–125 Merged & `🔒 Locked` | `[x]` |
+| WP126-B merged to `phase/126-file-intelligence` | `[ ]` |
+| WP126-A merged to `phase/126-file-intelligence` | `[ ]` |
+| WP135-C merged to `phase/126-file-intelligence` | `[ ]` |
+| `phase/126-file-intelligence` merged to `main` | `[ ]` |
+| Phase 126–135 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 25 — Phase 126–135: File Intelligence & PDF Viewer**
+**Sprint 26 — Phase 136–145: Automation & Workflow Builder**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 126–135 |
-| **Focus** | Document Parser, PDF Viewer, Attachment AI Summarizer |
+| **Phase** | Phase 136–145 |
+| **Focus** | Local Workflow Builder UI, Rule Trigger Engine & Cron Scheduler |
 | **Primary Roles** | Core Platform Engineer & Technical Lead |
-| **Branch** | `phase/126-file-intelligence` *(belum dibuat)* |
-| **Waiting for** | ✅ Phase 116–125 `🔒 Locked` |
+| **Branch** | `phase/136-automation` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 126–135 `🔒 Locked` |
