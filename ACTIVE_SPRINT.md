@@ -10,21 +10,21 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Sprint** | Sprint 11 |
-| **Phase** | Phase 29–30 — Global Search Indexer & Web Parity Lock |
+| **Sprint** | Sprint 12 |
+| **Phase** | Phase 31–34 — BYO LLM Provider Adapters (Wave 2) |
 | **Sprint Owner** | Technical Lead |
-| **Current Branch** | `phase/29-global-search` |
+| **Current Branch** | `phase/31-ai-adapters` |
 | **Target Branch** | `main` |
 | **Start Date** | 2026-08-06 |
 | **Target Finish** | TBD |
 | **Priority** | 🔴 High |
-| **Risk** | Low — Multi-source Search Matcher Engine terisolasi |
+| **Risk** | Medium — Provider API key security & adapter interface stability |
 
 ---
 
 ## 🎯 Sprint Objective
 
-Mesin pencarian global lintas seluruh modul (Notes, Tasks, Files, Spaces, Calendar) dan penguncian keseluruhan Wave 1 (`🔒 Locked`).
+Abstraksi provider LLM menggunakan API Key pribadi pengguna (OpenAI, Anthropic, Gemini, Ollama Local) tanpa cloud server intermediate.
 
 ---
 
@@ -32,11 +32,11 @@ Mesin pencarian global lintas seluruh modul (Notes, Tasks, Files, Spaces, Calend
 
 | WP ID | Deliverable | Assigned Role | Status | Dependency |
 | :--- | :--- | :--- | :---: | :--- |
-| **WP29-B** | `GlobalSearchIndexer`, multi-source matcher engine, debounce stream provider | Core Platform Engineer | `[ ] Planned` | Phase 26–28 `🔒 Locked` |
-| **WP29-A** | Global Search UI Dialog, Filter Chip (by type/space/date), Search Result Tile | Flutter Feature Engineer | `[ ] Planned` | WP29-B Done |
-| **WP30-C** | Full regression test, parity audit vs Web MVP, `MASTER_ROADMAP.md` progress update | Independent Feature Engineer + Technical Lead | `[ ] Waiting` | WP29-A & WP29-B Done |
+| **WP31-B** | `AIProviderAdapter` contract & adapters (OpenAI, Anthropic, Gemini, Ollama) | Core Platform Engineer | `[ ] Planned` | Wave 1 (Phase 30) `🔒 Locked` |
+| **WP31-A** | AI Chat UI, Provider Selection Tile, API Key Input Form | Flutter Feature Engineer | `[ ] Planned` | WP31-B Done |
+| **WP31-C** | Security audit BYO Key, `AI_ARCHITECTURE.md`, `PHASE31_REPORT.md` | Independent Feature Engineer | `[ ] Waiting` | WP31-A & WP31-B Done |
 
-> **Merge Sequence**: WP29-B ➔ WP29-A ➔ WP30-C
+> **Merge Sequence**: WP31-B ➔ WP31-A ➔ WP31-C
 
 ---
 
@@ -44,13 +44,13 @@ Mesin pencarian global lintas seluruh modul (Notes, Tasks, Files, Spaces, Calend
 
 - [ ] `flutter analyze` → 0 Errors, 0 Warnings
 - [ ] `flutter test` → All tests passed
-- [ ] Implementation Report (`docs/PHASE29_REPORT.md`) created
-- [ ] WP29-B merged to `phase/29-global-search`
-- [ ] WP29-A merged to `phase/29-global-search`
-- [ ] WP30-C merged to `phase/29-global-search`
-- [ ] `phase/29-global-search` merged to `main`
-- [ ] `MASTER_ROADMAP.md` updated → Phase 29–30 `[x] Completed 🔒` (Wave 1 Complete)
-- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 12 (Wave 2)
+- [ ] Implementation Report (`docs/PHASE31_REPORT.md`) created
+- [ ] WP31-B merged to `phase/31-ai-adapters`
+- [ ] WP31-A merged to `phase/31-ai-adapters`
+- [ ] WP31-C merged to `phase/31-ai-adapters`
+- [ ] `phase/31-ai-adapters` merged to `main`
+- [ ] `MASTER_ROADMAP.md` updated → Phase 31–34 `[x] Completed 🔒`
+- [ ] `ACTIVE_SPRINT.md` rotated to Sprint 13
 
 ---
 
@@ -58,10 +58,10 @@ Mesin pencarian global lintas seluruh modul (Notes, Tasks, Files, Spaces, Calend
 
 | Role | Status | Notes |
 | :--- | :---: | :--- |
-| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP29-A selesai |
-| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP29-B selesai |
-| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP30-C selesai |
-| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Wave 1 di-lock |
+| **Flutter Feature Engineer** | `⏳ Pending` | Menunggu WP31-A selesai |
+| **Core Platform Engineer** | `⏳ Pending` | Menunggu WP31-B selesai |
+| **Independent Feature Engineer** | `⏳ Pending` | Menunggu WP31-C selesai |
+| **Technical Lead** | `⏳ Waiting` | Final approval sebelum Phase 31–34 di-lock |
 
 ---
 
@@ -75,8 +75,8 @@ Mesin pencarian global lintas seluruh modul (Notes, Tasks, Files, Spaces, Calend
 
 | Timestamp | Decision |
 | :--- | :--- |
-| 2026-08-05 | Phase 26–28 `🔒 Locked` — Sprint 10 Selesai |
-| 2026-08-05 | Sprint 11 (Phase 29–30 Global Search & Wave 1 Lock) Resmi Dimulai |
+| 2026-08-05 | Wave 1 (Phase 1–30 Web Foundation) Resmi `🔒 Locked` — Sprint 11 Selesai |
+| 2026-08-05 | Sprint 12 (Wave 2: Phase 31–34 AI Core & BYO LLM Adapters) Resmi Dimulai |
 
 ---
 
@@ -84,23 +84,23 @@ Mesin pencarian global lintas seluruh modul (Notes, Tasks, Files, Spaces, Calend
 
 | Entry | Status |
 | :--- | :---: |
-| Phase 26–28 Merged & `🔒 Locked` | `[x]` |
-| WP29-B merged to `phase/29-global-search` | `[ ]` |
-| WP29-A merged to `phase/29-global-search` | `[ ]` |
-| WP30-C merged to `phase/29-global-search` | `[ ]` |
-| `phase/29-global-search` merged to `main` | `[ ]` |
-| Phase 29–30 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
+| Wave 1 (Phase 1–30) Merged & `🔒 Locked` | `[x]` |
+| WP31-B merged to `phase/31-ai-adapters` | `[ ]` |
+| WP31-A merged to `phase/31-ai-adapters` | `[ ]` |
+| WP31-C merged to `phase/31-ai-adapters` | `[ ]` |
+| `phase/31-ai-adapters` merged to `main` | `[ ]` |
+| Phase 31–34 `🔒 Locked` in MASTER_ROADMAP | `[ ]` |
 
 ---
 
 ## 🔭 Next Sprint Preview
 
-**Sprint 12 — Phase 31–34: AI Core Foundation & BYO LLM Adapters (Wave 2)**
+**Sprint 13 — Phase 35–38: Streaming UI & Prompt Templates Engine**
 
 | Field | Value |
 | :--- | :--- |
-| **Phase** | Phase 31–34 |
-| **Focus** | AI BYO LLM Provider Adapters (OpenAI, Anthropic, Gemini, Ollama Local), AI Assistant GUI |
-| **Primary Roles** | Core Platform Engineer & Flutter Feature Engineer |
-| **Branch** | `phase/31-ai-adapters` *(belum dibuat)* |
-| **Waiting for** | ✅ Wave 1 (Phase 29–30) `🔒 Locked` |
+| **Phase** | Phase 35–38 |
+| **Focus** | Streaming response UI, token counter, Prompt Templates Engine, Context Injector |
+| **Primary Roles** | Flutter Feature Engineer & Core Platform Engineer |
+| **Branch** | `phase/35-ai-streaming` *(belum dibuat)* |
+| **Waiting for** | ✅ Phase 31–34 `🔒 Locked` |

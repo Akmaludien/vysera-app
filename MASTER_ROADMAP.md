@@ -118,13 +118,13 @@ Ringkasan status kelompok fase proyek Vysera saat ini:
 ## 📊 Current Progress
 
 ```
-Progress Bar: [████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 15.88%
+Progress Bar: [█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 17.65%
 ```
 
-- **Current Phase**: Phase 29 – Phase 30 (Global Search Indexer & Web Parity Lock)
-- **Completed Phases**: Phase 1 – Phase 28 (27 Phase Selesai & `🔒 Locked`)
-- **Next Phase**: Phase 29 – Phase 30
-- **Overall Progress**: **15.88%** (27 / 170 Phase Selesai)
+- **Current Phase**: Phase 31 – Phase 34 (AI Core Foundation & BYO LLM Adapters)
+- **Completed Phases**: Phase 1 – Phase 30 (30 Phase Selesai & `🔒 Locked`)
+- **Next Phase**: Phase 31 – Phase 40 (Wave 2)
+- **Overall Progress**: **17.65%** (30 / 170 Phase Selesai)
 
 ---
 
@@ -135,8 +135,8 @@ Progress Bar: [████████░░░░░░░░░░░░░�
 | **Phase 1–5** | Foundation | `[x]` Completed `🔒` | 5 | Setup repositori Git, struktur folder dasar, environment setup. |
 | **Phase 6–10** | Research & Discovery | `[x]` Completed `🔒` | 5 | Riset arsitektur lokal, evaluasi DB, dokumen spesifikasi. |
 | **Phase 11–20** | Product Design | `[x]` Completed `🔒` | 10 | Design system audit, token visual, wireframe & mockup UI. |
-| **Phase 21–30** | Web Foundation | `[/]` In Progress | 10 | Phase 21–28 Completed `🔒`, Phase 29 Active WP. |
-| **Phase 31–38** | AI Core Foundation | `[ ]` Planned | 8 | AI Service Layer, adapter provider LLM, prompt formatting. |
+| **Phase 21–30** | Web Foundation | `[x]` Completed `🔒` | 10 | Phase 21–30 Web MVP Completed & Locked `🔒`. |
+| **Phase 31–38** | AI Core Foundation | `[/]` In Progress | 8 | AI Service Layer, BYO LLM Adapters, Streaming UI. |
 | **Phase 39** | Multi-Agent Runtime | `[ ]` Planned | 1 | Agent Coordinator Engine & IPC message bus terisolasi. |
 | **Phase 40** | Plugin Runtime | `[ ]` Planned | 1 | Plugin Loader Engine & Lifecycle Manager. |
 | **Phase 41–50** | Flutter Foundation | `[ ]` Planned | 10 | Core Domain, Data Layer, Riverpod, M3 Tokens, App Shell, Navigation, Shared Components, Initial Feature Foundation. |
